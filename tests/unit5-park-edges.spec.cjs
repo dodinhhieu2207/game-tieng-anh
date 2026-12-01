@@ -1,6 +1,6 @@
 const {chromium}=require('C:/Users/Admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
-const assert=require('assert'),fs=require('fs'),path=require('path');const origin=process.env.U5_PARK_ORIGIN||'http://127.0.0.1:8765',cors=new URL(origin).origin,dir=path.resolve('docs/game-plans/unit5-park/edges'+(origin.startsWith('https:')?'-public':''));fs.mkdirSync(dir,{recursive:true});let entry=0;
-const url=(r,profile='learn')=>origin+'/index.html?release=park-edges-'+(++entry)+'#/unit/5/lesson/2?mode=practice&activity='+r+'&support='+profile;
+const assert=require('assert'),fs=require('fs'),path=require('path');const origin=process.env.U5_PARK_ORIGIN||'http://127.0.0.1:8765',cors=new URL(origin).origin,dir=path.resolve('docs/game-plans/unit5-park/edges'+(origin.startsWith('https:')?'-public':''));fs.mkdirSync(dir,{recursive:true});let entry=0;const qaTag=Date.now().toString(36);
+const url=(r,profile='learn')=>origin+'/index.html?release=park-edges-'+qaTag+'-'+(++entry)+'#/unit/5/lesson/2?mode=practice&activity='+r+'&support='+profile;
 const ready=p=>p.waitForFunction(()=>Unit5Park.current()?.phase==='ready',{timeout:25000});
 async function enter(p,r,profile){await p.goto(url(r,profile));await p.locator('[data-park-action=begin]').waitFor({timeout:45000});await p.locator('[data-park-action=begin]').click();}
 async function act(p,word){await p.locator('[data-park-event='+word+']').click();await p.waitForFunction(()=>Unit5Park.current()?.phase==='ready'&&Unit5Park.current().momentReady,{timeout:25000});}

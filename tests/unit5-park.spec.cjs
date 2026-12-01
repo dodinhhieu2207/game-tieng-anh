@@ -1,8 +1,8 @@
 const {chromium}=require('C:/Users/Admin/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const origin=process.env.U5_PARK_ORIGIN||'http://127.0.0.1:8765',publicRun=origin.startsWith('https:'),dir=path.resolve('docs/game-plans/unit5-park/evidence'+(publicRun?'-public':''));
-fs.mkdirSync(dir,{recursive:true});let entry=0;
-const url=(route,profile='learn')=>origin+'/index.html?release=park-qa-'+(++entry)+'#/unit/5/lesson/2?mode=practice&activity='+route+'&support='+profile;
+fs.mkdirSync(dir,{recursive:true});let entry=0;const qaTag=Date.now().toString(36);
+const url=(route,profile='learn')=>origin+'/index.html?release=park-qa-'+qaTag+'-'+(++entry)+'#/unit/5/lesson/2?mode=practice&activity='+route+'&support='+profile;
 const waitPhase=(p,phase)=>p.waitForFunction(v=>Unit5Park.current()?.phase===v,phase,{timeout:25000});
 async function enter(p,route,profile){await p.goto(url(route,profile));await p.locator('[data-park-action=begin]').waitFor({timeout:45000});await p.locator('[data-park-action=begin]').click();}
 async function action(p,role,word){const selected=await p.evaluate(()=>Unit5Park.current().selected);if(selected!==role)await p.locator('.u5p-people>[data-park-role='+role+']').click();if(!await p.locator('[data-park-event='+word+']').count())await p.locator('[data-park-action=more]').click();await p.locator('[data-park-event='+word+']').click();await p.waitForFunction(()=>Unit5Park.current()?.phase==='ready'&&Unit5Park.current()?.momentReady,{timeout:25000});}
