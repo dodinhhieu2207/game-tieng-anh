@@ -1,0 +1,10 @@
+{
+  "status": "ENVIRONMENT_LIMIT_OBSERVED",
+  "scope": "Additional parallel local/public QA; not an application acceptance result",
+  "observedError": "Windows paging file too small; Git pack mapping/child launch failed while six git readers and parallel browser suites were attempted. An additional cold-load browser attempt timed out under this pressure.",
+  "recovery": "One bounded git cat-file reader (1MB window/8MB limit), two streaming downloads; browser suites run serially. Only owned QA processes were closed; other user applications were left running.",
+  "publicFiles": "221 committed runtime and voice files matched dc7a0f9 after bounded verification.",
+  "acceptedLocal": "accepted-local-report-dc7a0f9.json preserves the earlier accepted local12-sentence/five-width gate. The later failed attempt is retained separately.",
+  "latestGameplay": "Use evidence-public/runtime-report.json for the bounded public native12-sentence, longest-model-layout and five-width result.",
+  "limits": "This is an environment recovery note, not a device performance benchmark or child learning assessment."
+}

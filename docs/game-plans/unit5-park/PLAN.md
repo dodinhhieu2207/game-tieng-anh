@@ -1,6 +1,6 @@
 # Unit 5 Lesson 2 — Feelings at the Park
 
-## Current upgrade — separate art per activity, 2026-12-01
+## Current delivery — dedicated kits and Sentence Builder, 2026-12-01
 
 User clarified explicitly that each game must have a distinct asset kit recognizable at a glance. The previous public implementation is technically verified but its shared park scene does not meet this art requirement. This is an upgrade of the existing approved Phaser/GIF activities, not four new game proposals. No stack reapproval is needed.
 
@@ -9,12 +9,12 @@ Art contracts: Explorer = open green park, tactile golden map/discovery; Who Cha
 Create and use actual per-game background, six UI surfaces, task prop atlas, correct/collection feedback GIF and cover. Give the comparison slider, repair chunks/tray, story filmstrip/microphone and Explorer discovery reward their own relevant art and motion. Sound cues are bounded, differentiated licensed samples, still ended before Higgs. Gallery presents the real game kits, GIF play/replay, source and the shared actor library. Do not call shared actor frames four independent character kits. Skills read/applied: frontend-design, interaction-design, imagegen; critique actual screenshots/motion before publishing. Toolkit repository statuses must distinguish runtime integration, authoring output, and reference-only use.
 
 - [x] User meaning and retained stack recorded.
-- [ ] New native source art and four distinct playable kits exported and registered.
-- [ ] Specific prop/UI/feedback motion integrated in all four modes; catalogue linked.
-- [ ] Native full-flow/layout/media/cancellation regressions and public kit hashes verified.
-- [ ] Scoped GitHub/Pages delivery and project toolkit rules updated.
+- [x] New native source art and four distinct playable kits exported and registered.
+- [x] Specific prop/UI/feedback motion integrated in all four modes; catalogue linked.
+- [x] Native full-flow/layout/media/cancellation regressions and public kit hashes verified.
+- [x] Scoped GitHub/Pages delivery and project toolkit rules updated.
 
-Status: DELIVERED — four playable activities, scoped GitHub push and public runtime verified at c5a294a, 2026-12-01. Scope is the four-part park lesson approved after the user asked for a less textbook-bound experience. Implement complete assets/voice/UI/interactions for all four parts; preserve Lesson1 and unrelated Unit4 work. Canonical checkout: C:/Users/Admin/Documents/GitHub/game-tieng-anh. Frontend publication to existing origin/main/Pages remains authorized by the ongoing project session.
+Historical baseline: four playable activities, scoped GitHub push and public runtime verified at c5a294a, 2026-12-01. Scope is the four-part park lesson approved after the user asked for a less textbook-bound experience. Implement complete assets/voice/UI/interactions for all four parts; preserve Lesson1 and unrelated Unit4 work. Canonical checkout: C:/Users/Admin/Documents/GitHub/game-tieng-anh. Frontend publication to existing origin/main/Pages remains authorized by the ongoing project session.
 
 ## Approach and repositories
 
@@ -108,3 +108,10 @@ Technical delivery PASS. Child learning effects, independent retention and child
 PASS: native full four-game flows and20 route/width combinations; Sentence Builder all12 distinct full forms, three slots, wrong-return/Undo, real token voice, keyboard/mouse, exact model completion gate, first two hints then hidden model, Help, five widths and leave cleanup. Native touch, common learner isolation and best-progress preservation passed. Builder edge tests passed metadata retry, missing full-form audio without award, native touch drag with one token read, interruption cleanup and reduced-motion still plus required real audio. Gallery replay verified five different six-pose GIFs with own cues and no missing images; asset audit verified156 hashed kit files,25 native source images, five distinct scenes/rewards,9 word SVGs and15 exact-script new Higgs clips. Existing14 actor GIFs/12 contraction clips/187 old asset hashes remain unchanged.
 
 A deliberate new pointerdown/keyboard activation clears synthetic-click suppression after a drag; the cleanup test captures the model state synchronously through a real DOM button activation, avoiding a race against a short audio clip finishing before a cross-process state poll. Public deployment verification remains pending; no measured classroom learning or human audio acceptance is inferred.
+
+
+## Public delivery gate — runtime dc7a0f9
+
+DELIVERED to origin/main and existing GitHub Pages. The exact deployed frontend/voice bytes matched221 committed files. Native public full-flow tests passed all four original activities and20 route/width combinations, actual GIF/native media/glow, wrong-answer paths, story replace/reorder/narration, reduced motion and leave cleanup. Added Builder independently passed all12 full-form combinations, tap/drag/keyboard, three-word glow, model-ended gating, progressive hints/Help, five widths and longest model layout at320px. Public catalogue passed five distinct real feedback GIF replays, own finite cues, final-still controls, all images and mobile layout. See evidence-public/runtime-report.json, kits-review-public/report.json, public-files.json and ../unit5-sentence-builder/evidence-public/runtime-report.json.
+
+Current release has five recognizable game settings (including Sentence Garden Builder) and preserves the four older routes, approved actors, contraction voice and learner progress. Frontend files are unchanged by the later evidence-only commit. Automatic transcript/alignment QA is separate from human phonetic review; no learning/retention/child-ASR accuracy is inferred. An initial parallel verification encountered a real Windows memory/paging limit; accepted public checks were rerun serially after bounding Git memory, without stopping other user applications. The Builder evidence folder retains that attempt and the earlier accepted local gate.

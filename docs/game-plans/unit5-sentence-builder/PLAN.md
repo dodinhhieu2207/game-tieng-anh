@@ -1,6 +1,6 @@
 # Feelings Sentence Builder — Unit 5 Lesson 2
 
-Status: implementation in progress,2026-12-01. User requested full-form sentence assembly and chose Phaser + native HTML cards. This fifth activity is additive to the four ongoing game-kit upgrades. Route park-sentence-builder; key u5parksentencebuilder. Insert before Our Mini Story, preserve existing routes/keys and approved actors/voice clips.
+Status: DELIVERED — public runtime dc7a0f9 verified on2026-12-01. User requested full-form sentence assembly and chose Phaser + native HTML cards. This fifth activity is additive to the four ongoing game-kit upgrades. Route park-sentence-builder; key u5parksentencebuilder. Insert before Our Mini Story, preserve existing routes/keys and approved actors/voice clips.
 
 ## Art and interaction
 
@@ -15,11 +15,11 @@ Create finite local Higgs catalogue with same approved Belinda reference/origina
 ## Gates
 
 - [x] User request and Phaser/HTML choice recorded.
-- [ ] Original scene/UI/tile/cover/GIF art exported and integrated.
-- [ ] Full-form Higgs/token catalogue with exact alignment/hash QA.
-- [ ] Native tap/drag, wrong/undo/hint progression/audio failure and all12 sentence combinations checked.
-- [ ] Five widths, touch/keyboard, cleanup, common progress and lesson navigation verified.
-- [ ] Scoped commit/push and public cold-load gameplay/asset integrity verified.
+- [x] Original scene/UI/tile/cover/GIF art exported and integrated.
+- [x] Full-form Higgs/token catalogue with exact alignment/hash QA.
+- [x] Native tap/drag, wrong/undo/hint progression/audio failure and all12 sentence combinations checked.
+- [x] Five widths, touch/keyboard, cleanup, common progress and lesson navigation verified.
+- [x] Scoped commit/push and public cold-load gameplay/asset integrity verified.
 
 
 ## Implementation checkpoint — 2026-12-01
@@ -37,3 +37,10 @@ Create finite local Higgs catalogue with same approved Belinda reference/origina
 PASS: native full four-game flows and20 route/width combinations; Sentence Builder all12 distinct full forms, three slots, wrong-return/Undo, real token voice, keyboard/mouse, exact model completion gate, first two hints then hidden model, Help, five widths and leave cleanup. Native touch, common learner isolation and best-progress preservation passed. Builder edge tests passed metadata retry, missing full-form audio without award, native touch drag with one token read, interruption cleanup and reduced-motion still plus required real audio. Gallery replay verified five different six-pose GIFs with own cues and no missing images; asset audit verified156 hashed kit files,25 native source images, five distinct scenes/rewards,9 word SVGs and15 exact-script new Higgs clips. Existing14 actor GIFs/12 contraction clips/187 old asset hashes remain unchanged.
 
 A deliberate new pointerdown/keyboard activation clears synthetic-click suppression after a drag; the cleanup test captures the model state synchronously through a real DOM button activation, avoiding a race against a short audio clip finishing before a cross-process state poll. Public deployment verification remains pending; no measured classroom learning or human audio acceptance is inferred.
+
+
+## Public Builder gate — runtime dc7a0f9
+
+PASS on existing GitHub Pages: twelve unique native full-form rounds, token/whole voice, real drag/tap/keyboard, Undo/wrong-return, three-word acoustic glow and native ended gate, first-two models then hidden hints/Help, all five widths, leave cleanup. Longest “She is thirsty.” model was checked at320px: one line, no horizontal overflow, above the face. `evidence-public/runtime-report.json` is the final bounded public game result.221 runtime/voice files matched committed bytes in `../unit5-park/public-files.json`.
+
+Preserved the later resource-pressure attempt separately; an initial parallel verification encountered a real Windows paging-file/Git-mapping failure and a cold-load timeout. Recovery used one bounded Git reader and serial native browser suites, leaving other applications running. The accepted earlier local gate remains `evidence/accepted-local-report-dc7a0f9.json`; see `evidence/resource-pressure-note.json`. This does not establish arbitrary-device cold-load performance, teacher audio approval or measured child learning.

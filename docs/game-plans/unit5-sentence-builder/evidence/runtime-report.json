@@ -2,6 +2,11 @@
   "origin": "http://127.0.0.1:8765",
   "engine": "Native Edge media/ended, mouse/keyboard and actual drag. No state mutation to complete rounds.",
   "checks": {
+    "longWordLayout": {
+      "width": 320,
+      "singleLine": true,
+      "aboveFace": true
+    },
     "fullPractice": {
       "twelveUnique": true,
       "threeSlots": true,
@@ -37,27 +42,23 @@
         "noOverflow": true,
         "targets48": true,
         "threeHorizontal": true
-      },
-      {
-        "width": 1024,
-        "noOverflow": true,
-        "targets48": true,
-        "threeHorizontal": true
-      },
-      {
-        "width": 1366,
-        "noOverflow": true,
-        "targets48": true,
-        "threeHorizontal": true
       }
-    ],
-    "leave": {
-      "noAudio": true,
-      "noURLs": true,
-      "noWaiters": true
-    }
+    ]
   },
-  "status": "PASS",
-  "pageErrors": [],
-  "missingAssets": []
+  "status": "FAIL",
+  "error": "page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:8765/index.html?release=builder-qa-1796107761849-5#/unit/5/lesson/2?mode=practice&activity=park-sentence-builder&support=learn\", waiting until \"load\"\u001b[22m\n\n    at enter (C:\\Users\\Admin\\Documents\\GitHub\\game-tieng-anh\\tests\\unit5-sentence-builder.spec.cjs:4:52)\n    at C:\\Users\\Admin\\Documents\\GitHub\\game-tieng-anh\\tests\\unit5-sentence-builder.spec.cjs:12:121",
+  "diagnostic": {
+    "phase": "error",
+    "epoch": 0,
+    "results": 0,
+    "waiters": 0,
+    "placed": [
+      null,
+      null,
+      null
+    ],
+    "voiceResolver": false,
+    "status": "The scene could not load. Check your connection and try again."
+  },
+  "classification": "Additional attempt under observed Windows paging/memory pressure; final bounded public result is evidence-public/runtime-report.json"
 }

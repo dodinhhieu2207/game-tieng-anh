@@ -1,0 +1,68 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh",
+  "engine": "Native Edge media/ended, mouse/keyboard and actual drag. No state mutation to complete rounds.",
+  "checks": {
+    "longWordLayout": {
+      "width": 320,
+      "singleLine": true,
+      "aboveFace": true
+    },
+    "fullPractice": {
+      "twelveUnique": true,
+      "threeSlots": true,
+      "wrongReturn": true,
+      "undo": true,
+      "mouseDrag": true,
+      "keyboard": true,
+      "realTokenVoice": true,
+      "fullFormOnly": true,
+      "threeWordGlow": true,
+      "endedBeforeNext": true,
+      "oneCompletion": true
+    },
+    "support": {
+      "twoGuidedThenHidden": true,
+      "helpRestoresModel": true
+    },
+    "widths": [
+      {
+        "width": 320,
+        "noOverflow": true,
+        "targets48": true,
+        "threeHorizontal": true
+      },
+      {
+        "width": 390,
+        "noOverflow": true,
+        "targets48": true,
+        "threeHorizontal": true
+      },
+      {
+        "width": 768,
+        "noOverflow": true,
+        "targets48": true,
+        "threeHorizontal": true
+      },
+      {
+        "width": 1024,
+        "noOverflow": true,
+        "targets48": true,
+        "threeHorizontal": true
+      },
+      {
+        "width": 1366,
+        "noOverflow": true,
+        "targets48": true,
+        "threeHorizontal": true
+      }
+    ],
+    "leave": {
+      "noAudio": true,
+      "noURLs": true,
+      "noWaiters": true
+    }
+  },
+  "status": "PASS",
+  "pageErrors": [],
+  "missingAssets": []
+}

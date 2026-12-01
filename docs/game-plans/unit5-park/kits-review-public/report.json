@@ -1,0 +1,38 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh",
+  "status": "PASS",
+  "checks": [
+    {
+      "mode": "explorer",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "changes",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "fix",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "builder",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "maker",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    }
+  ],
+  "noMissingAssets": true,
+  "mobileNoOverflow": true
+}
