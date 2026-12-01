@@ -1,0 +1,46 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "status": "PASS",
+  "scope": "Live Worker / native UI with approved Higgs audio substituted at transport. No child speech accuracy or pronunciation-score claim.",
+  "realRequests": 3,
+  "requests": [
+    {
+      "target": "he-hot",
+      "kind": "incomplete",
+      "clip": "words/hot.mp3",
+      "status": 200,
+      "body": {
+        "transcript": "Hot.",
+        "normalized": "hot",
+        "result": "INCOMPLETE",
+        "answerType": null
+      }
+    },
+    {
+      "target": "he-hot",
+      "kind": "wrong",
+      "clip": "sentences/she-hot.mp3",
+      "status": 200,
+      "body": {
+        "transcript": "She's hot.",
+        "normalized": "she's hot",
+        "result": "WRONG_LOGIC",
+        "answerType": "NAME"
+      }
+    },
+    {
+      "target": "he-hot",
+      "kind": "correct",
+      "clip": "sentences/he-hot.mp3",
+      "status": 200,
+      "body": {
+        "transcript": "He's hot.",
+        "normalized": "he's hot",
+        "result": "CORRECT",
+        "answerType": "NAME"
+      }
+    }
+  ],
+  "oneCompleteSentenceRecognized": true,
+  "noStoryCompletionFromSpeakingAlone": true
+}

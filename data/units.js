@@ -65,8 +65,14 @@
      activity('helping-hands','u5helpinghands',{title:'Helping Hands',coverImage:'assets/unit5/lesson1/covers/v2/helping.webp',icon:'matching'}),
      activity('feelings-workshop','u5feelingsworkshop',{title:'Feelings Photo Workshop',coverImage:'assets/unit5/lesson1/covers/v2/workshop.webp',icon:'matching'}),
      activity('little-reporter','u5littlereporter',{title:'Little Reporter',coverImage:'assets/unit5/lesson1/covers/v2/reporter.webp',image:'assets/unit5/lesson1/covers/v2/reporter.webp',icon:'speaking',final:true})
+    ]},
+    2:{title:'Feelings at the Park',description:'Make park moments, notice changes, repair a story and tell your own.',status:'available',cardImage:'assets/unit5/lesson2/covers/lesson.webp',cardAspect:'2 / 1',selectorLabel:'Feelings at the Park',targetLanguage:["He’s happy.","She’s happy.","He’s sad.","She’s sad.","He’s hungry.","She’s hungry.","He’s thirsty.","She’s thirsty.","He’s hot.","She’s hot.","He’s cold.","She’s cold."],activities:[
+     activity('park-explorer','u5parkexplorer',{title:'Park Explorer',coverImage:'assets/unit5/lesson2/covers/explorer.webp',icon:'play'}),
+     activity('park-changes','u5parkchanges',{title:'Who Changed?',coverImage:'assets/unit5/lesson2/covers/changes.webp',icon:'matching'}),
+     activity('park-story-fix','u5parkstoryfix',{title:'Fix the Story',coverImage:'assets/unit5/lesson2/covers/fix.webp',icon:'listening'}),
+     activity('park-story-maker','u5parkstorymaker',{title:'Our Mini Story',coverImage:'assets/unit5/lesson2/covers/maker.webp',icon:'speaking',final:true})
     ]}
-   }).map(l=>l.id===1?l:{...l,locked:true})}
+   }).map(l=>l.id<=2?l:{...l,locked:true})}
   ],
   // The integrated Ellie lesson has no confirmed textbook lesson assignment.
   migration:[

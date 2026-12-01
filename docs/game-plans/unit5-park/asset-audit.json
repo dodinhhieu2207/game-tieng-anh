@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "manifestFiles": 187,
+  "totalBytes": 56019847,
+  "authoredGIFs": [
+    {
+      "role": "ben",
+      "state": "happy",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "sad",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "hungry",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "thirsty",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "hot",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "cold",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "ben",
+      "state": "walk",
+      "frames": 6,
+      "durationMs": 720,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "happy",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "sad",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "hungry",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "thirsty",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "hot",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "cold",
+      "frames": 6,
+      "durationMs": 1200,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "role": "mia",
+      "state": "walk",
+      "frames": 6,
+      "durationMs": 720,
+      "uniquePoses": 6,
+      "feetAnchor": [
+        200,
+        508
+      ]
+    }
+  ],
+  "unchangedHiggsModels": [
+    {
+      "key": "he-happy",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "he-sad",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "he-hungry",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "he-thirsty",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "he-hot",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "he-cold",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-happy",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-sad",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-hungry",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-thirsty",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-hot",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    },
+    {
+      "key": "she-cold",
+      "hashMatchesApprovedClip": true,
+      "acousticAlignmentValid": true
+    }
+  ],
+  "scope": "Source/file integrity and authored pose export; not live model accuracy, phonetic certification or child learning outcomes."
+}

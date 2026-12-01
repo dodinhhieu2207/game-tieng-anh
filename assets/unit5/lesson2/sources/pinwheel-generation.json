@@ -1,0 +1,9 @@
+{
+  "key": "pinwheel-layers",
+  "prompt": "Edit reference pinwheel into separate physical game layers. Transparent RGBA1024x512, exact two512square cells. LEFT cell contains ONLY the four mint/coral blades and centered round goldenhub, NO stick anywhere. Keep blade shape/color/reference painting, circular rotor framed with40pxpadding. RIGHT cell contains ONLY straight slender warm wooden support stick with small golden bearing at its top, NO blades. Stick fullyvertical with roundbottom, fullycontained. Clean alpha0 outside two objects, no colored haze. These are production layers to rotate blades around hub while support remains stationary. No text/background/grid/shadows.",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/props/pinwheel.webp"
+  ],
+  "alpha": true,
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-464649fc-13ec-417e-ba68-4ef715b0e88c.png"
+}

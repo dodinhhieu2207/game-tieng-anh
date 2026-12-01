@@ -1,0 +1,2006 @@
+{
+  "version": "20261201-park1",
+  "assets": [
+    {
+      "file": "actors/ben/cold/final.webp",
+      "sha256": "d58f25a70c1e2e85c80c1ed5090ab2365911bff57af194cf6d23fc6daedb1529",
+      "bytes": 49028,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7024
+    },
+    {
+      "file": "actors/ben/cold/frame-01.png",
+      "sha256": "21d39a11292883a1b4c1b11622f30dc5a1639955ff5df6b28ccb30f031d0a161",
+      "bytes": 163790,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6951
+    },
+    {
+      "file": "actors/ben/cold/frame-02.png",
+      "sha256": "c4de3dfe78d30b4f2fb4b562e8ea76f17d55573ac2f0d4374a86eef2cc7d0b2a",
+      "bytes": 168026,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6899
+    },
+    {
+      "file": "actors/ben/cold/frame-03.png",
+      "sha256": "a295992262f6f62f5d3a4bbfd273c826e9b32bdd95222b8015c0f0fcf126fea9",
+      "bytes": 158882,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7084
+    },
+    {
+      "file": "actors/ben/cold/frame-04.png",
+      "sha256": "8c071bb0f7ab6906e92d8aa39e267ae0731d9fb886802146fa204cb6445af0d2",
+      "bytes": 156660,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7121
+    },
+    {
+      "file": "actors/ben/cold/frame-05.png",
+      "sha256": "ddff0fbfb420fdd7e58c6e9cc95a1902a245d7368ddbcc7d9c55abcb9a787603",
+      "bytes": 160477,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.704
+    },
+    {
+      "file": "actors/ben/cold/frame-06.png",
+      "sha256": "4f8201a0a81e797d7800d9421e29f268e4891133a5d77253f26d61d6088de2ef",
+      "bytes": 163546,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7024
+    },
+    {
+      "file": "actors/ben/cold/motion.gif",
+      "sha256": "0353febf35c7c8fd4951689f96090c49a623aa89b20a8b0d92ea819c7c803520",
+      "bytes": 233338,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7257
+    },
+    {
+      "file": "actors/ben/cold/start.webp",
+      "sha256": "c66ca0ce3b547e6f90a815a1e0de638696909bf32b953f54b521d3fe2368e4b0",
+      "bytes": 45972,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6951
+    },
+    {
+      "file": "actors/ben/happy/final.webp",
+      "sha256": "5a9e5b89e055143c73c8932aec41aab1dae0e82cb4591d6397548676b4c913c9",
+      "bytes": 51792,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6568
+    },
+    {
+      "file": "actors/ben/happy/frame-01.png",
+      "sha256": "7aa394fa2ef2b0f277f916c5b8745713e785146ad28304dda13e545700796dc5",
+      "bytes": 169423,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6701
+    },
+    {
+      "file": "actors/ben/happy/frame-02.png",
+      "sha256": "bd7dbe64e6dc122e7546c7af08017143ca0c5981e95236118d75eccfc5bb6fd8",
+      "bytes": 167364,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6773
+    },
+    {
+      "file": "actors/ben/happy/frame-03.png",
+      "sha256": "ccacef3a703c96d653de34c66fd39d76006013cce3502096d4b9816414963c8c",
+      "bytes": 194876,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6084
+    },
+    {
+      "file": "actors/ben/happy/frame-04.png",
+      "sha256": "8d323eb53dc8b315bf6a0ae5693106d2a63360476bb63803118f0211ff73fceb",
+      "bytes": 193050,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6167
+    },
+    {
+      "file": "actors/ben/happy/frame-05.png",
+      "sha256": "b4f257bf32267f6c9b5bd668d26cedb1f02892ead035c2c357c80085be7a5f59",
+      "bytes": 195050,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.5976
+    },
+    {
+      "file": "actors/ben/happy/frame-06.png",
+      "sha256": "8d209782cce3f733dac35c7c64522c20be762186d367acc1fcc0223605378633",
+      "bytes": 175053,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6568
+    },
+    {
+      "file": "actors/ben/happy/motion.gif",
+      "sha256": "fd0f64750f71a8c2f23cf74a4326a3be5e72aca43caa680fdc915adcf3b588fd",
+      "bytes": 245063,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.721
+    },
+    {
+      "file": "actors/ben/happy/start.webp",
+      "sha256": "1e250d735b0fd0dab119971d10e7a37012360133e9fe5c87ce4f88c0676f0d5a",
+      "bytes": 48832,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6701
+    },
+    {
+      "file": "actors/ben/hot/final.webp",
+      "sha256": "6bca60d1dfe03ff74c7bb7c559af093ffc94615514176c987839b78336c1a7a3",
+      "bytes": 52300,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6715
+    },
+    {
+      "file": "actors/ben/hot/frame-01.png",
+      "sha256": "0fdca140f75daace8304d04f4fee8c0aad8efb1401fd8070486dd93f6fd13875",
+      "bytes": 158116,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7052
+    },
+    {
+      "file": "actors/ben/hot/frame-02.png",
+      "sha256": "e4a48d5c87a1b3e38ebef7332c4237c00ee57d5adb7b2914a8330d83633724e0",
+      "bytes": 161439,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.697
+    },
+    {
+      "file": "actors/ben/hot/frame-03.png",
+      "sha256": "4c9f1819ae18e3f180f301c8a8c7843542f8528f4ff52c715be989ff6224c083",
+      "bytes": 163577,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6966
+    },
+    {
+      "file": "actors/ben/hot/frame-04.png",
+      "sha256": "537a83e05f9ba49d62ddfa9cb173ee161555c4b85024b5a6ce58a702a551fb19",
+      "bytes": 168207,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6887
+    },
+    {
+      "file": "actors/ben/hot/frame-05.png",
+      "sha256": "b2f9a5a1bfeb911e1e8a1ea50fb555c4505778f997c788945a9beb3126dfdf78",
+      "bytes": 169296,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6844
+    },
+    {
+      "file": "actors/ben/hot/frame-06.png",
+      "sha256": "921fe254e63749d77e67cacec52da37d7b5bdc64c90273fa248017204be91ec4",
+      "bytes": 177969,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6715
+    },
+    {
+      "file": "actors/ben/hot/motion.gif",
+      "sha256": "20a691ff1eb30ec812f99ba1de91f5cb854d61e914066fed476f5da4b59e8303",
+      "bytes": 234025,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7385
+    },
+    {
+      "file": "actors/ben/hot/start.webp",
+      "sha256": "fc0dc5e85daf2a15ef3563824b5bd05a0a01db3519c9456632304e5e20ccd600",
+      "bytes": 44938,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7052
+    },
+    {
+      "file": "actors/ben/hungry/final.webp",
+      "sha256": "7706468f3219fc577da12686f9cfb3c9874f9d8545555ad2b06390f0b05e3c43",
+      "bytes": 49534,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6927
+    },
+    {
+      "file": "actors/ben/hungry/frame-01.png",
+      "sha256": "ef7e778888ebbdad44b16c361ed43e19c9f2ed0eefc95c115f9b34a453c1933e",
+      "bytes": 157346,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7015
+    },
+    {
+      "file": "actors/ben/hungry/frame-02.png",
+      "sha256": "99fab07ad36439f19e0215505ad16aee5ce845873f9aa3f8a54019121ef0a89d",
+      "bytes": 157093,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6984
+    },
+    {
+      "file": "actors/ben/hungry/frame-03.png",
+      "sha256": "7d884c5d429a003407585a443449b591ae57feababf050f70b665828ce6920cd",
+      "bytes": 159040,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7019
+    },
+    {
+      "file": "actors/ben/hungry/frame-04.png",
+      "sha256": "a99ad8a9eef699c3b892784f8fec9afcb6117ff29a75d975dc0897db670a4b50",
+      "bytes": 159390,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7025
+    },
+    {
+      "file": "actors/ben/hungry/frame-05.png",
+      "sha256": "c1f8b7e86404e9beceec9b03459cf96c72cc41b548e1cdf2f094d197b606e5b4",
+      "bytes": 152655,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7164
+    },
+    {
+      "file": "actors/ben/hungry/frame-06.png",
+      "sha256": "a2da59abb32e7e5a4f8be48fe7ba9629af41a9b3f158c94e073c0fe0e00f5668",
+      "bytes": 165231,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6927
+    },
+    {
+      "file": "actors/ben/hungry/motion.gif",
+      "sha256": "cd11eb87037ab0e2f795fbd05e71604c51e72ac11746527857963a33cf9118cc",
+      "bytes": 222043,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7357
+    },
+    {
+      "file": "actors/ben/hungry/start.webp",
+      "sha256": "8c0159de8c9aa01beecd084d8fb89e6b6535735b8b72e065df92d3163ebafcaf",
+      "bytes": 45466,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7015
+    },
+    {
+      "file": "actors/ben/sad/final.webp",
+      "sha256": "063520aad48a44db98bf68705e3accc92380a0556cbfd383b396c35db4103f60",
+      "bytes": 44344,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7007
+    },
+    {
+      "file": "actors/ben/sad/frame-01.png",
+      "sha256": "a10769a0d49c6b101bb6a351fc832392a3c5dc20c888562c86b52c3adaa87fda",
+      "bytes": 160148,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6998
+    },
+    {
+      "file": "actors/ben/sad/frame-02.png",
+      "sha256": "03cc13e4cb3a8e52b8ceae2bd1b366fd4d350a2b2d265b13e51517435d5f71b1",
+      "bytes": 160615,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6978
+    },
+    {
+      "file": "actors/ben/sad/frame-03.png",
+      "sha256": "4e490a5ad10f3c8d5d06b61e1b58c8b166d05395be5707c130098129d6e7c639",
+      "bytes": 160422,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6962
+    },
+    {
+      "file": "actors/ben/sad/frame-04.png",
+      "sha256": "16642bfe1c60c3d01e86348ae888d70de35dd1232aa8a7528319a45de87249a1",
+      "bytes": 155454,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7059
+    },
+    {
+      "file": "actors/ben/sad/frame-05.png",
+      "sha256": "f1133aa95057e3ada7e8c204b878e9d08599ca5b4287a29ce6b7ef6b33e5a68a",
+      "bytes": 162092,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6972
+    },
+    {
+      "file": "actors/ben/sad/frame-06.png",
+      "sha256": "98feebe852acb077f9194e4e73bbc4ac23c6a27a332b300fc07103e7cfa9a9c5",
+      "bytes": 157728,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7007
+    },
+    {
+      "file": "actors/ben/sad/motion.gif",
+      "sha256": "b4e8af2d75183b1a6ba805d9ca36f1a145b88a71eaf043f5a5d49dc1cd6e5f7f",
+      "bytes": 229321,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7334
+    },
+    {
+      "file": "actors/ben/sad/start.webp",
+      "sha256": "e9b32232c12471046077ac591fb1d898124b2edb709e61dda14675f290418fa1",
+      "bytes": 45420,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6998
+    },
+    {
+      "file": "actors/ben/thirsty/final.webp",
+      "sha256": "8ae9fabade859baca387ee6ed0bf97024c0544ba4aee1a7e9b5e90639ca7c8fe",
+      "bytes": 43326,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7052
+    },
+    {
+      "file": "actors/ben/thirsty/frame-01.png",
+      "sha256": "d0823d33da6a324332aca8e46155d42d422b8ff3d52b39278428b188ec8af35c",
+      "bytes": 156017,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7053
+    },
+    {
+      "file": "actors/ben/thirsty/frame-02.png",
+      "sha256": "c11912e197e9b4a688ba70de4bf6bf9001a84cb02b2811ea62546a5a784d2c22",
+      "bytes": 156579,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7011
+    },
+    {
+      "file": "actors/ben/thirsty/frame-03.png",
+      "sha256": "baee1441ed27b6ff2a9da15f9630f486d20dc55a2745afbfef249a4f1785ece5",
+      "bytes": 152473,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7095
+    },
+    {
+      "file": "actors/ben/thirsty/frame-04.png",
+      "sha256": "3e476163b1ae40cbd446639966cb9e157e2c43d5581867f1aefc522c6f708945",
+      "bytes": 150788,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7126
+    },
+    {
+      "file": "actors/ben/thirsty/frame-05.png",
+      "sha256": "8c5de2314df829604616be1e5696a800136891b13ff5fad57017dfe8c7a5ea4d",
+      "bytes": 153105,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7058
+    },
+    {
+      "file": "actors/ben/thirsty/frame-06.png",
+      "sha256": "606647e3f732dd08b4450e245d442373c7370ab487bf2b39cf6e294e287fc6a6",
+      "bytes": 155930,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7052
+    },
+    {
+      "file": "actors/ben/thirsty/motion.gif",
+      "sha256": "09791431c3ec62ddda648a8e994b897311a0d730000fe51b4524398f49a0248f",
+      "bytes": 221673,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7321
+    },
+    {
+      "file": "actors/ben/thirsty/start.webp",
+      "sha256": "727a08d8a455a1ca16aebc53a0ea3224a538f811f9471412fbe412614b67edd4",
+      "bytes": 43956,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7053
+    },
+    {
+      "file": "actors/ben/walk/final.webp",
+      "sha256": "68fb8b6af96120fa7291a4103c4700ae4539ae9f4dc801713248ffe1518acc3a",
+      "bytes": 52148,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6808
+    },
+    {
+      "file": "actors/ben/walk/frame-01.png",
+      "sha256": "029cfbe6a7834084e3b9b063e229b0542c9136ed6c87b905c2e388234c9d0b53",
+      "bytes": 172766,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.676
+    },
+    {
+      "file": "actors/ben/walk/frame-02.png",
+      "sha256": "0594cac9739aa6114dca49ce9be04e9dd5cfcd7e53e97940d68ff67f1d2e6721",
+      "bytes": 158571,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7025
+    },
+    {
+      "file": "actors/ben/walk/frame-03.png",
+      "sha256": "0da4d0cf6178f78ab742925730825f24a3da982d2640d24922c11b11b21df235",
+      "bytes": 168427,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6843
+    },
+    {
+      "file": "actors/ben/walk/frame-04.png",
+      "sha256": "711a4846575d51611ed5cd4a732778cc3d37515400ed7a01ace5a052f05bb51f",
+      "bytes": 165698,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6914
+    },
+    {
+      "file": "actors/ben/walk/frame-05.png",
+      "sha256": "75c3450675dcd263459abb6ca7378a6c059a1f31a548c3890f61fbc25b0b9a10",
+      "bytes": 153213,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.7082
+    },
+    {
+      "file": "actors/ben/walk/frame-06.png",
+      "sha256": "a2f65ac3df65fff1ee59a16303c0d4762050517ddd518952c307180eb7fdca69",
+      "bytes": 171139,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6808
+    },
+    {
+      "file": "actors/ben/walk/motion.gif",
+      "sha256": "50dc8cb8ae730850795419c2570c67a2a111afe9a1b3c8e4f2656da7e98b1f01",
+      "bytes": 226422,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7376
+    },
+    {
+      "file": "actors/ben/walk/start.webp",
+      "sha256": "bff09e434c16a240956c3ab8f409192c079b69700f09e0a10af4d2e9717390e7",
+      "bytes": 53250,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.676
+    },
+    {
+      "file": "actors/mia/cold/final.webp",
+      "sha256": "6cdd32540cb8449875249eb972fc4021cceb78dd42d3e005268769d10cb9510b",
+      "bytes": 45108,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6814
+    },
+    {
+      "file": "actors/mia/cold/frame-01.png",
+      "sha256": "2b82ce5acb6bd41848a916dbc2170f7432ef643ed6db8679a019384331bba110",
+      "bytes": 165479,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6486
+    },
+    {
+      "file": "actors/mia/cold/frame-02.png",
+      "sha256": "13d29bf0e4848b1fb6c306475e195e326633b499f847b9cbd78221c3b4fb7b77",
+      "bytes": 168199,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6446
+    },
+    {
+      "file": "actors/mia/cold/frame-03.png",
+      "sha256": "f48908872fe629f50b42b441043c25f55e866392fa1647aead778df8615b0ab5",
+      "bytes": 161218,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6611
+    },
+    {
+      "file": "actors/mia/cold/frame-04.png",
+      "sha256": "6e208443e208d481ecef095c56ad30bc2c9005149385b6443f32563b103ec29d",
+      "bytes": 156833,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6639
+    },
+    {
+      "file": "actors/mia/cold/frame-05.png",
+      "sha256": "1dbe607daf94025aa7fc029471c4f3e8df97e55b1442741fe3588857e3de8d32",
+      "bytes": 157471,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6633
+    },
+    {
+      "file": "actors/mia/cold/frame-06.png",
+      "sha256": "c568f45df6ab7e7b12d27b1371afc02e07b9f64efd619c0c7f5fd1a04907715d",
+      "bytes": 154309,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6814
+    },
+    {
+      "file": "actors/mia/cold/motion.gif",
+      "sha256": "77b8337b130fdf84ae67c1a5e83de3837283f3649547f915529ddd8329d9a2a4",
+      "bytes": 212113,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7255
+    },
+    {
+      "file": "actors/mia/cold/start.webp",
+      "sha256": "363a9323c06bae9b90f406424638f206c31daeb63270099807c172fb5b500ca3",
+      "bytes": 50072,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6486
+    },
+    {
+      "file": "actors/mia/happy/final.webp",
+      "sha256": "9642d89497914b23121a18ce29e2a683625d8570e4b6963bc4f232877117b17d",
+      "bytes": 50396,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6507
+    },
+    {
+      "file": "actors/mia/happy/frame-01.png",
+      "sha256": "5dd32bbd4fbdd5e83aed19b309a6898d17a877facf0df0c769e48e2712d6a10b",
+      "bytes": 167774,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6469
+    },
+    {
+      "file": "actors/mia/happy/frame-02.png",
+      "sha256": "9c502e1762ab6bfc522bf5e1ce03170ad35bd8d49db33f636c8661bbddabd61e",
+      "bytes": 168458,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6509
+    },
+    {
+      "file": "actors/mia/happy/frame-03.png",
+      "sha256": "80e875314f3318b913baf64cdac5386a4d3f892098c50cdfac7f8f2dadf909e2",
+      "bytes": 169116,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6473
+    },
+    {
+      "file": "actors/mia/happy/frame-04.png",
+      "sha256": "665b7e699e24db322b46acac6850271bfa793c2a4df0e44431b9e29175baf8a7",
+      "bytes": 189710,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.5376
+    },
+    {
+      "file": "actors/mia/happy/frame-05.png",
+      "sha256": "2e0421f1261138ab96f18c751ce8c4a1e72705303413e21b5fad1ed177958915",
+      "bytes": 188284,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.5948
+    },
+    {
+      "file": "actors/mia/happy/frame-06.png",
+      "sha256": "2184354a798cd068216fdb80cc069c6c9b3f993d5a40f3145a01394bb2f9cb48",
+      "bytes": 167734,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6507
+    },
+    {
+      "file": "actors/mia/happy/motion.gif",
+      "sha256": "bbf3dddd31a39075ae8311261678357cbbbcc378052f579a84b2b154c588b324",
+      "bytes": 222090,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7306
+    },
+    {
+      "file": "actors/mia/happy/start.webp",
+      "sha256": "616f64eec08bc40ce60dab8dd2115ed438ff810ec024e6030624058ee2f37507",
+      "bytes": 50996,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6469
+    },
+    {
+      "file": "actors/mia/hot/final.webp",
+      "sha256": "4747985752a9639e390ede27cf0febe03a141e9721be3cdf12449fbd56540a16",
+      "bytes": 52754,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6442
+    },
+    {
+      "file": "actors/mia/hot/frame-01.png",
+      "sha256": "62bc876bdc77f0113be53f0854b4551a99a5b9ead19b5eb51e6dfe4029270c48",
+      "bytes": 171614,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6669
+    },
+    {
+      "file": "actors/mia/hot/frame-02.png",
+      "sha256": "0bcee10de0b15ac6d3acb55eddaf6fc16120fa5fada4a0266679642fadabd952",
+      "bytes": 176150,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6596
+    },
+    {
+      "file": "actors/mia/hot/frame-03.png",
+      "sha256": "fbcef963deacf441b058bba701808fa2aa6812fdd95e06133996479293d0eb17",
+      "bytes": 169204,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6714
+    },
+    {
+      "file": "actors/mia/hot/frame-04.png",
+      "sha256": "6ecfc398a44fd2bfd6324b252a39c5c8614facbbaf4cd9bdb6e53f18a0ac2eb2",
+      "bytes": 173267,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6622
+    },
+    {
+      "file": "actors/mia/hot/frame-05.png",
+      "sha256": "eff36a0bf521fab3cbcd6503464638ef672fa75eabac328993efd089188da4f9",
+      "bytes": 180278,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6468
+    },
+    {
+      "file": "actors/mia/hot/frame-06.png",
+      "sha256": "562d4a5e3d14f9759b597e6e4dc82478f5820c0b0ce82920236c2b891925c53e",
+      "bytes": 183127,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6442
+    },
+    {
+      "file": "actors/mia/hot/motion.gif",
+      "sha256": "08b24c4abde5d1e90642012c5a8ea7862febdc52637de38f77553eba8a3da983",
+      "bytes": 232206,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.703
+    },
+    {
+      "file": "actors/mia/hot/start.webp",
+      "sha256": "d11c0d3ecd6e11311e49f515978115563f3734742e308c9fdd5dfd5ba670d26e",
+      "bytes": 48646,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6669
+    },
+    {
+      "file": "actors/mia/hungry/final.webp",
+      "sha256": "428d5893ea042f59b02cc05d44fd2fbfc690da39479ae246a06fdd22e3c9d73a",
+      "bytes": 49890,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6428
+    },
+    {
+      "file": "actors/mia/hungry/frame-01.png",
+      "sha256": "bcec01cc6a48e53de4a4037731dee3fdb9754a1996937050ed995390920a7db6",
+      "bytes": 181013,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6416
+    },
+    {
+      "file": "actors/mia/hungry/frame-02.png",
+      "sha256": "d2e886486f59691e9ed42edd1aec6f5eb97df3d3cdcbb1ec043238dbab4843e7",
+      "bytes": 180326,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.641
+    },
+    {
+      "file": "actors/mia/hungry/frame-03.png",
+      "sha256": "87bfc107651e445883d3556ed68b9ce3d6f998f7b3347c3e4eaed3a6315d4d57",
+      "bytes": 179791,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6449
+    },
+    {
+      "file": "actors/mia/hungry/frame-04.png",
+      "sha256": "54facbdd1bdcb908c8601e9c2d2c235af4cce9b6ab55547f685cab34cd3e94a2",
+      "bytes": 179071,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6471
+    },
+    {
+      "file": "actors/mia/hungry/frame-05.png",
+      "sha256": "cd853a8b9433249ab02989884e0c3b5e38a5b90f91136454025200245e97aeed",
+      "bytes": 178739,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6456
+    },
+    {
+      "file": "actors/mia/hungry/frame-06.png",
+      "sha256": "4cd9eee3bcc419c563ce25d0d7ec7a56c71921a4f1ae4b0160fb104d5a0a30ec",
+      "bytes": 180693,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6428
+    },
+    {
+      "file": "actors/mia/hungry/motion.gif",
+      "sha256": "e839a9717ad35a7c77bdb9deea484fcf83e39144ac054099522d572321601015",
+      "bytes": 241055,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.6805
+    },
+    {
+      "file": "actors/mia/hungry/start.webp",
+      "sha256": "0064688c49a647a88a0e11c8ce70aacde976f224c78c0c65b44e9b478eba6e22",
+      "bytes": 50224,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6416
+    },
+    {
+      "file": "actors/mia/sad/final.webp",
+      "sha256": "a305b860ec2a71c6748a5349b13055c3005637d4f4e70e81dce6805404cb7ff0",
+      "bytes": 49534,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6613
+    },
+    {
+      "file": "actors/mia/sad/frame-01.png",
+      "sha256": "625572c72396b3e5d9365776d0d2a794476d1ad5b9c9c447441a12f207caff70",
+      "bytes": 176779,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6527
+    },
+    {
+      "file": "actors/mia/sad/frame-02.png",
+      "sha256": "1305c95b22d3e9a33d9d6eb6978bea217fe9d5ead3676e333258448f6e56f593",
+      "bytes": 181487,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6462
+    },
+    {
+      "file": "actors/mia/sad/frame-03.png",
+      "sha256": "98c7e1fff40a92c4d80545a07cd6e114824159ad7334281da86c313b19f29153",
+      "bytes": 176634,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6573
+    },
+    {
+      "file": "actors/mia/sad/frame-04.png",
+      "sha256": "f717da066622947f2339f05f91b6cdcf4a934cf2f20b232bbec5f4b3ff53c58b",
+      "bytes": 168106,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6679
+    },
+    {
+      "file": "actors/mia/sad/frame-05.png",
+      "sha256": "f9bf11e20b2c0a42624d32a38b4b72ca63320842ecb1ecdec70eba102560e3f6",
+      "bytes": 172748,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6618
+    },
+    {
+      "file": "actors/mia/sad/frame-06.png",
+      "sha256": "3b0dc0fe3fbe4fc492cd321762ab3b77d528faa5fa24d731d1dee7fb8845796a",
+      "bytes": 173614,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6613
+    },
+    {
+      "file": "actors/mia/sad/motion.gif",
+      "sha256": "d5d8f3ff3151da60c9bf4445c86cf35e897b7ed6db79c83c50dbc3c208d3c03c",
+      "bytes": 232640,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7015
+    },
+    {
+      "file": "actors/mia/sad/start.webp",
+      "sha256": "2c7e57efbee1c34c4bb2a423100c7d7a760cb1a5a0fe413c00904be73b9a9dad",
+      "bytes": 50984,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6527
+    },
+    {
+      "file": "actors/mia/thirsty/final.webp",
+      "sha256": "e4d19f8866bb6ba74e27efd8f7094f1cb8bcdb5e97bc05b697b9004dd648b62d",
+      "bytes": 48612,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.669
+    },
+    {
+      "file": "actors/mia/thirsty/frame-01.png",
+      "sha256": "2528eb7b531103f21a1cee975188f2336f63c4f149ca7b605f46696b25021e3e",
+      "bytes": 171865,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6665
+    },
+    {
+      "file": "actors/mia/thirsty/frame-02.png",
+      "sha256": "965249e8ace25eb84c560772fa47447e751eb04ce0757392e47662dff65711bb",
+      "bytes": 174876,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6574
+    },
+    {
+      "file": "actors/mia/thirsty/frame-03.png",
+      "sha256": "b34cb67c988a6f4798be3966e36d49d3ab4381f98c82dca22037e773f6a3eba6",
+      "bytes": 171116,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6671
+    },
+    {
+      "file": "actors/mia/thirsty/frame-04.png",
+      "sha256": "ae480028d4fbd9c3d7334d38d8dea8df28e0aa5b5775adbf75e20966d5866038",
+      "bytes": 168787,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.67
+    },
+    {
+      "file": "actors/mia/thirsty/frame-05.png",
+      "sha256": "2c0cedad99b79b267dcc7601408090e6f5743ef195290e29e5c29410bce47591",
+      "bytes": 171046,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6632
+    },
+    {
+      "file": "actors/mia/thirsty/frame-06.png",
+      "sha256": "5e378e051f866fbf55eecd11101d6e1359442a3137f2bfe8ea2077ff039c0f33",
+      "bytes": 170569,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.669
+    },
+    {
+      "file": "actors/mia/thirsty/motion.gif",
+      "sha256": "49d900c36861ae8f63e00010dc4a27db38c81ca3aa8fd4ccf51e16fb203a77e0",
+      "bytes": 227053,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.7089
+    },
+    {
+      "file": "actors/mia/thirsty/start.webp",
+      "sha256": "c0c023a1871d06c0edd960708b004dda59d3c7879b27d826b41649c4f0db82c4",
+      "bytes": 48834,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6665
+    },
+    {
+      "file": "actors/mia/walk/final.webp",
+      "sha256": "c1e97ac4999327047f760afa860c5eefcaca734d523d87ed9a06c366d4302d74",
+      "bytes": 56478,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6361
+    },
+    {
+      "file": "actors/mia/walk/frame-01.png",
+      "sha256": "71a0c52544b97d7d9cd8ec98bcc099e9eeb6d2b39b9fc81fbbb5959c25d28ea8",
+      "bytes": 189883,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6335
+    },
+    {
+      "file": "actors/mia/walk/frame-02.png",
+      "sha256": "ba0833edeecb86af97b6a97abf779621e61da2a369e63ee3997ddc89e677302b",
+      "bytes": 170056,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6658
+    },
+    {
+      "file": "actors/mia/walk/frame-03.png",
+      "sha256": "a65c02f6dc541c459375c131aa6ea7c46d34f1a238ee9b6c8ae14693c72b5c8f",
+      "bytes": 184463,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6475
+    },
+    {
+      "file": "actors/mia/walk/frame-04.png",
+      "sha256": "49039e40226f0dafe8a8ac8ee36fac50d2e07870c6b3e3817a41dbd1e625d785",
+      "bytes": 183907,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6433
+    },
+    {
+      "file": "actors/mia/walk/frame-05.png",
+      "sha256": "9fd71556c4221bcea8c656ceb0e0b534fdbefd6a177145c3eb506247c10733f3",
+      "bytes": 173274,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.66
+    },
+    {
+      "file": "actors/mia/walk/frame-06.png",
+      "sha256": "f720f22e6830384c123755bdd03e2464d65d5eeb084f9c4d899baf7834192163",
+      "bytes": 187492,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6361
+    },
+    {
+      "file": "actors/mia/walk/motion.gif",
+      "sha256": "5bd484d97ce95e350bc5de7dbd64ac717d5416cffae8e3469dffd04ee0bd374e",
+      "bytes": 229809,
+      "width": 400,
+      "height": 520,
+      "frames": 6,
+      "transparentFraction": 0.6805
+    },
+    {
+      "file": "actors/mia/walk/start.webp",
+      "sha256": "3b070d07fb36b58de3097942be9e563bf01fca098f0aa2e99f8a805a322489f9",
+      "bytes": 56974,
+      "width": 400,
+      "height": 520,
+      "frames": 1,
+      "transparentFraction": 0.6335
+    },
+    {
+      "file": "audio/balloon.wav",
+      "sha256": "52438b543f5c121a1d72707fc0935e2b492511b936cc5bd6ae8f35385dc12b80",
+      "bytes": 48588
+    },
+    {
+      "file": "audio/breeze.wav",
+      "sha256": "c65a172d8ba00d871a1d1f70f29f7e5f6e08f6c4fec7c67977a5c4e671f56d7d",
+      "bytes": 33976
+    },
+    {
+      "file": "audio/manifest.json",
+      "sha256": "08c0ccfbda2d704b4ce1843a97fccb8963f545904ea96632461970968bdbff2a",
+      "bytes": 1931
+    },
+    {
+      "file": "audio/water.wav",
+      "sha256": "749e2be8071af99d9950b61c9dacc0d24b4f8969a9cd12680d56bb641021c286",
+      "bytes": 119148
+    },
+    {
+      "file": "backgrounds/park.webp",
+      "sha256": "6663d4fc022a7241cdebcb1ef7743d995f3c106b00aca36dd7bc36f105603002",
+      "bytes": 300328,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/changes.webp",
+      "sha256": "f1b6768dbb6c7fe1bec4c4c810d07ad0d745d88ba5e946e801613d4712e1c78d",
+      "bytes": 105054,
+      "width": 768,
+      "height": 342,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/explorer.webp",
+      "sha256": "c2e7031981630d42abc05247a3d38d42ca6ee1616a0a87ddbc76450cbcb41954",
+      "bytes": 96652,
+      "width": 768,
+      "height": 341,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/finish.webp",
+      "sha256": "0f347c17ed6352b44d8786daa0379aeb6e5fdc1921f957e34cd16b5389883071",
+      "bytes": 108112,
+      "width": 768,
+      "height": 341,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/fix.webp",
+      "sha256": "dd7a3c74553ca02fcbcb8f9a64e857e229f72aaad57e1295ed41a72a451f3d43",
+      "bytes": 91250,
+      "width": 768,
+      "height": 342,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/lesson.webp",
+      "sha256": "848a0980462a7d249e1dcdac37a6c4d7d1cb4ce1c079ab276e1673b6525f98d0",
+      "bytes": 104892,
+      "width": 768,
+      "height": 341,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "covers/maker.webp",
+      "sha256": "395ae55ef5c7c8469b8fc9cbcf89b12fa8898053e357c1d87dd3deeeffb33476",
+      "bytes": 114818,
+      "width": 768,
+      "height": 341,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "park-assets.js",
+      "sha256": "c4b4ec3fdd87355e10eb3e4161d81fdbcd915ecec4d42c9d3a877b0d55e9ba45",
+      "bytes": 4335
+    },
+    {
+      "file": "props/balloons.webp",
+      "sha256": "d48e6b26f80c9b8acc6cf56c0227d5e9d83ed9d920815e992e66618e6a0458cb",
+      "bytes": 36522,
+      "width": 353,
+      "height": 468,
+      "frames": 1,
+      "transparentFraction": 0.4787
+    },
+    {
+      "file": "props/footprints.webp",
+      "sha256": "88210024a19886931abd1680ebbf41ccba2ac592a1d7cad7cc5f1d2f60ce4be3",
+      "bytes": 41208,
+      "width": 419,
+      "height": 340,
+      "frames": 1,
+      "transparentFraction": 0.2091
+    },
+    {
+      "file": "props/fountain.webp",
+      "sha256": "b58d55abab7760a207f567056bd58be72f177e0676492da44e2642b2c63c0584",
+      "bytes": 31590,
+      "width": 360,
+      "height": 436,
+      "frames": 1,
+      "transparentFraction": 0.4329
+    },
+    {
+      "file": "props/picnic.webp",
+      "sha256": "40bd18f7137f4b7fe1d808c832edb42902d0c845980759d1ef749163e0f6284b",
+      "bytes": 70176,
+      "width": 430,
+      "height": 460,
+      "frames": 1,
+      "transparentFraction": 0.2004
+    },
+    {
+      "file": "props/pinwheel-rotor.webp",
+      "sha256": "79c62c7bad043db89e46b0428df8b02b873b921d6be05e1863f5bb113481c552",
+      "bytes": 101818,
+      "width": 747,
+      "height": 758,
+      "frames": 1,
+      "transparentFraction": 0.3941
+    },
+    {
+      "file": "props/pinwheel-stand.webp",
+      "sha256": "b012ee92e6eb11953fa02bbd97f3a7a11c437df1c723604e0cafb3e305da5815",
+      "bytes": 24668,
+      "width": 82,
+      "height": 771,
+      "frames": 1,
+      "transparentFraction": 0.0944
+    },
+    {
+      "file": "props/pinwheel.webp",
+      "sha256": "1d1bca130600b74eeb5597a3b6fa413b50db95a63e46a35ff06eab1d26fbf80c",
+      "bytes": 33042,
+      "width": 318,
+      "height": 447,
+      "frames": 1,
+      "transparentFraction": 0.4681
+    },
+    {
+      "file": "props/sun.webp",
+      "sha256": "724288e561d1157cbb284c6913ff33122da2a2625904f9ecfc193c6177d72a73",
+      "bytes": 36276,
+      "width": 420,
+      "height": 416,
+      "frames": 1,
+      "transparentFraction": 0.4039
+    },
+    {
+      "file": "PROVENANCE.md",
+      "sha256": "9f1643d726a203a8569bd120b4d79b3bcb9c1854cb769a72f0b44058c7c8fd3c",
+      "bytes": 2862
+    },
+    {
+      "file": "sources/ben-cold.png",
+      "sha256": "7342df0039a819b5481ca871fb9bb1ee07875f9369690943582803b9c898c663",
+      "bytes": 1832594,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.776
+    },
+    {
+      "file": "sources/ben-hot.png",
+      "sha256": "26e30e66b7e9b9cb22ef2fd46c4a49770ac84799e3c8bf698ead8d894be1b52d",
+      "bytes": 1913156,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7472
+    },
+    {
+      "file": "sources/ben-hungry.png",
+      "sha256": "c2b3ab2645892ad5e146557753610793178b98af6be1397f8757d7d1da91e06a",
+      "bytes": 1819782,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7795
+    },
+    {
+      "file": "sources/ben-sad.png",
+      "sha256": "70b494f092dd4041f6cf7ccc8a298f694d1adff1a9dd476105653d0e8cd8fac7",
+      "bytes": 1841801,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7654
+    },
+    {
+      "file": "sources/ben-thirsty.png",
+      "sha256": "ee1c968cecfac7eeab5410f92c2362c78cf4b96e56989b98cab2a6b19dbb1710",
+      "bytes": 1767025,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7905
+    },
+    {
+      "file": "sources/ben-walk.png",
+      "sha256": "61adf8e030be75dd7269df7aeaaedfaf9d0e3d6fcd9e7801a9ba849c72873612",
+      "bytes": 1920671,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.742
+    },
+    {
+      "file": "sources/covers.png",
+      "sha256": "8cc72cd503d6e59548bfe3f2ab7e2e5c9c53ff83d8222b5bfff48f08284476fa",
+      "bytes": 2883585,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "sources/generations.json",
+      "sha256": "00aed34bd21187059520056db4f52f1913d05bef73fcd4bb85cc7018109b328d",
+      "bytes": 22073
+    },
+    {
+      "file": "sources/mia-cold.png",
+      "sha256": "0cc8a6daa2b94defe8a613f4f7e83ea733dd2aa04353850c11095b77371f94de",
+      "bytes": 1917805,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.6394
+    },
+    {
+      "file": "sources/mia-happy.png",
+      "sha256": "218c8db6e52f0326ac14a4d0f88731386a6b622f9a4840ada236bc93f5506968",
+      "bytes": 1943288,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.6604
+    },
+    {
+      "file": "sources/mia-hot.png",
+      "sha256": "8a73f67d6518cfa87da6233c4182f40147885e787e83764ea93bdd4ca75673df",
+      "bytes": 1866698,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7418
+    },
+    {
+      "file": "sources/mia-sad.png",
+      "sha256": "e6b39c70fe6b8c7f1c5058edc4e54a7bb680a87e57bd7b728f9fb8d5c3c0f32b",
+      "bytes": 1838885,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7534
+    },
+    {
+      "file": "sources/mia-thirsty.png",
+      "sha256": "89d4977b091b81ec7b26ca4bbd126e038d9eb6a3a9024a175fe5d236e3b47e9c",
+      "bytes": 1824894,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7612
+    },
+    {
+      "file": "sources/mia-walk-alpha.png",
+      "sha256": "0a837b386bb4f64df5404f68abdb20c07696a257512e35c72f6d2c11c5cd4df2",
+      "bytes": 1933357,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.7281
+    },
+    {
+      "file": "sources/mia-walk.png",
+      "sha256": "57424e7f1b641fb3c7ef21df291c3ba878bec92efd8fc23ef0b3beb9a1daeecc",
+      "bytes": 2006771,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "sources/park.png",
+      "sha256": "8bccc38253429e67fbccb71b725d188dc7ef82839c728dc988320e4e14cc8bc2",
+      "bytes": 2119335,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.0
+    },
+    {
+      "file": "sources/pinwheel-generation.json",
+      "sha256": "7398c44182acce0e8b743c51daf408db970a479ca847fb1ba3841ddc7a5a6941",
+      "bytes": 956
+    },
+    {
+      "file": "sources/pinwheel-layers.png",
+      "sha256": "e6845e1b277339b28f7f8e40e959d7d5cac70572b4af0fcfee318f3968a16710",
+      "bytes": 761982,
+      "width": 1774,
+      "height": 887,
+      "frames": 1,
+      "transparentFraction": 0.7433
+    },
+    {
+      "file": "sources/props.png",
+      "sha256": "b6d43fc7716c71a1433bb1f8fb0f87a5e01fd19a4f42988775919ee4c8078d3f",
+      "bytes": 2067285,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.5892
+    },
+    {
+      "file": "sources/ui-alpha.png",
+      "sha256": "6b1a859162b9c532aa53f205d254ec5c21bc076e2b25077bac78a18dce96d2b9",
+      "bytes": 1560855,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.5881
+    },
+    {
+      "file": "sources/ui.png",
+      "sha256": "dcd82d32c2b2e76b590411d5b54b9e8eabd766b8a3ac83a6557b2693be43512e",
+      "bytes": 1775083,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1,
+      "transparentFraction": 0.0105
+    },
+    {
+      "file": "ui/avatar.webp",
+      "sha256": "5f283ba0105a35347b5f1b541fed8c68da1aca76ca9aeb1fac8526552747fb12",
+      "bytes": 27410,
+      "width": 400,
+      "height": 409,
+      "frames": 1,
+      "transparentFraction": 0.1907
+    },
+    {
+      "file": "ui/button-blue.webp",
+      "sha256": "d6a60758658e50485edade784996d5ae5480d6845e61ebed995c2fdd973ec901",
+      "bytes": 16268,
+      "width": 482,
+      "height": 174,
+      "frames": 1,
+      "transparentFraction": 0.0562
+    },
+    {
+      "file": "ui/button-gold.webp",
+      "sha256": "51b47faa995bae73379a8d41aa391d002590c6fc3e09833c3762d6322cabf97b",
+      "bytes": 14230,
+      "width": 482,
+      "height": 175,
+      "frames": 1,
+      "transparentFraction": 0.055
+    },
+    {
+      "file": "ui/icons/back.svg",
+      "sha256": "707530968706cf2a1e0b04ed3188b73cc0159e9893466fa1ee4ea8b5393ff65f",
+      "bytes": 196
+    },
+    {
+      "file": "ui/icons/done.svg",
+      "sha256": "a7b31ddebf0157449e1dab569738e5b4670f255954f5a7cc95701d3ca7e20b97",
+      "bytes": 185
+    },
+    {
+      "file": "ui/icons/help.svg",
+      "sha256": "ca59350ea023570efca01dc78413bc51e194f93f6c55fcff9235ee1f4789272c",
+      "bytes": 210
+    },
+    {
+      "file": "ui/icons/keep.svg",
+      "sha256": "9c316985305785c5975737107a00e8324210eda9d59189ecb305c068d5c8f389",
+      "bytes": 214
+    },
+    {
+      "file": "ui/icons/listen.svg",
+      "sha256": "1ba3091eb3f34909659e27047d6b17a7e2fb35078f4b14f9f83017a8844273b8",
+      "bytes": 223
+    },
+    {
+      "file": "ui/icons/mic.svg",
+      "sha256": "099a7be659017542cf3410d2b1d2ee42c1e4879fb464644bf384df25f04ddf9e",
+      "bytes": 258
+    },
+    {
+      "file": "ui/icons/music.svg",
+      "sha256": "54395ab2ce01324e93122d135e1486b9aee86676a4d3ee21103c9bbe810a0dc7",
+      "bytes": 261
+    },
+    {
+      "file": "ui/icons/next.svg",
+      "sha256": "7835008571a5f0f5cbf6b610c6dceb8e05d0108aff2961db81acdaf2e88d94af",
+      "bytes": 197
+    },
+    {
+      "file": "ui/icons/play.svg",
+      "sha256": "ba416d13943bcfb2b47382c060866d796fc44516720498b1444a62770d9e6c56",
+      "bytes": 189
+    },
+    {
+      "file": "ui/icons/remove.svg",
+      "sha256": "90e521cace43b8fc7fb54aec7d1622c55eede83ff4a40fcc462a62732561c2a5",
+      "bytes": 196
+    },
+    {
+      "file": "ui/icons/replay.svg",
+      "sha256": "76917694475dc893751c80c7280256c4f722dcdc44225630c2f71fac5567fec9",
+      "bytes": 205
+    },
+    {
+      "file": "ui/icons/stop.svg",
+      "sha256": "4bee69812e0c0a7963ec557561de553fffb44c1e80374446ef3e177a35876008",
+      "bytes": 187
+    },
+    {
+      "file": "ui/icons/swap.svg",
+      "sha256": "569e2cbf8f0b8a23d9028a5497b9a780f56b6ce4d187ba4a0bf8f428d2c43766",
+      "bytes": 197
+    },
+    {
+      "file": "ui/photo.webp",
+      "sha256": "f20ef94a88dce0c4d49b1e95b60fc8a23bda03c0c659722f3c0a90f358f3d07c",
+      "bytes": 18004,
+      "width": 472,
+      "height": 366,
+      "frames": 1,
+      "transparentFraction": 0.0122
+    },
+    {
+      "file": "ui/progress.webp",
+      "sha256": "19370046ffa2ea087ee3c9b8bc989145bdabd81c7a729cbbf9b4faacfd60069b",
+      "bytes": 10456,
+      "width": 484,
+      "height": 135,
+      "frames": 1,
+      "transparentFraction": 0.0409
+    },
+    {
+      "file": "ui/speech.webp",
+      "sha256": "1a843104402fb9a115aecc48ec168bfea0be44cf1e05982c3157f22db027bba0",
+      "bytes": 15694,
+      "width": 483,
+      "height": 226,
+      "frames": 1,
+      "transparentFraction": 0.1272
+    }
+  ],
+  "actors": {
+    "ben": {
+      "happy": {
+        "motion": "actors/ben/happy/motion.gif",
+        "still": "actors/ben/happy/final.webp",
+        "start": "actors/ben/happy/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "reusedFrom": "assets/unit5/lesson1/actors/happy"
+      },
+      "sad": {
+        "motion": "actors/ben/sad/motion.gif",
+        "still": "actors/ben/sad/final.webp",
+        "start": "actors/ben/sad/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "hungry": {
+        "motion": "actors/ben/hungry/motion.gif",
+        "still": "actors/ben/hungry/final.webp",
+        "start": "actors/ben/hungry/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "thirsty": {
+        "motion": "actors/ben/thirsty/motion.gif",
+        "still": "actors/ben/thirsty/final.webp",
+        "start": "actors/ben/thirsty/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "hot": {
+        "motion": "actors/ben/hot/motion.gif",
+        "still": "actors/ben/hot/final.webp",
+        "start": "actors/ben/hot/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "cold": {
+        "motion": "actors/ben/cold/motion.gif",
+        "still": "actors/ben/cold/final.webp",
+        "start": "actors/ben/cold/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "walk": {
+        "motion": "actors/ben/walk/motion.gif",
+        "still": "actors/ben/walk/final.webp",
+        "start": "actors/ben/walk/start.webp",
+        "durationMs": 720,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [
+          0,
+          360
+        ],
+        "loop": true
+      }
+    },
+    "mia": {
+      "happy": {
+        "motion": "actors/mia/happy/motion.gif",
+        "still": "actors/mia/happy/final.webp",
+        "start": "actors/mia/happy/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          3
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "sad": {
+        "motion": "actors/mia/sad/motion.gif",
+        "still": "actors/mia/sad/final.webp",
+        "start": "actors/mia/sad/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "hungry": {
+        "motion": "actors/mia/hungry/motion.gif",
+        "still": "actors/mia/hungry/final.webp",
+        "start": "actors/mia/hungry/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "reusedFrom": "assets/unit5/lesson1/actors/hungry"
+      },
+      "thirsty": {
+        "motion": "actors/mia/thirsty/motion.gif",
+        "still": "actors/mia/thirsty/final.webp",
+        "start": "actors/mia/thirsty/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "hot": {
+        "motion": "actors/mia/hot/motion.gif",
+        "still": "actors/mia/hot/final.webp",
+        "start": "actors/mia/hot/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "cold": {
+        "motion": "actors/mia/cold/motion.gif",
+        "still": "actors/mia/cold/final.webp",
+        "start": "actors/mia/cold/start.webp",
+        "durationMs": 1200,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          140,
+          160,
+          200,
+          220,
+          220,
+          260
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [],
+        "loop": false
+      },
+      "walk": {
+        "motion": "actors/mia/walk/motion.gif",
+        "still": "actors/mia/walk/final.webp",
+        "start": "actors/mia/walk/start.webp",
+        "durationMs": 720,
+        "frames": 6,
+        "sourceFrameOrder": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "frameDurations": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "anchor": [
+          200,
+          508
+        ],
+        "contactsMs": [
+          0,
+          360
+        ],
+        "loop": true
+      }
+    }
+  },
+  "voice": "Reuse exact twelve approved Higgs/Belinda sentence recordings from assets/unit5/lesson1/audio/manifest.json. No regeneration.",
+  "sourceTool": "Built-in image_gen; Pillow native crop/register/GIF export. Penpot/OpenToonz editors not executed."
+}

@@ -1,0 +1,14 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "status": "PASS",
+  "nativeTouchActorToAction": true,
+  "keyboardSlider": true,
+  "classNextKeepsMode": true,
+  "progressAPISeparation": {
+    "best": 3,
+    "separate": true,
+    "restored": 3
+  },
+  "scope": "Progress API persistence isolation; full gameplay completion separately evidenced by runtime report",
+  "errors": []
+}

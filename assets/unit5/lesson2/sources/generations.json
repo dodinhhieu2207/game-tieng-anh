@@ -1,0 +1,207 @@
+[
+  {
+    "key": "park",
+    "prompt": "Create a polished bright preschool app game park background, landscape1536x1024. Match reference image lush inviting 2.5D painterly material and teal/coral/gold accents. Spacious empty central grass clearing and gently curving sandy path across lower third for two added characters. Rounded trees and flowerbeds at outer edges, distant picnic canopy left edge, small playground far right edge. Clear sunny blue sky occupies top30%, soft sunlit shadows. Quiet generous center60% for gameplay. No characters, no text, no interface, no baked movable props. Original scene for Feelings at the Park.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/backgrounds/v3/menu.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-d186e70d-73f7-4c22-b82d-096dbe5ea6ca.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/park.png",
+    "sourceSHA256": "8bccc38253429e67fbccb71b725d188dc7ef82839c728dc988320e4e14cc8bc2"
+  },
+  {
+    "key": "ben-hot",
+    "prompt": "Production illustration-story game asset. Transparent RGBA. Exact 3 columns x 2 rows six-frame sprite sheet, 1536x1024, each cell512x512. Full body, generous padding, consistent character scale, shoes aligned near bottom each cell. No labels, no grid lines, no scenery, no shadows outside body. Preserve reference identity and clothing exactly. Actual anatomical acting in six distinct poses, not rotated/scaled still. Order left-to-right top-to-bottom. Reference is Ben, curly-haired boy coral pocket shirt/navy shorts. Sequence becoming HOT after running in sun:1 neutral relaxed,2 notices warmth brow raised,3 hand lifting to brow,4 wipes forehead with small sweat drop,5 fans cheek with hand looking warm,6 hand fanning and tired warm expression. Two hands only, feet grounded, recognisable hot not angry.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-8406d619-1d6e-44dd-ba27-44674baf1f3a.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-hot.png",
+    "sourceSHA256": "26e30e66b7e9b9cb22ef2fd46c4a49770ac84799e3c8bf698ead8d894be1b52d"
+  },
+  {
+    "key": "mia-cold",
+    "prompt": "Production illustration-story game asset. Transparent RGBA. Exact 3 columns x 2 rows six-frame sprite sheet, 1536x1024, each cell512x512. Full body, generous padding, consistent character scale, shoes aligned near bottom each cell. No labels, no grid lines, no scenery, no shadows outside body. Preserve reference identity and clothing exactly. Actual anatomical acting in six distinct poses, not rotated/scaled still. Order left-to-right top-to-bottom. Reference is Mia purple shirt/coral skirt/teal tights pigtails. Sequence becoming COLD in breeze:1 relaxed,2 feels chill,3 arms start crossing,4 hugs upper arms shoulders raised,5 gentle shiver knees together,6 visibly chilly hugging arms with small tremble pose. Keep full clothes same, no extra jacket or snow or symbols.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-d6be29b4-4e3c-4d4f-b4c8-de53d8e7d959.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-cold.png",
+    "sourceSHA256": "0cc8a6daa2b94defe8a613f4f7e83ea733dd2aa04353850c11095b77371f94de"
+  },
+  {
+    "key": "props",
+    "prompt": "Production stylized-concept preschool park prop atlas with transparent RGBA background. 1536x1024 exact3columns2rows, six separate centered objects each entirely contained512square cell and generous50pxpadding. Same polished warm handpainted 2.5D mobile game aesthetic teal/coral/gold. Cell1 friendly golden sun with rounded rays(no face). Cell2 mint/coral four-blade pinwheel front-facing on woodstick. Cell3 three shiny pastel balloons with attached strings anchored to small golden ring weight. Cell4 open wicker picnic basket with redgingham cloth and visible apple and sandwich. Cell5 short turquoise park drinking fountain sideview with silver spout,no water so animation adds stream. Cell6 pair of small coral child sneaker footprint markers on transparent ground. No text, no rectangle panels, no scenery, no shadows crossingcells.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-cbc08fc6-8557-42cc-92a9-543a5bb893b9.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/props.png",
+    "sourceSHA256": "b6d43fc7716c71a1433bb1f8fb0f87a5e01fd19a4f42988775919ee4c8078d3f"
+  },
+  {
+    "key": "ben-sad",
+    "prompt": "Production illustration-story sprite sheet for game. Native transparent RGBA. 1536x1024 exact3columns2rows of six512square cells. Full body centered consistent scale, generouspadding, shoes same baseline acrosscells, front-facing. Reference Ben curly brownhair coral pocketTshirt/navyshorts/creamshoes. Preserve identity/clothes exactly. No background,labels,props outside action,gridlines. Actualsix distinct anatomical poses not transforms. Readingorder left-righttop-bottom. 1 neutral smile,2 notices balloon driftingaway with eyes lifting,3 eyebrows raise in concern and smile fades,4 mouth turns down and shoulders droop,5 looks down sadly hand near chest,6 clearly SAD with little teary eyes, gentle mouthdown, no crying river.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-958264e3-ebc4-469d-aaff-64d6c3784b02.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-sad.png",
+    "sourceSHA256": "70b494f092dd4041f6cf7ccc8a298f694d1adff1a9dd476105653d0e8cd8fac7"
+  },
+  {
+    "key": "ben-hungry",
+    "prompt": "Production illustration-story sprite sheet for game. Native transparent RGBA. 1536x1024 exact3columns2rows of six512square cells. Full body centered consistent scale, generouspadding, shoes same baseline acrosscells, front-facing. Reference Ben curly brownhair coral pocketTshirt/navyshorts/creamshoes. Preserve identity/clothes exactly. No background,labels,props outside action,gridlines. Actualsix distinct anatomical poses not transforms. Readingorder left-righttop-bottom. 1 neutral,2 looks down at tummy,3 one hand moves to stomach,4 bothhands gently pat tummy,5 leans forward eyes look toward picnic,6 clearly HUNGRY hopefulexpression onehand rubbingtummy tongue slight atlip.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-160c34d8-7dec-47a4-a9d0-56871de64639.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-hungry.png",
+    "sourceSHA256": "c2b3ab2645892ad5e146557753610793178b98af6be1397f8757d7d1da91e06a"
+  },
+  {
+    "key": "ben-thirsty",
+    "prompt": "Production illustration-story sprite sheet for game. Native transparent RGBA. 1536x1024 exact3columns2rows of six512square cells. Full body centered consistent scale, generouspadding, shoes same baseline acrosscells, front-facing. Reference Ben curly brownhair coral pocketTshirt/navyshorts/creamshoes. Preserve identity/clothes exactly. No background,labels,props outside action,gridlines. Actualsix distinct anatomical poses not transforms. Readingorder left-righttop-bottom. 1 neutral,2 feelsdry lips slightly parted,3 lifts hand to throat,4 hand rests atthroat tiredexpression,5 gently swallow otherhand rests belly,6 clearly THIRSTY drymouth handthroat looking toward water, no drinkingvessel.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-6049000a-a31c-4cbf-82b7-393a70bed00d.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-thirsty.png",
+    "sourceSHA256": "ee1c968cecfac7eeab5410f92c2362c78cf4b96e56989b98cab2a6b19dbb1710"
+  },
+  {
+    "key": "ben-cold",
+    "prompt": "Production illustration-story sprite sheet for game. Native transparent RGBA. 1536x1024 exact3columns2rows of six512square cells. Full body centered consistent scale, generouspadding, shoes same baseline acrosscells, front-facing. Reference Ben curly brownhair coral pocketTshirt/navyshorts/creamshoes. Preserve identity/clothes exactly. No background,labels,props outside action,gridlines. Actualsix distinct anatomical poses not transforms. Readingorder left-righttop-bottom. 1 neutral,2 notices chilly breeze,3 shoulders rise arms beginningcross,4 hugsupperarms,5 kneesclose slightshiver,6 clearly COLD gentle teethchatter shouldersup armscrossed. No newclothes/snow.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-3de11730-f09c-4d78-9068-0f3d55c7d7ab.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-cold.png",
+    "sourceSHA256": "7342df0039a819b5481ca871fb9bb1ee07875f9369690943582803b9c898c663"
+  },
+  {
+    "key": "mia-happy",
+    "prompt": "Production illustration-story game sprite atlas. Native transparent RGBA. 1536x1024 exact3columns2rows six512squarecells. Fullbody consistent proportions/scale and feetbaseline, generouspadding. Preserve reference Mia's exact pigtails, purpleTshirt, coral skirt, teal tights, creamshoes. No scene,text,gridlines. Six actual different anatomical poses in readingorder, not six transforms. Becoming HAPPY while watching balloons:1 neutral,2 eyes lift expectantly,3 smilegrows,4 arms lifting joyful,5 armswide happy grin,6 hands raised either side and broad friendly smile groundedfeet.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-2052e8f8-6882-40dd-bc7a-93c48e985207.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-happy.png",
+    "sourceSHA256": "218c8db6e52f0326ac14a4d0f88731386a6b622f9a4840ada236bc93f5506968"
+  },
+  {
+    "key": "mia-sad",
+    "prompt": "Production illustration-story game sprite atlas. Native transparent RGBA. 1536x1024 exact3columns2rows six512squarecells. Fullbody consistent proportions/scale and feetbaseline, generouspadding. Preserve reference Mia's exact pigtails, purpleTshirt, coral skirt, teal tights, creamshoes. No scene,text,gridlines. Six actual different anatomical poses in readingorder, not six transforms. Becoming SAD after balloon floatsaway:1 neutral,2 eyeslookup surprised,3 smilefades browconcerned,4 shouldersdroop mouthdown,5 on hand nearheart lookingdown,6 clear sadface smalltears wateryeyes, no hugecrying.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-70239c61-f8fa-42bc-845f-06dc02022be4.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-sad.png",
+    "sourceSHA256": "e6b39c70fe6b8c7f1c5058edc4e54a7bb680a87e57bd7b728f9fb8d5c3c0f32b"
+  },
+  {
+    "key": "mia-thirsty",
+    "prompt": "Production illustration-story game sprite atlas. Native transparent RGBA. 1536x1024 exact3columns2rows six512squarecells. Fullbody consistent proportions/scale and feetbaseline, generouspadding. Preserve reference Mia's exact pigtails, purpleTshirt, coral skirt, teal tights, creamshoes. No scene,text,gridlines. Six actual different anatomical poses in readingorder, not six transforms. Becoming THIRSTY:1 relaxed,2 mouthopens slightly drylips,3 handliftsto throat,4 handthroat lookingtoward fountain,5 swallow tiredexpression,6 drymouth open onehandthroat eyeslookwater. No cups/newprops.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-e2cea7d7-e54f-4dd6-a842-028899269a70.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-thirsty.png",
+    "sourceSHA256": "89d4977b091b81ec7b26ca4bbd126e038d9eb6a3a9024a175fe5d236e3b47e9c"
+  },
+  {
+    "key": "mia-hot",
+    "prompt": "Production illustration-story game sprite atlas. Native transparent RGBA. 1536x1024 exact3columns2rows six512squarecells. Fullbody consistent proportions/scale and feetbaseline, generouspadding. Preserve reference Mia's exact pigtails, purpleTshirt, coral skirt, teal tights, creamshoes. No scene,text,gridlines. Six actual different anatomical poses in readingorder, not six transforms. Becoming HOT in sunshine afterrunning:1 neutral,2 noticeswarmth,3 handliftstobrow,4 wipesforehead smallsweatdrop,5 fans cheek,6 clearlywarm tiredfanning pose, rosycheeks notanger.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-0c821526-691b-41a0-b3a8-defc40da75d5.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-hot.png",
+    "sourceSHA256": "8a73f67d6518cfa87da6233c4182f40147885e787e83764ea93bdd4ca75673df"
+  },
+  {
+    "key": "ben-walk",
+    "prompt": "Production illustration-story full-body game animation sixframeatlas.1536x1024 exact3columns2rows of512squarecells, transparentRGBA. Preserve exact reference identity/clothing. Consistent height feetbaseline and fullbody padding. Character in gentle threequarterrightview strolling: frames1 rightfootforward leftarmforward heelcontact;2 passingpose rightfootplants leftfootlift;3 leftfootforward midstride;4 leftheelcontact rightarmforward;5 leftfootplants rightfootlift passingpose;6 rightfootforward beginningcycle. Real alternating legs and counter swinging arms, no static duplicate/rotation/scale. No grid,text,scene,props. Ben curlybrownhaired boy coralpocketshirt navyshorts creamshoes.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-5149ba70-efce-4684-aa40-1a0390095a12.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ben-walk.png",
+    "sourceSHA256": "61adf8e030be75dd7269df7aeaaedfaf9d0e3d6fcd9e7801a9ba849c72873612"
+  },
+  {
+    "key": "mia-walk",
+    "prompt": "Production illustration-story full-body game animation sixframeatlas.1536x1024 exact3columns2rows of512squarecells, transparentRGBA. Preserve exact reference identity/clothing. Consistent height feetbaseline and fullbody padding. Character in gentle threequarterrightview strolling: frames1 rightfootforward leftarmforward heelcontact;2 passingpose rightfootplants leftfootlift;3 leftfootforward midstride;4 leftheelcontact rightarmforward;5 leftfootplants rightfootlift passingpose;6 rightfootforward beginningcycle. Real alternating legs and counter swinging arms, no static duplicate/rotation/scale. No grid,text,scene,props. Mia pigtailgirl purpleshirt coralskirt tealtights creamshoes.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-ae2414f0-c3cc-448d-b003-3712c5b59af8.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-walk.png",
+    "sourceSHA256": "57424e7f1b641fb3c7ef21df291c3ba878bec92efd8fc23ef0b3beb9a1daeecc"
+  },
+  {
+    "key": "ui",
+    "prompt": "Production UI surface sprites for polished preschool park game. TransparentRGBA1536x1024 exact3columns2rows six512squarecells. Each isolated blank component with generouspadding, all same teal/gold/cream/sunnyblue visualsystem, softly tactile painted mobilegame bevel. Row1 cell1 wide rounded blue primarybutton with thin goldrim, cell2 wide sunnygold secondarybutton with tealrim, cell3 wide cream speech plaque with small bottom speech-tail and teal/goldtrim. Row2 cell1 circular mint avatarbutton/frame blank center, cell2 cream rounded story-photo frame with golden uppercorner clip blankcenter, cell3 wide mint rounded progressrail with shallowcream emptyinnerchannel. No text/icons/characters/scenery. Components centered cells, buttonaspect3:1, speechframeaspect3:1, photoframeaspect4:3. Emptycentral areas should remain plain cream/blue appropriate to component.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-8572a670-bbdf-4dcf-8b7a-2edac4902c4f.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ui.png",
+    "sourceSHA256": "dcd82d32c2b2e76b590411d5b54b9e8eabd766b8a3ac83a6557b2693be43512e"
+  },
+  {
+    "key": "mia-walk-alpha",
+    "prompt": "Edit target: remove ONLY white/offwhite background and outside foot shadows. Make every pixel outside six girls fully transparent alpha0. Preserve exact six poses, clothes, colors, scale, positions and1536x1024 3x2grid. Do not repaint the character or change outline. Production transparent sprite sheet, clean hair/shoe edges. Full transparent background, not white/checkerboard.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/sources/mia-walk.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-1c03270e-cc8f-4554-96d3-7a006edd9903.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/mia-walk-alpha.png",
+    "sourceSHA256": "0a837b386bb4f64df5404f68abdb20c07696a257512e35c72f6d2c11c5cd4df2"
+  },
+  {
+    "key": "ui-alpha",
+    "prompt": "Edit target: remove ONLY all gray/green hazy background including spaces between objects. Fullytransparent RGBA alpha0outside six components. Preserve exact blue button, goldbutton, cream speechframe, circleavatarframe, photoframe, progressrail, their glossy rims/innerplaincenters. Preserve1536x1024 and3x2positions and size. No glow outsideedges. No backdrop/checkerboard/text. Do not alter the component designs.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/sources/ui.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-f6b21efc-15f2-44ac-aeff-06e23d3c549b.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/ui-alpha.png",
+    "sourceSHA256": "6b1a859162b9c532aa53f205d254ec5c21bc076e2b25077bac78a18dce96d2b9"
+  },
+  {
+    "key": "covers",
+    "prompt": "Production preschool educational game cover atlas landscape1536x1024, exact2columns3rows of six768x341.33 wide banners separated only by cellboundary, each art whollyinside owncell. Warm polished handpainted 2.5D sunny park teal/coral/gold; recurring curlyboy coralshirt and pigtailgirl purpleshirt. Big easy to read playful rounded navytype cream/goldplaque. Each panel has small topbadge Unit 5 • Lesson 2. Row1left title Feelings at the Park with bothchildren and balloons, Row1right Park Explorer with walkingboy andsun/pinwheel. Row2left Who Changed? split boy smiling / boy shivering with beforeafter arrow; Row2right Fix the Story girl looking at speechcard He’s cold. crossed pronoun replaced She’s. Row3left Our Mini Story showing three small park snapshots, bothchildren; Row3right Our Park Day with bothchildren holding theirfinishedstorybook. Exact titles spelled correct. No extraneouswords or buttons. Richillustrations readableatcard scale, ownoriginalart no logos.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/backgrounds/v3/menu.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-566ae756-f58e-4183-9e6a-dfd20971c227.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/covers.png",
+    "sourceSHA256": "8cc72cd503d6e59548bfe3f2ab7e2e5c9c53ff83d8222b5bfff48f08284476fa"
+  },
+  {
+    "key": "pinwheel-layers",
+    "prompt": "Edit reference pinwheel into separate physical game layers. Transparent RGBA1024x512, exact two512square cells. LEFT cell contains ONLY the four mint/coral blades and centered round goldenhub, NO stick anywhere. Keep blade shape/color/reference painting, circular rotor framed with40pxpadding. RIGHT cell contains ONLY straight slender warm wooden support stick with small golden bearing at its top, NO blades. Stick fullyvertical with roundbottom, fullycontained. Clean alpha0 outside two objects, no colored haze. These are production layers to rotate blades around hub while support remains stationary. No text/background/grid/shadows.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/props/pinwheel.webp"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-464649fc-13ec-417e-ba68-4ef715b0e88c.png",
+    "workspaceSource": "assets/unit5/lesson2/sources/pinwheel-layers.png",
+    "sourceSHA256": "e6845e1b277339b28f7f8e40e959d7d5cac70572b4af0fcfee318f3968a16710"
+  }
+]

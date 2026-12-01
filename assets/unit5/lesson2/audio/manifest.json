@@ -1,0 +1,38 @@
+{
+  "clips": [
+    {
+      "file": "assets/unit5/lesson2/audio/breeze.wav",
+      "source": "assets/playful-foley/cloth4.ogg",
+      "sourceSHA256": "e7ab9a6c4466dea874196c61f59bf1da05cfe58748f42fadd695d441a154a99b",
+      "sha256": "c65a172d8ba00d871a1d1f70f29f7e5f6e08f6c4fec7c67977a5c4e671f56d7d",
+      "creator": "Kenney RPG Audio",
+      "license": "CC0-1.0",
+      "sourceURL": "https://kenney.nl/assets/rpg-audio",
+      "durationMax": 0.8,
+      "processing": "Finite trim, highpass100Hz, loudnorm I=-28 TP=-8,25ms in80ms out,mono44.1kHz; gameplay gain0.20. Not new speech."
+    },
+    {
+      "file": "assets/unit5/lesson2/audio/balloon.wav",
+      "source": "assets/playful-foley/cloth1.ogg",
+      "sourceSHA256": "ddb93a3671233f95da0e0b10367f082f7eb42fa6caaddcf776410aa8833c747d",
+      "sha256": "52438b543f5c121a1d72707fc0935e2b492511b936cc5bd6ae8f35385dc12b80",
+      "creator": "Kenney RPG Audio",
+      "license": "CC0-1.0",
+      "sourceURL": "https://kenney.nl/assets/rpg-audio",
+      "durationMax": 0.55,
+      "processing": "Finite trim, highpass100Hz, loudnorm I=-28 TP=-8,25ms in80ms out,mono44.1kHz; gameplay gain0.20. Not new speech."
+    },
+    {
+      "file": "assets/unit5/lesson2/audio/water.wav",
+      "source": "assets/magic-jug/pour.ogg",
+      "sourceSHA256": "8d98ee704c5521f0756ee57c27e22f1863b980900b8b4fe7756b39a8110d8dfd",
+      "sha256": "749e2be8071af99d9950b61c9dacc0d24b4f8969a9cd12680d56bb641021c286",
+      "creator": "Arthur \u2014 Running water",
+      "license": "CC-BY-SA-3.0",
+      "sourceURL": "https://opengameart.org/content/running-water",
+      "durationMax": 1.35,
+      "processing": "Finite trim, highpass100Hz, loudnorm I=-28 TP=-8,25ms in80ms out,mono44.1kHz; gameplay gain0.20. Not new speech."
+    }
+  ],
+  "otherSFX": "Reuse exact existing Lesson1 tap/retry/answer-confirm/photo-collected CC0 clips. Voice/music source manifests remain authoritative in Lesson1."
+}
