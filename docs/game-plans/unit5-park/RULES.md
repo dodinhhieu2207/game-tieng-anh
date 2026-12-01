@@ -1,5 +1,9 @@
 # Unit 5 Lesson 2 — Feelings at the Park
 
+## User clarification — 2026-12-01, per-game art kits
+
+The user explicitly selected “Mỗi game cần bộ asset riêng, nhìn vào là phân biệt được”. This supersedes the previous single-scene art direction. Preserve the four routes, mechanics, progress and approved actors/voice, but give each game its own setting, task props, UI surfaces, cover and authored feedback GIF. Explorer retains its approved outdoor kit; Who Changed moves to a blue photo lookout, Fix the Story to a warm story-repair cottage, and Our Mini Story to a lilac story treehouse. Shared actors/fonts/learning audio must be labelled as shared in the asset gallery; a changed cover or palette alone is not a separate game kit. Keep a visible gallery of assets/motion per activity, and consult docs/GAME_DESIGN_TOOLKIT.md for future work. Preserve already approved stack: Phaser + authored GIF, no repeat stack question.
+
 Apply root RULES.md and docs/GAME_WORKFLOW.md. User authorized implementation with “VAY LAM DI” on 2026-12-01 after the four-part park design and design-repository review. This delegates the recommended Phaser + authored GIF approach; do not ask again. Build all four parts as one coherent lesson, completing the first interaction before extending the others.
 
 - Target: He’s/She’s + happy, sad, hungry, thirsty, hot, cold. Two consistent fictional actors each have all six states; do not encode adjective identity by gender, clothing color or fixed position.

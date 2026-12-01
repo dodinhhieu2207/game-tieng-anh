@@ -1,5 +1,19 @@
 # Unit 5 Lesson 2 — Feelings at the Park
 
+## Current upgrade — separate art per activity, 2026-12-01
+
+User clarified explicitly that each game must have a distinct asset kit recognizable at a glance. The previous public implementation is technically verified but its shared park scene does not meet this art requirement. This is an upgrade of the existing approved Phaser/GIF activities, not four new game proposals. No stack reapproval is needed.
+
+Art contracts: Explorer = open green park, tactile golden map/discovery; Who Changed = sapphire photo-lookout with comparison/viewfinder objects and photographic controls; Fix the Story = coral/mint story cottage with book/tape/bookmark objects and paper controls; Our Mini Story = lilac treehouse studio with storybook/photos/microphone objects and comic-story controls. Same approved Ben/Mia identities, six emotions and whole Higgs recordings remain shared for language continuity.
+
+Create and use actual per-game background, six UI surfaces, task prop atlas, correct/collection feedback GIF and cover. Give the comparison slider, repair chunks/tray, story filmstrip/microphone and Explorer discovery reward their own relevant art and motion. Sound cues are bounded, differentiated licensed samples, still ended before Higgs. Gallery presents the real game kits, GIF play/replay, source and the shared actor library. Do not call shared actor frames four independent character kits. Skills read/applied: frontend-design, interaction-design, imagegen; critique actual screenshots/motion before publishing. Toolkit repository statuses must distinguish runtime integration, authoring output, and reference-only use.
+
+- [x] User meaning and retained stack recorded.
+- [ ] New native source art and four distinct playable kits exported and registered.
+- [ ] Specific prop/UI/feedback motion integrated in all four modes; catalogue linked.
+- [ ] Native full-flow/layout/media/cancellation regressions and public kit hashes verified.
+- [ ] Scoped GitHub/Pages delivery and project toolkit rules updated.
+
 Status: DELIVERED — four playable activities, scoped GitHub push and public runtime verified at c5a294a, 2026-12-01. Scope is the four-part park lesson approved after the user asked for a less textbook-bound experience. Implement complete assets/voice/UI/interactions for all four parts; preserve Lesson1 and unrelated Unit4 work. Canonical checkout: C:/Users/Admin/Documents/GitHub/game-tieng-anh. Frontend publication to existing origin/main/Pages remains authorized by the ongoing project session.
 
 ## Approach and repositories
@@ -78,3 +92,19 @@ GitHub main contains the scoped implementation (8e6658f), cold-load readiness fi
 First-word plaque was visually rechecked on the public cold-load revision after the preload fix. Standing props and the separate spinning rotor were visually inspected against the actor ground line. Native videos remain local test output; selected public captures and JSON reports are committed. No current activity in the agreed four-part scope is pending. Lessons3–6 are intentionally still planned.
 
 Technical delivery PASS. Child learning effects, independent retention and child-specific recognition accuracy remain NOT_MEASURED; recognition is not a pronunciation score. Penpot/OpenToonz execution is not claimed. Asset prompts/native sources and editable SVG are present in the repository.
+
+
+## Kit upgrade implementation checkpoint — 2026-12-01
+
+- Five dedicated kits exported in `assets/unit5/lesson2/game-kits/v2/`: Explorer retains its approved outdoor art plus new compass discovery GIF; Changes owns blue/ivory photo lookout, photographic surfaces/comparison props and camera shutter/print GIF; Fix owns coral/mint story cottage, book repair surfaces/props and repair GIF; Maker owns lilac treehouse, storyboard/book/microphone props and page-fold GIF; new Builder owns conservatory, three-color independent tiles/recesses and locking-tray GIF.
+- Approved Ben/Mia actor identities and six expression GIFs per role remain shared explicitly. Existing contraction Higgs clips are unchanged. Builder owns real new full-form clips. Each kit maps a different finite CC0 confirmation cue to its authored contact frame. Contact offsets: Explorer800ms, Changes340ms, Fix340ms, Builder1040ms, Maker800ms. No voice/SFX overlap; reduced motion shows final art and a short cue without waiting for visual motion.
+- Runtime uses committed Phaser CANVAS renderer/tweens plus native HTML controls and owned GIF blob URLs. New `unit5-park-kits.css` selects real per-mode assets; Maker uses its own story cards/book instead of reusing Explorer's park prop buttons. New `catalog.html` provides live game links, scene/UI/props, individual GIF + cue replay, full-form voice samples and provenance links.
+- Repo/skill roles: frontend-design and interaction-design guide hierarchy/states; imagegen produced actual native sources; design-critique reviewed covers, native scenes and six-pose sheets. Phaser and native media/HTML are runtime. FontTools SVG export and native Pillow registration/GIF export produced files. Penpot/OpenToonz/Rive/Theatre/Rex/Hexi/Pixi/GSAP/Howler remain toolkit alternatives/reference for this upgrade; no editor execution or blanket runtime integration is claimed. See GAME_DESIGN_TOOLKIT.md.
+- Local full four-game flow/regression and five widths passed before final contact timing refinement; final regression/public checks are pending below. No claim of measured child learning/retention, human audio acceptance or live ASR accuracy is made by these checks.
+
+
+## Final local gate — 2026-12-01
+
+PASS: native full four-game flows and20 route/width combinations; Sentence Builder all12 distinct full forms, three slots, wrong-return/Undo, real token voice, keyboard/mouse, exact model completion gate, first two hints then hidden model, Help, five widths and leave cleanup. Native touch, common learner isolation and best-progress preservation passed. Builder edge tests passed metadata retry, missing full-form audio without award, native touch drag with one token read, interruption cleanup and reduced-motion still plus required real audio. Gallery replay verified five different six-pose GIFs with own cues and no missing images; asset audit verified156 hashed kit files,25 native source images, five distinct scenes/rewards,9 word SVGs and15 exact-script new Higgs clips. Existing14 actor GIFs/12 contraction clips/187 old asset hashes remain unchanged.
+
+A deliberate new pointerdown/keyboard activation clears synthetic-click suppression after a drag; the cleanup test captures the model state synchronously through a real DOM button activation, avoiding a race against a short audio clip finishing before a cross-process state poll. Public deployment verification remains pending; no measured classroom learning or human audio acceptance is inferred.

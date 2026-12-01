@@ -1,0 +1,249 @@
+[
+  {
+    "key": "changes-background",
+    "prompt": "Production preschool mobile game illustration, native1536x1024 landscape. Reference image is STYLE only: bright polished 2.5D handpainted material, rounded tactile details, clear sunlight and friendly readable scene. Create original setting, not recolor reference. Two approved child cutouts will stand at28% and72% across, feet near85%height, so keep central70% empty unobstructed and floor from52%down. Leave uppercenter10-24% calm for an added caption plaque. Furniture and decorative objects stay outer15%edges. No characters/text/UI/baked movable props. A children's PHOTO LOOKOUT pavilion in a park. Sapphire/skyblue and ivory with brushed silver and small brass corners, rounded high windows on both sides looking onto greenpark, blue roofbeams, frostedglass upperwall, pale oak floor. Bigcamera-shaped cabinet at farleftedge and a few small photoalbums at farrightedge, no literal cameras in center. Crisp photographic observation-station identity, airy bright cool light. NOT a grassy outdoor clearing.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/backgrounds/park.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-3ad75b57-4dcd-49eb-b7bb-3b8ea0d53844.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-background.png",
+    "sha256": "a5a42de41d9fc0d3465fd871039db124dc57fab4029d5b92fe4846d17911572e"
+  },
+  {
+    "key": "fix-background",
+    "prompt": "Production preschool mobile game illustration, native1536x1024 landscape. Reference image is STYLE only: bright polished 2.5D handpainted material, rounded tactile details, clear sunlight and friendly readable scene. Create original setting, not recolor reference. Two approved child cutouts will stand at28% and72% across, feet near85%height, so keep central70% empty unobstructed and floor from52%down. Leave uppercenter10-24% calm for an added caption plaque. Furniture and decorative objects stay outer15%edges. No characters/text/UI/baked movable props. A STORY REPAIR COTTAGE in the park: warm apricot/coral plasterwalls, mint woodtrim, honey wooden floor, storybook shelves at farleft and farrightedges, small patchwork awning, little sunlight window at leftedge. Quiet broad central wall/floor with subtle paper/book motifs only at edges. Handmade storybookbinding studio, warm paper/coral/mint identity. NOT outdoors or a photo pavilion. No giant desk across foreground, children stand on floor.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/backgrounds/park.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-69c94acf-9e18-4fcf-8f48-b232ccc3a908.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-background.png",
+    "sha256": "b54a78ff09bc2584c8e99a6ff80d085ede44dbb215e8b5693a32e221d1533028"
+  },
+  {
+    "key": "maker-background",
+    "prompt": "Production preschool mobile game illustration, native1536x1024 landscape. Reference image is STYLE only: bright polished 2.5D handpainted material, rounded tactile details, clear sunlight and friendly readable scene. Create original setting, not recolor reference. Two approved child cutouts will stand at28% and72% across, feet near85%height, so keep central70% empty unobstructed and floor from52%down. Leave uppercenter10-24% calm for an added caption plaque. Furniture and decorative objects stay outer15%edges. No characters/text/UI/baked movable props. A magical STORY TREEHOUSE studio inside a rounded treehouse: lilac/lavender walls, plum beams, cream and honey floor, golden star-shaped small architecturaldetails, curving treebranch visible farleft, window looking onto park farright, hanging empty photo strings and blankbookspines only at outeredges. Quiet center with space for standing children and sentence overlay, floor from52%down. Whimsical comic-storymaking identity, bright daylight, lavender/gold palette. NOT photo pavilion/coralcottage/outdoor lawn.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/backgrounds/park.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-4d6b36e5-7d7e-42bd-9e72-2c67db4294ec.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-background.png",
+    "sha256": "00fd885f033d5e1ffab4c1cf1cd4f629e0fd72b5285e6857ccd21d66ec50920e"
+  },
+  {
+    "key": "explorer-reward",
+    "prompt": "Production transparentRGBA6-frame authored object-motion atlas for preschool game discovery reward. Exact1536x1024,3columns2rows six512squarecells. Golden mint pocket COMPASS with a small rolled map inside. Each cell samecamera sameobjectscale samebasecenter and generous60pxpadding; no labels/grid/scenery/no coloredhaze outside object, alpha0 background. Frame1 compassclosed,2 hingedlid halfopen,3 lidfullyopen maprollstarts unrolling,4 mapunfolds attached to compass with tiny greenleaf pin rising,5 leaf pin presses into map in a physical stamping action,6 compass/mapsettled with embossed greenleaf discovery seal and small contained warm glint. Real distinct connected object poses and hinge continuity, not6scaledduplicates or floatingunrelatedconfetti. Polished tactile teal/gold materials matching reference scene, no characters or words.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-37089f63-7865-4f92-85e3-9af5267d7c38.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/explorer-reward.png",
+    "sha256": "99e7d5917a20681088f91e5a420de5b07ab4e14ed54bece9be397011f097e67d"
+  },
+  {
+    "key": "changes-ui",
+    "prompt": "Production preschool game UI surface atlas, transparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Each object centered whollyinside its cell with40pxpadding. No text/icons/characters, no grid, alpha0outside cleanedges, no coloredhaze. Cell1 wide primarybutton3:1, cell2 wide secondarybutton3:1, cell3 wide sentence captionplaque3:1, cell4 wide small nameplate2:1, cell5 photo/comic frame4:3 blankcreaminside, cell6 wide empty progress/slider rail4:1. Tactile polished handpainted matching scene style. Unique PHOTO LOOKOUT kit: sapphire blue/ivory/brushedsilver/brass camera-corner details. Primary luminousskyblue camera-shutterbutton, secondary ivoryblue rim, captioncream photography label with silvercorners(no tail), nameplate small photo tag, photo frame whitepolaroidwithbluecorners, empty rail blue photographicfilmstrip ivorycenter. Controlled consistent rounded shapes.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-da87c229-2f92-4832-85bc-9bbc704adf4e.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-ui.png",
+    "sha256": "7f314e1010d9c90750a727be1324cf67c34f50a7fdbe16e2c031dc7c8d8e3bd4"
+  },
+  {
+    "key": "fix-ui",
+    "prompt": "Production preschool game UI surface atlas, transparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Each object centered whollyinside its cell with40pxpadding. No text/icons/characters, no grid, alpha0outside cleanedges, no coloredhaze. Cell1 wide primarybutton3:1, cell2 wide secondarybutton3:1, cell3 wide sentence captionplaque3:1, cell4 wide small nameplate2:1, cell5 photo/comic frame4:3 blankcreaminside, cell6 wide empty progress/slider rail4:1. Tactile polished handpainted matching scene style. Unique STORY REPAIR COTTAGE kit: coral/apricot/mint/cream-paper. Primary coralbooktabbutton, secondary mintbooktabbutton, caption cream paper page with stitched coralbookedge(no speech tail), nameplate small foldedbookmarktab, photo frame cream openstorybook page border with mintbinding, empty rail mintbookspine with tiny pageedges. Consistent rounded handboundpapermaterials, readable plaincenters.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-fe1f4ddf-26c1-4c07-99a5-7af6fbed3e58.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-ui.png",
+    "sha256": "a31c1a640c5ba84499157a64d8248f00b8d4263e928647f9d27f43f1891ec529"
+  },
+  {
+    "key": "maker-ui",
+    "prompt": "Production preschool game UI surface atlas, transparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Each object centered whollyinside its cell with40pxpadding. No text/icons/characters, no grid, alpha0outside cleanedges, no coloredhaze. Cell1 wide primarybutton3:1, cell2 wide secondarybutton3:1, cell3 wide sentence captionplaque3:1, cell4 wide small nameplate2:1, cell5 photo/comic frame4:3 blankcreaminside, cell6 wide empty progress/slider rail4:1. Tactile polished handpainted matching scene style. Unique STORY TREEHOUSE kit: lavender/plum/gold/cream. Primary lilacstorybook button with smallgoldcorner, secondary cream/plum button, caption blank cream comic speechcard on lavender ribbon, nameplate small roundedlavenderwoodtag, photo frame cream comicpanel with thin plum/gold borders, empty rail purplecomicstrip withcreamcenter. Soft polishedstorybookmaterials, quietplaincenters.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-62551a9b-cc96-402a-b6a1-afb9c8f0e32e.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-ui.png",
+    "sha256": "e1124446da69f8d133d02abe9beb8d3813cbfe7e9ee55f043fc4471c221bd845"
+  },
+  {
+    "key": "builder-background",
+    "prompt": "Production preschoolgame illustration1536x1024 landscape. A SUNLIT SENTENCE GARDEN greenhouse for assembling wordblocks. Originalbrightpolished2.5D handpainted scene: pale aqua glassroof, peach/gold gardenarches, floweringplanters at farleft/farrightedges, broadquiet mint/cream backwall central70%, warm pale stonefloor from55%down for one large childcutout. Wordcraft/learningworkshop atmosphere with small plainwoodenblock decorations onlyouteredges, no bakedletters or text. Center completelyclear for a childpicture. Distinct from an outdoorgrasspark, bluephotopavilion, coralbookcottage or purpletreehouse. No people, no UI, no learningtext.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/backgrounds/park.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-65c2dcb2-a0b9-4ca8-9e9a-d834fd81b951.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/builder-background.png",
+    "sha256": "fbd7bbb2e599fdab90c219fe8a9ad6e88d3ff650a49374e39fc66cf5b9640fce"
+  },
+  {
+    "key": "changes-props",
+    "prompt": "Production preschool game prop atlas transparentRGBA1536x1024, exact3columns2rows of six512squarecells, clean alpha0 outside objects no haze/rectangles/background/text. Each object wholly in owncell with50pxpadding, polished tactile handpainted2.5D. Readingorder left-right top-bottom. PHOTO LOOKOUT sapphire/ivory/silver/brass:1 friendly compact bluecamera frontview lens centered;2 blue magnifyingglass roundlens;3 blankcream BEFORE photo card with bluecornerframe;4 blankcream AFTER photo card with goldcornerframe;5 small round blue/silver comparison handle with two simple inward/outward arrowchevrons;6 golden camera aperture seal on blue ribbon. No faces/numbers/words in photo cards.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-654ca7b2-e9a8-4442-8b27-d09ad8e1bfbb.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-props.png",
+    "sha256": "c6004486a2fe517fd76f07d24118c5dd01c5f76f9f0839342c64b5fba0aaf963"
+  },
+  {
+    "key": "fix-props",
+    "prompt": "Production preschool game prop atlas transparentRGBA1536x1024, exact3columns2rows of six512squarecells, clean alpha0 outside objects no haze/rectangles/background/text. Each object wholly in owncell with50pxpadding, polished tactile handpainted2.5D. Readingorder left-right top-bottom. STORY REPAIR coral/mint/paper:1 opencream storybook attached to short sturdy mintwood readingstand, connected base entirelyvisible;2 gold/coral featherquill;3 small rollof coral decorative repairtape with short tail;4 wide empty wooden sentencecard tray minttrim;5 coral/mint ribbon bookmark;6 roundgold wooden stamp with openbook emblem. No learned words or characters.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-16e7eb6f-a31a-43a3-8e38-49fe30b95e12.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-props.png",
+    "sha256": "1e4d8147589a1bb6e660f5d4cd81e1fb622fefd5b70462d7f3d9aca630d29eff"
+  },
+  {
+    "key": "maker-props",
+    "prompt": "Production preschool game prop atlas transparentRGBA1536x1024, exact3columns2rows of six512squarecells, clean alpha0 outside objects no haze/rectangles/background/text. Each object wholly in owncell with50pxpadding, polished tactile handpainted2.5D. Readingorder left-right top-bottom. STORY TREEHOUSE lavender/plum/gold:1 closedplum storybook with embossedgold star;2 opencream storybook blankpages and violetbinding;3 lavender toy microphone withgoldmeshhead;4 pair of goldenphoto clips;5 cream blank comicphoto frame with violetribbon;6 round violet play token with smallgoldtriangle. No words/characters/extraUI.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-6cd77ea8-6a0d-41ec-b9cf-2bf6a350a829.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-props.png",
+    "sha256": "f735107a83f75a8cb99b54229dc0f7c16e2f10cc75e41288c9e53dd2561392d5"
+  },
+  {
+    "key": "builder-ui",
+    "prompt": "Production preschool SENTENCE GARDEN word-block/UI atlas transparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Clean alpha0background no haze/grid/text/icons/characters. Each isolated object centered with35pxpadding. Cell1 blank paleBLUE tactile roundedrect wordblock3:1 with tealrim; cell2 blank paleGOLD same wordblock; cell3 blank paleGREEN samewordblock; cell4 blank cream recessed roundedrect slot3:1 with thin tealrim; cell5 wide mint/cream wordtray4:1 with three subtle evenlyspaced recess areas but NO words/numbers; cell6 brightaqua/gold primarybutton3:1 completely blankcenter. Materials glossysoftwood/matte readablecenters, matching sunny conservatory. Precisely matching shapes for blue/gold/green cards, no tabs or puzzleknobs. Text will be rendered separately.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-edf8cf03-c122-45b4-b101-ac50d97ec95f.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/builder-ui.png",
+    "sha256": "b905b61a2a686c67a7ceab6bd5c81f70ba16180d1fcdf033162562129ebce940"
+  },
+  {
+    "key": "changes-reward",
+    "prompt": "Production authored object-motion atlas for preschool game feedback. TransparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Clean alpha0outside objects no haze/grid/text/scenery. Samecamera, stablebasecenter nearbottom, generous50pxpadding, coherent connected parts acrosssix distinct poses, no rotated/scaled duplicates or unrelatedfloatingconfetti. Polished tactile handpainted2.5D. PHOTO LOOKOUT sapphire/silver/ivory/brass. A smallblue camera with two blankcream photo cards mechanically aligned by its printslot:1 camera waiting shutters open;2 apertureblades closing physically;3 bladesclosed flashglint contained inlens;4 blades reopen and photo emerges halfway frombottomslot;5 photo fullyextends with a small bluecheck embossedonfront;6 photo rests againstcamera with completedmatched-photo seal. Camera body fixed throughout, actual shutter blades/print travel; photo has no face/text.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-9019ea73-1b53-45f0-87b0-8ce46a8392ec.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-reward.png",
+    "sha256": "0bdeb80b69aa3a1487e3cfc7ea7252839607ccddfadd9d8c1fc4ae1bc8b704b4"
+  },
+  {
+    "key": "fix-reward",
+    "prompt": "Production authored object-motion atlas for preschool game feedback. TransparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Clean alpha0outside objects no haze/grid/text/scenery. Samecamera, stablebasecenter nearbottom, generous50pxpadding, coherent connected parts acrosssix distinct poses, no rotated/scaled duplicates or unrelatedfloatingconfetti. Polished tactile handpainted2.5D. STORY REPAIR cottage coral/mint/cream paper/gold. Smallopenstorybook with one visibly torn blankpage and coral repairtape.1 bookopen tornpage;2 tape unrolls overtear connectedtoroll;3 smallstamp presses tape flat onto page;4 repairedpage curls over actualbinding;5 page settles repaired flat with goldbookmark sliding out;6 repairedbook rests open, ribbonbookmark and subtle containedgoldglint. Keep bookhinge/base fixed, no words/characters.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-1052084d-9cc3-49e5-b316-73a46eff8f82.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-reward.png",
+    "sha256": "1b6723a2c31a04ba5fdbd48b8bf14af380ab71df7b429c1d2f4124ee64b5ff28"
+  },
+  {
+    "key": "maker-reward",
+    "prompt": "Production authored object-motion atlas for preschool game feedback. TransparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Clean alpha0outside objects no haze/grid/text/scenery. Samecamera, stablebasecenter nearbottom, generous50pxpadding, coherent connected parts acrosssix distinct poses, no rotated/scaled duplicates or unrelatedfloatingconfetti. Polished tactile handpainted2.5D. STORY TREEHOUSE lavender/plum/cream/gold. Three blankcream photo panels turn into a shortstorybook:1 closedvioletstorybook and three attachedphoto leaves;2 coverhinges open;3 firstphoto leaf folds into book around spine;4 secondphoto leaf follows;5 thirdphoto leaf folds and goldstarclasp closes;6 finishedstorybook with three visiblepageedges and smallgoldstarclasp glint. All parts mechanically connected, fixedbookbase, no words/faces.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-98d66a3f-c2e4-4757-85cd-f9a3132bb310.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-reward.png",
+    "sha256": "02fca28a140fb4edc163ff62243edcf080014ae29263764fc0e39cac2546e57c"
+  },
+  {
+    "key": "builder-reward",
+    "prompt": "Production authored object-motion atlas for preschool game feedback. TransparentRGBA1536x1024 EXACT3columns2rows six512squarecells. Clean alpha0outside objects no haze/grid/text/scenery. Samecamera, stablebasecenter nearbottom, generous50pxpadding, coherent connected parts acrosssix distinct poses, no rotated/scaled duplicates or unrelatedfloatingconfetti. Polished tactile handpainted2.5D. SENTENCE GARDEN aqua/gold,three tactileblue/gold/green rectangularwordblocks with NO letters.1 threeblocks separated onshortminttray;2 blueblock slidesinto firstrecess;3 goldblock slidesinto secondrecess;4 greenblock slidesinto thirdrecess;5 thin goldenconnectingrail locks underallthree blocks;6 connected threeblock sentence sitsneatly with smallgoldleaf seal ontraycorner. Exactalignedmatchingblocks andactualsnapping contact, no jigsawknobs or shiftingcanvas, no words.",
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-fb2b689c-52dc-4b7b-a834-1f6c175180ea.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/builder-reward.png",
+    "sha256": "1cf920013966fb8cfc8cc54413a7dd441b134acef3cfe24056c9ec18a10cc0ab"
+  },
+  {
+    "key": "changes-cover",
+    "prompt": "Production original preschool webgame activity cover, native1792x896 wide2:1 banner. Preserve reference Ben(curlyhair coralpocketshirt/navyshorts) and Mia(pigtails purpleshirt/coralskirt) identities. Rich polishedmobilegame paint matching the settingreference, large readable rounded navy title on plaincream plaque, generous edgepadding. Small exact badge Unit 5 \u00b7 Lesson 2. No extra inventedwords/logos/UI buttons. Title EXACT Who Changed? Sapphire/ivory PHOTO LOOKOUT pavilion background. Two camera snapshot panels: Ben happy before, Ben cold after; Mia uses smallblue magnifyingglass atside, friendlycurious. A bluecomparison sliderhandle connects two views. Clear different emotionalfaces, title above orbeside largepictures. Camera/photographicidentity, not justparkgrass.",
+    "refs": [
+      "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-3ad75b57-4dcd-49eb-b7bb-3b8ea0d53844.png",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-f00f66a7-f1b1-4cae-82eb-2dcba91ff0aa.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-cover.png",
+    "sha256": "f0c756d076f8b2db44bdd3374f4102bb3259e91b87e148ce4fec646e87284fd3"
+  },
+  {
+    "key": "fix-cover",
+    "prompt": "Production original preschool webgame activity cover, native1792x896 wide2:1 banner. Preserve reference Ben(curlyhair coralpocketshirt/navyshorts) and Mia(pigtails purpleshirt/coralskirt) identities. Rich polishedmobilegame paint matching the settingreference, large readable rounded navy title on plaincream plaque, generous edgepadding. Small exact badge Unit 5 \u00b7 Lesson 2. No extra inventedwords/logos/UI buttons. Title EXACT Fix the Story. Warm coral/mint STORY REPAIR COTTAGE bookshelves. Mia and Ben repairing an openstorybook with smallcoraltape, three blank cream sentencecards nearby. Visual bookbinding/narrationcorrectionidentity. No tiny learningwords or wronglywritten grammar. Quietcreamtitleplaque, readableatmenu card size.",
+    "refs": [
+      "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-69c94acf-9e18-4fcf-8f48-b232ccc3a908.png",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-b99310b1-e46d-416f-8a75-35a3c316f2dd.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-cover.png",
+    "sha256": "eaa9ac8bd100edd07de8d287d7870d7cd0e83a987bf8919cbb375e13b0202343"
+  },
+  {
+    "key": "maker-cover",
+    "prompt": "Production original preschool webgame activity cover, native1792x896 wide2:1 banner. Preserve reference Ben(curlyhair coralpocketshirt/navyshorts) and Mia(pigtails purpleshirt/coralskirt) identities. Rich polishedmobilegame paint matching the settingreference, large readable rounded navy title on plaincream plaque, generous edgepadding. Small exact badge Unit 5 \u00b7 Lesson 2. No extra inventedwords/logos/UI buttons. Title EXACT Our Mini Story. Lilac/plum/gold STORY TREEHOUSE. Ben and Mia hold openstorybook with three colorfulsmall snapshotpanels; lavender toy microphone atside. Whimsical storyauthoringidentity, largepictures and clearplaquetitle, visuallydistinct from camera-lookout and bookrepaircottage.",
+    "refs": [
+      "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-4d6b36e5-7d7e-42bd-9e72-2c67db4294ec.png",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-52cfe02b-f61c-4e09-b3a9-1550153aa772.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-cover.png",
+    "sha256": "d1412dd9939cbe6be96d8d24679bdf7049e3379b8e538e4b49888c95ab7bc7d0"
+  },
+  {
+    "key": "builder-cover",
+    "prompt": "Production original preschool webgame activity cover, native1792x896 wide2:1 banner. Preserve reference Ben(curlyhair coralpocketshirt/navyshorts) and Mia(pigtails purpleshirt/coralskirt) identities. Rich polishedmobilegame paint matching the settingreference, large readable rounded navy title on plaincream plaque, generous edgepadding. Small exact badge Unit 5 \u00b7 Lesson 2. No extra inventedwords/logos/UI buttons. Title EXACT Sentence Builder. Sunny aqua/peach SENTENCE GARDEN conservatory. Ben standing smiling atleft nextto THREE large separatelyspaced tactilewordblocks reading EXACT He | is | happy. Each entireword on its ownblock: blueHe, goldis, greenhappy. No verticalbarprinted, the bars onlymean separatecards. Mia places a block into a three-slotminttray. Textspelledperfectly, plainreadablelearningwords, happyperiodonword. Largecream titleplaque. Clearpicture+threeblockassemblyidentity.",
+    "refs": [
+      "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-65c2dcb2-a0b9-4ca8-9e9a-d834fd81b951.png",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/hungry/idle.webp"
+    ],
+    "alpha": false,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-102fb866-2fdb-4edf-ab5e-97d8274e3979.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/builder-cover.png",
+    "sha256": "65b0e6ce4ee52692c73ebff1a4164763c88a681ea50c4855a67404dc9feae84b"
+  },
+  {
+    "key": "changes-ui-clean",
+    "prompt": "Edit target: keep exact1536x1024 sixcells and componentpositions/sizes. Remove round camera aperture emblems from center of first TWO buttons so their centers become entirely plain matchingblue/cream material for readable text. Keep rims. Remove all blue/grayhaze outside six components, fullytransparent alpha0 background, cleanedges. Do not change caption/photo/name/rail objects. No replacementicons, no text, no opaque/checkerboard background.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/game-kits/v2/sources/changes-ui.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-1f77d0dc-d1e0-41b0-b437-1e528dbf5c50.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-ui-clean.png",
+    "sha256": "9bda196eb93f6156b5bf9d8f758f765b2148aff18d5d253859598bff14917861"
+  },
+  {
+    "key": "maker-ui-clean",
+    "prompt": "Edit target: remove ALL gray/purple colored haze/background between/around six UIcomponents, make outside alpha0 fullytransparent. Keep original sixcomponents exactly (lilacbutton,creamsecondary,captionribbon,nameplate,photoframe,progressrail), their innerplaincenters/colors/materials and1536x1024 gridpositions/sizes. No new artwork/text/background/checkerboard. Preserveplaincreaminsideframes and smoothclippededges.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/game-kits/v2/sources/maker-ui.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-3b8fab01-402a-4232-95de-2cc4e06b338a.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-ui-clean.png",
+    "sha256": "1a159be46f1c815fa713e78abdf2ac6f2536bab307ec800f4cde7d56ef3ab533"
+  },
+  {
+    "key": "fix-props-clean",
+    "prompt": "Edit target: remove ONLY all colored/apricot/mint/grayhaze outside six prop silhouettes. Genuine transparent alpha0 background, including gaps betweenprops. Keep exact6objects, colors/shape/positions1536x1024 3x2. Do not change openbookstand,feather,tape,tray,bookmark,stamp. Do not fill emptytray/bookpages transparent, preserve their cream/woodinteriors. No newartwork/text/checkerboard.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/game-kits/v2/sources/fix-props.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-8a1cb3b3-499e-4a68-b43a-cff8db28d9e9.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/fix-props-clean.png",
+    "sha256": "63399c88a2eb250a32e18d64961f84545058927b303f76ea7b9d52a97bcc5226"
+  },
+  {
+    "key": "maker-props-clean",
+    "prompt": "Edit target: remove ONLY all coloredpurple/grayhaze outside six prop silhouettes and through open photo frame center. Genuine transparent alpha0 background/gaps. Preserve exact6objects,colors/shape/positions1536x1024 3x2: closedbook,openbook,microphone,clips,frame,playtoken. Preservecreamopenbookpages and other solidinners; photo framecenter can be transparent for snapshot insertion. No newtext/artwork/checkerboard.",
+    "refs": [
+      "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson2/game-kits/v2/sources/maker-props.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-6cb87531-6e58-47ce-9ca5-81a30ff5b1f9.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/maker-props-clean.png",
+    "sha256": "d0b5114588cd7c45408158e0be7e99555f925915cc902db2bbd504668b33b67b"
+  },
+  {
+    "key": "changes-ui-final",
+    "prompt": "Edit exact3x2 sheet: remove entire central rings/emblems/screws on first two pill buttons, reconstruct continuous blank blue/ivory centers for text; preserve all six shapes and positions, alpha0 outside.",
+    "refs": [
+      "assets/unit5/lesson2/game-kits/v2/sources/changes-ui-clean.png"
+    ],
+    "alpha": true,
+    "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-6e42b10a-4c53-4ff9-ad9d-da0342845b27.png",
+    "workspaceSource": "assets/unit5/lesson2/game-kits/v2/sources/changes-ui-final.png",
+    "sha256": "baf18809f57dfd581f747daea6c82e79413b78cd174e3832b00d6e9a923703ff"
+  }
+]

@@ -1,5 +1,11 @@
 # Quy tắc phát triển web Family and Friends – Letter Land
 
+## Bộ repo thiết kế và asset riêng từng game — yêu cầu2026-12-01
+
+- Đọc `docs/GAME_DESIGN_TOOLKIT.md` khi thiết kế/nâng cấp game. Giữ toàn bộ repo đã trao đổi làm thư viện công cụ dùng lâu dài; mỗi kế hoạch ghi repo nào dùng runtime, authoring có file thật, tham khảo hoặc không cần. Không nói đã tích hợp/cài/chạy công cụ nếu chỉ đọc tài liệu hoặc tạo handoff tương thích.
+- Mỗi game có bộ bối cảnh, vật tương tác, UI theo thao tác, ảnh bìa và feedback motion riêng để nhìn vào phân biệt được. Chỉ đổi màu hoặc bìa trong một màn chơi chung chưa đáp ứng yêu cầu. Nhân vật, font và giọng đã duyệt có thể được dùng chung rõ ràng.
+- Bàn giao kèm trang xem asset/GIF/audio theo từng game và đường dẫn chơi; không chỉ đưa manifest hoặc banner. Kiểm tra cảnh và chuyển động thật, điểm chạm/âm thanh, giữ native source và nguồn/license. Game đã chốt stack không hỏi lại chỉ vì mở rộng asset.
+
 ## Hỗ trợ học lần đầu — Unit 5 Lesson 1, yêu cầu 2026-11-27
 
 - Mặc định Learn together, theo cặp từ nhỏ. Present chỉ ghi đã nghe/khám phá; không gọi đó là đã nhớ hoặc thành thạo. Practice là lựa chọn rõ ràng, không ép trẻ mới học vào bài đọc/nói độc lập.

@@ -1,5 +1,7 @@
 # Quy trình thiết kế và nâng cấp game học tập
 
+Yêu cầu bổ sung2026-12-01: đọc `GAME_DESIGN_TOOLKIT.md`; mỗi game có kit hình/UI/motion riêng nhận diện được và catalogue xem trực tiếp. Bảng repo/skill trong PLAN phải tách runtime đã chạy, authoring có file thật, và tham khảo. Giữ toàn bộ repo đã trao đổi trong thư viện dùng lâu dài, chọn đúng vai trò từng phần thay vì nhập mọi engine vào mọi game. Nhân vật/giọng dùng chung phải ghi rõ. Đặc biệt không đồng nhất một backdrop chung và vài ảnh bìa với nhiều bộ asset độc lập.
+
 Nguồn quy tắc: yêu cầu người dùng 2026-10-14 và RULES.md, mục 13. Mục tiêu là tạo game có chất lượng hình/chuyển động được kiểm chứng, giảm việc người dùng phải giải thích lại.
 
 ## 1. Đề xuất ngắn và lựa chọn stack

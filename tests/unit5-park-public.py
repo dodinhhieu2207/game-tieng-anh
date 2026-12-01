@@ -9,6 +9,12 @@ files=['index.html','data/units.js','shared/unit5-park.js','shared/unit5-park.cs
 files+=['assets/unit5/lesson2/'+a['file'] for a in manifest['assets'] if not a['file'].startswith('sources/') and '/frame-' not in a['file']]
 clips=json.loads((ROOT/'assets/unit5/lesson1/audio/manifest.json').read_text())['clips']
 files+=['assets/unit5/lesson1/audio/clips.js']+[c['src'] for k,c in clips.items() if k.startswith('sentences/')]
+kit=json.loads((ROOT/'assets/unit5/lesson2/game-kits/v2/manifest.json').read_text())
+files+=['assets/unit5/lesson2/game-kits/v2/'+a['file'] for a in kit['assets'] if not a['file'].startswith('sources/') and '/frame-' not in a['file']]
+files+=['assets/unit5/lesson2/game-kits/v2/manifest.json','shared/unit5-park-kits.css','shared/unit5-sentence-builder.css','shared/unit5-sentence-builder.js','assets/unit5/lesson2/sentence-builder/audio/clips.js','assets/unit5/lesson2/sentence-builder/audio/manifest.json']
+newclips=json.loads((ROOT/'assets/unit5/lesson2/sentence-builder/audio/manifest.json').read_text())['clips']
+files += [c['src'] for c in newclips.values()]
+
 def check(f):
  expected=subprocess.check_output(['git','show',sha+':'+f],cwd=ROOT)
  req=urllib.request.Request(ORIGIN+f+'?verify='+sha[:7],headers={'User-Agent':'Codex-park-native-asset-check','Cache-Control':'no-cache'})

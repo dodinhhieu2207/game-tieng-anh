@@ -1,0 +1,38 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "status": "PASS",
+  "checks": [
+    {
+      "mode": "explorer",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "changes",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "fix",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "builder",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    },
+    {
+      "mode": "maker",
+      "realGIFChanges": true,
+      "finiteOwnCue": true,
+      "stillControl": true
+    }
+  ],
+  "noMissingAssets": true,
+  "mobileNoOverflow": true
+}

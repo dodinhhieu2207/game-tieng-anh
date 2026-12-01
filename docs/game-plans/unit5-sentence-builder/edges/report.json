@@ -1,0 +1,10 @@
+{
+  "origin": "http://127.0.0.1:8765",
+  "metadataRetry": true,
+  "missingSentenceNoAwardRetry": true,
+  "nativeTouchDragOneWordVoice": true,
+  "interruptedModelCleaned": true,
+  "reducedMotionUsesStillAndRealAudio": true,
+  "status": "PASS",
+  "pageErrors": []
+}

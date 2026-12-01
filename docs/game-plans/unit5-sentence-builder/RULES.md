@@ -1,0 +1,10 @@
+# Unit 5 Lesson 2 — Feelings Sentence Builder
+
+User explicitly requested picture + listening + self-assembly into exactly three blocks, He / is / happy. or She / is / cold. On2026-12-01 user chose “Phaser + thẻ HTML — kéo/chạm và chữ rõ”. Keep that stack without asking again. Root RULES.md and docs/GAME_WORKFLOW.md apply.
+
+- Separate stable route park-sentence-builder and game key u5parksentencebuilder; add to Lesson2 without replacing the four existing routes/progress. Builder precedes Our Mini Story in the lesson flow.
+- Exactly three slots: pronoun, is, adjective with visual final punctuation. He/She and is stay separate; never display a contraction as the assembled pattern. Native whole Higgs clips must actually say He is / She is; do not substitute He's/She's clips or concatenate three word recordings as the completed model.
+- Picture truth identifies one target child/feeling, with both pronouns across the rounds. Both roles have all six feelings. Learn together starts with happy/hot/cold, clear demonstration/model and small choices; Practice has twelve combinations. No timer, no penalties for learning support. Completion is assembly/listening evidence, not speaking/retention certification.
+- Tap or drag a word to a slot. Touching/picking up a word reads only that word, using fixed token clips. Wrong placement returns to the bank with gentle feedback; never auto-fills a correct answer. Undo/rearrange must be available. Correct full order locks only after real whole-model Audio.ended; audio error does not complete a round.
+- Each mode has its own Sentence Garden scene, word-tile/slot/tray art, cover, feedback GIF, SFX and asset preview. Approved Ben/Mia expressions and shared font roles can be reused explicitly as shared assets. Native HTML text remains accessible; own SVG learning-word assets preserve approved Outfit glyphs.
+- All asynchronous speech/motion has cancellation for mute/hidden/leave/restart/recording; test mouse/touch/keyboard and320/390/768/1024/1366px. Use common progress and learner separation. No new ASR gate is required for this assembly task.

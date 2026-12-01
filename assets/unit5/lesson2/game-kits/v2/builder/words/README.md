@@ -1,0 +1,1 @@
+Original vector exports from the approved assets/fonts/Outfit-ExtraBold.ttf (SIL OFL, existing font provenance). Glyph outlines are unchanged; each word is an independent transparent SVG. CSS glow follows real native audio word timestamps.

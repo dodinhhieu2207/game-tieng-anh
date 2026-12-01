@@ -1,0 +1,1413 @@
+{
+  "version": "20261201-kits2",
+  "modes": {
+    "explorer": {
+      "base": "assets/unit5/lesson2/game-kits/v2/explorer/",
+      "background": "assets/unit5/lesson2/game-kits/v2/explorer/scene.webp",
+      "cover": "assets/unit5/lesson2/game-kits/v2/explorer/cover.webp",
+      "ui": {
+        "button-blue": "assets/unit5/lesson2/game-kits/v2/explorer/ui/button-blue.webp",
+        "button-gold": "assets/unit5/lesson2/game-kits/v2/explorer/ui/button-gold.webp",
+        "speech": "assets/unit5/lesson2/game-kits/v2/explorer/ui/speech.webp",
+        "avatar": "assets/unit5/lesson2/game-kits/v2/explorer/ui/avatar.webp",
+        "photo": "assets/unit5/lesson2/game-kits/v2/explorer/ui/photo.webp",
+        "progress": "assets/unit5/lesson2/game-kits/v2/explorer/ui/progress.webp"
+      },
+      "props": {
+        "balloons": "assets/unit5/lesson2/game-kits/v2/explorer/props/balloons.webp",
+        "footprints": "assets/unit5/lesson2/game-kits/v2/explorer/props/footprints.webp",
+        "fountain": "assets/unit5/lesson2/game-kits/v2/explorer/props/fountain.webp",
+        "picnic": "assets/unit5/lesson2/game-kits/v2/explorer/props/picnic.webp",
+        "pinwheel-rotor": "assets/unit5/lesson2/game-kits/v2/explorer/props/pinwheel-rotor.webp",
+        "pinwheel-stand": "assets/unit5/lesson2/game-kits/v2/explorer/props/pinwheel-stand.webp",
+        "pinwheel": "assets/unit5/lesson2/game-kits/v2/explorer/props/pinwheel.webp",
+        "sun": "assets/unit5/lesson2/game-kits/v2/explorer/props/sun.webp"
+      },
+      "reward": {
+        "motion": "assets/unit5/lesson2/game-kits/v2/explorer/reward/motion.gif",
+        "still": "assets/unit5/lesson2/game-kits/v2/explorer/reward/final.webp",
+        "durationMs": 1320,
+        "frames": 6,
+        "frameDurations": [
+          160,
+          180,
+          220,
+          240,
+          240,
+          280
+        ],
+        "anchor": [
+          200,
+          360
+        ],
+        "contactMs": 800
+      },
+      "cue": "assets/unit5/lesson2/game-kits/v2/explorer/audio/confirm.wav",
+      "artStatus": "Approved Explorer kit retained; new discovery motion. Shared actors unchanged.",
+      "cueSource": "assets/unit5/lesson1/audio/sfx/complete.wav"
+    },
+    "changes": {
+      "base": "assets/unit5/lesson2/game-kits/v2/changes/",
+      "background": "assets/unit5/lesson2/game-kits/v2/changes/scene.webp",
+      "cover": "assets/unit5/lesson2/game-kits/v2/changes/cover.webp",
+      "ui": {
+        "button-blue": "assets/unit5/lesson2/game-kits/v2/changes/ui/button-blue.webp",
+        "button-gold": "assets/unit5/lesson2/game-kits/v2/changes/ui/button-gold.webp",
+        "speech": "assets/unit5/lesson2/game-kits/v2/changes/ui/speech.webp",
+        "avatar": "assets/unit5/lesson2/game-kits/v2/changes/ui/avatar.webp",
+        "photo": "assets/unit5/lesson2/game-kits/v2/changes/ui/photo.webp",
+        "progress": "assets/unit5/lesson2/game-kits/v2/changes/ui/progress.webp"
+      },
+      "props": {
+        "camera": "assets/unit5/lesson2/game-kits/v2/changes/props/camera.webp",
+        "magnifier": "assets/unit5/lesson2/game-kits/v2/changes/props/magnifier.webp",
+        "before-card": "assets/unit5/lesson2/game-kits/v2/changes/props/before-card.webp",
+        "after-card": "assets/unit5/lesson2/game-kits/v2/changes/props/after-card.webp",
+        "compare-handle": "assets/unit5/lesson2/game-kits/v2/changes/props/compare-handle.webp",
+        "camera-seal": "assets/unit5/lesson2/game-kits/v2/changes/props/camera-seal.webp"
+      },
+      "reward": {
+        "motion": "assets/unit5/lesson2/game-kits/v2/changes/reward/motion.gif",
+        "still": "assets/unit5/lesson2/game-kits/v2/changes/reward/final.webp",
+        "durationMs": 1320,
+        "frames": 6,
+        "frameDurations": [
+          160,
+          180,
+          220,
+          240,
+          240,
+          280
+        ],
+        "anchor": [
+          200,
+          360
+        ],
+        "contactMs": 340
+      },
+      "cue": "assets/unit5/lesson2/game-kits/v2/changes/audio/confirm.wav",
+      "artStatus": "Original dedicated scene, surfaces, task props/tiles, cover and motion; actors shared explicitly.",
+      "cueSource": "assets/unit5/lesson1/audio/sfx/photo-clip.wav"
+    },
+    "fix": {
+      "base": "assets/unit5/lesson2/game-kits/v2/fix/",
+      "background": "assets/unit5/lesson2/game-kits/v2/fix/scene.webp",
+      "cover": "assets/unit5/lesson2/game-kits/v2/fix/cover.webp",
+      "ui": {
+        "button-blue": "assets/unit5/lesson2/game-kits/v2/fix/ui/button-blue.webp",
+        "button-gold": "assets/unit5/lesson2/game-kits/v2/fix/ui/button-gold.webp",
+        "speech": "assets/unit5/lesson2/game-kits/v2/fix/ui/speech.webp",
+        "avatar": "assets/unit5/lesson2/game-kits/v2/fix/ui/avatar.webp",
+        "photo": "assets/unit5/lesson2/game-kits/v2/fix/ui/photo.webp",
+        "progress": "assets/unit5/lesson2/game-kits/v2/fix/ui/progress.webp"
+      },
+      "props": {
+        "bookstand": "assets/unit5/lesson2/game-kits/v2/fix/props/bookstand.webp",
+        "feather": "assets/unit5/lesson2/game-kits/v2/fix/props/feather.webp",
+        "tape": "assets/unit5/lesson2/game-kits/v2/fix/props/tape.webp",
+        "tray": "assets/unit5/lesson2/game-kits/v2/fix/props/tray.webp",
+        "bookmark": "assets/unit5/lesson2/game-kits/v2/fix/props/bookmark.webp",
+        "stamp": "assets/unit5/lesson2/game-kits/v2/fix/props/stamp.webp"
+      },
+      "reward": {
+        "motion": "assets/unit5/lesson2/game-kits/v2/fix/reward/motion.gif",
+        "still": "assets/unit5/lesson2/game-kits/v2/fix/reward/final.webp",
+        "durationMs": 1320,
+        "frames": 6,
+        "frameDurations": [
+          160,
+          180,
+          220,
+          240,
+          240,
+          280
+        ],
+        "anchor": [
+          200,
+          360
+        ],
+        "contactMs": 340
+      },
+      "cue": "assets/unit5/lesson2/game-kits/v2/fix/audio/confirm.wav",
+      "artStatus": "Original dedicated scene, surfaces, task props/tiles, cover and motion; actors shared explicitly.",
+      "cueSource": "assets/unit5/lesson1/audio/sfx/photo-turn.wav"
+    },
+    "builder": {
+      "base": "assets/unit5/lesson2/game-kits/v2/builder/",
+      "background": "assets/unit5/lesson2/game-kits/v2/builder/scene.webp",
+      "cover": "assets/unit5/lesson2/game-kits/v2/builder/cover.webp",
+      "ui": {
+        "tile-pronoun": "assets/unit5/lesson2/game-kits/v2/builder/ui/tile-pronoun.webp",
+        "tile-verb": "assets/unit5/lesson2/game-kits/v2/builder/ui/tile-verb.webp",
+        "tile-feeling": "assets/unit5/lesson2/game-kits/v2/builder/ui/tile-feeling.webp",
+        "slot": "assets/unit5/lesson2/game-kits/v2/builder/ui/slot.webp",
+        "tray": "assets/unit5/lesson2/game-kits/v2/builder/ui/tray.webp",
+        "button-blue": "assets/unit5/lesson2/game-kits/v2/builder/ui/button-blue.webp",
+        "button-gold": "assets/unit5/lesson2/game-kits/v2/builder/ui/button-gold.webp",
+        "speech": "assets/unit5/lesson2/game-kits/v2/builder/ui/speech.webp",
+        "avatar": "assets/unit5/lesson2/game-kits/v2/builder/ui/avatar.webp",
+        "photo": "assets/unit5/lesson2/game-kits/v2/builder/ui/photo.webp",
+        "progress": "assets/unit5/lesson2/game-kits/v2/builder/ui/progress.webp"
+      },
+      "props": {},
+      "reward": {
+        "motion": "assets/unit5/lesson2/game-kits/v2/builder/reward/motion.gif",
+        "still": "assets/unit5/lesson2/game-kits/v2/builder/reward/final.webp",
+        "durationMs": 1320,
+        "frames": 6,
+        "frameDurations": [
+          160,
+          180,
+          220,
+          240,
+          240,
+          280
+        ],
+        "anchor": [
+          200,
+          360
+        ],
+        "contactMs": 1040
+      },
+      "cue": "assets/unit5/lesson2/game-kits/v2/builder/audio/confirm.wav",
+      "artStatus": "Original dedicated scene, surfaces, task props/tiles, cover and motion; actors shared explicitly.",
+      "cueSource": "assets/unit5/lesson1/audio/sfx/tile-snap.wav"
+    },
+    "maker": {
+      "base": "assets/unit5/lesson2/game-kits/v2/maker/",
+      "background": "assets/unit5/lesson2/game-kits/v2/maker/scene.webp",
+      "cover": "assets/unit5/lesson2/game-kits/v2/maker/cover.webp",
+      "ui": {
+        "button-blue": "assets/unit5/lesson2/game-kits/v2/maker/ui/button-blue.webp",
+        "button-gold": "assets/unit5/lesson2/game-kits/v2/maker/ui/button-gold.webp",
+        "speech": "assets/unit5/lesson2/game-kits/v2/maker/ui/speech.webp",
+        "avatar": "assets/unit5/lesson2/game-kits/v2/maker/ui/avatar.webp",
+        "photo": "assets/unit5/lesson2/game-kits/v2/maker/ui/photo.webp",
+        "progress": "assets/unit5/lesson2/game-kits/v2/maker/ui/progress.webp"
+      },
+      "props": {
+        "closed-book": "assets/unit5/lesson2/game-kits/v2/maker/props/closed-book.webp",
+        "open-book": "assets/unit5/lesson2/game-kits/v2/maker/props/open-book.webp",
+        "microphone": "assets/unit5/lesson2/game-kits/v2/maker/props/microphone.webp",
+        "clips": "assets/unit5/lesson2/game-kits/v2/maker/props/clips.webp",
+        "comic-frame": "assets/unit5/lesson2/game-kits/v2/maker/props/comic-frame.webp",
+        "play-token": "assets/unit5/lesson2/game-kits/v2/maker/props/play-token.webp"
+      },
+      "reward": {
+        "motion": "assets/unit5/lesson2/game-kits/v2/maker/reward/motion.gif",
+        "still": "assets/unit5/lesson2/game-kits/v2/maker/reward/final.webp",
+        "durationMs": 1320,
+        "frames": 6,
+        "frameDurations": [
+          160,
+          180,
+          220,
+          240,
+          240,
+          280
+        ],
+        "anchor": [
+          200,
+          360
+        ],
+        "contactMs": 800
+      },
+      "cue": "assets/unit5/lesson2/game-kits/v2/maker/audio/confirm.wav",
+      "artStatus": "Original dedicated scene, surfaces, task props/tiles, cover and motion; actors shared explicitly.",
+      "cueSource": "assets/unit5/lesson1/audio/sfx/photo-collected.wav"
+    }
+  },
+  "assets": [
+    {
+      "file": "builder/audio/confirm.wav",
+      "sha256": "12027eaa32f2d195f18fd5c4ee145859d0491c9ff72becfc1c081c327e9b80a1",
+      "bytes": 30206
+    },
+    {
+      "file": "builder/cover.webp",
+      "sha256": "dec6ca508cd642d9eca0c6630706c55dc5b0d5c36954c429686a373d02bcef24",
+      "bytes": 430556,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/final.webp",
+      "sha256": "b5bae47731488d29ea57d8ba84648db57cda3df353f70e9d3a4c29d7a60591ed",
+      "bytes": 41586,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-01.png",
+      "sha256": "202f767a5c5d47a7391f0221fa9475f641118dcaade75d76cecabad35c43a6c1",
+      "bytes": 183165,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-02.png",
+      "sha256": "d264486c87b975506a860d562ed458009eea048e1dc4d3e61f350b592b32e9db",
+      "bytes": 184541,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-03.png",
+      "sha256": "4b20da302d4a97255a55d9bc2f0fb81da3ebb2aafc8b022e0daaca70550504cc",
+      "bytes": 183323,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-04.png",
+      "sha256": "2a87188bd522e7c61e015f5690523a0d1f46dab63188f0999521d547cc569cb4",
+      "bytes": 185378,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-05.png",
+      "sha256": "1996d159e8151370817557fb821602ca73036da4de5587b24e4bdf669b6a6b71",
+      "bytes": 184739,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/frame-06.png",
+      "sha256": "e2246e275fd6e428d5f976220065156c9e578999ea2c811a315c85afdc58f810",
+      "bytes": 189344,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "builder/reward/motion.gif",
+      "sha256": "afe074a9ce328268e5bde725fb0483e5260d74e56b8406979d34b59590e22395",
+      "bytes": 268918,
+      "width": 400,
+      "height": 400,
+      "frames": 6
+    },
+    {
+      "file": "builder/scene.webp",
+      "sha256": "487d25fabcbcca04d38bf06efaffb6e589f637093c56b79db56f621c2bfe905c",
+      "bytes": 393892,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/avatar.webp",
+      "sha256": "03de3b867278d49278a1a56df91d97e65c4f3a8cf37a040542dad4cc00bec081",
+      "bytes": 15320,
+      "width": 454,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/button-blue.webp",
+      "sha256": "92a32623123747fd4e9ef1c5055a38e18a00d8c2df28619ed14d9448b990fa70",
+      "bytes": 16780,
+      "width": 466,
+      "height": 194,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/button-gold.webp",
+      "sha256": "023b3a2f48854a597f0ed84e5c8623e274445c61e4c875ee68d73adc4f5c12b5",
+      "bytes": 14434,
+      "width": 454,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/photo.webp",
+      "sha256": "7619db09bb8d572311134357d416c10c965c291ed665adc440759b5aacf48528",
+      "bytes": 13154,
+      "width": 457,
+      "height": 190,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/progress.webp",
+      "sha256": "0f1f3b262c873ef5d95539e7f8d61ef0f7398003fe42cd054b935f3efc3c9358",
+      "bytes": 14632,
+      "width": 490,
+      "height": 187,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/slot.webp",
+      "sha256": "7619db09bb8d572311134357d416c10c965c291ed665adc440759b5aacf48528",
+      "bytes": 13154,
+      "width": 457,
+      "height": 190,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/speech.webp",
+      "sha256": "7619db09bb8d572311134357d416c10c965c291ed665adc440759b5aacf48528",
+      "bytes": 13154,
+      "width": 457,
+      "height": 190,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/tile-feeling.webp",
+      "sha256": "69174366e205a2a9512aa1d607039d6bd902e07f6b51323d96abe6c25898b36f",
+      "bytes": 14492,
+      "width": 454,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/tile-pronoun.webp",
+      "sha256": "03de3b867278d49278a1a56df91d97e65c4f3a8cf37a040542dad4cc00bec081",
+      "bytes": 15320,
+      "width": 454,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/tile-verb.webp",
+      "sha256": "023b3a2f48854a597f0ed84e5c8623e274445c61e4c875ee68d73adc4f5c12b5",
+      "bytes": 14434,
+      "width": 454,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "builder/ui/tray.webp",
+      "sha256": "0f1f3b262c873ef5d95539e7f8d61ef0f7398003fe42cd054b935f3efc3c9358",
+      "bytes": 14632,
+      "width": 490,
+      "height": 187,
+      "frames": 1
+    },
+    {
+      "file": "builder/words/cold.svg",
+      "sha256": "b1ef0b2fa71815a6f13df4334a5cbfa01e110aa04aa234351113d7a484283e3a",
+      "bytes": 1771
+    },
+    {
+      "file": "builder/words/happy.svg",
+      "sha256": "447c27a52669412f0de2a9f5553857ba2469ddb12c176c318bc47f3f5287062b",
+      "bytes": 2305
+    },
+    {
+      "file": "builder/words/he.svg",
+      "sha256": "34b76edbcf29c2ffd10f231dd174f25edb79941c89e43809f1c76a4d68cf00bc",
+      "bytes": 809
+    },
+    {
+      "file": "builder/words/hot.svg",
+      "sha256": "9b62e7de7098010c93e514e1e2163dee6406230695fc01503c3e223244e3a549",
+      "bytes": 1084
+    },
+    {
+      "file": "builder/words/hungry.svg",
+      "sha256": "fdd6991da315964f1fd6b5c96105762d0271ec74c873e68eefd3071389d57105",
+      "bytes": 2222
+    },
+    {
+      "file": "builder/words/is.svg",
+      "sha256": "0fbd2425bb716bbdc4737727386f678d3984496e16b631a3814ff360cea9e675",
+      "bytes": 1006
+    },
+    {
+      "file": "builder/words/README.md",
+      "sha256": "725f87567a33a166b4b0fabdb513293f4c83b12f1e5c998f09c2ad57f1db17e3",
+      "bytes": 240
+    },
+    {
+      "file": "builder/words/sad.svg",
+      "sha256": "6879240320e2a5abfc7f4612d03235e1c2984c455b8c3c61179af92fccbf614e",
+      "bytes": 1886
+    },
+    {
+      "file": "builder/words/she.svg",
+      "sha256": "4ed3dfbaaf9b85388f5dc3a1f169e0d9a59d0ffee120d6f5ca70357b76eff8c6",
+      "bytes": 1664
+    },
+    {
+      "file": "builder/words/thirsty.svg",
+      "sha256": "7ea4de750867b281572cc6f58e4add2998c10f6c178991ea707f61031c9ef1cd",
+      "bytes": 1956
+    },
+    {
+      "file": "catalog.css",
+      "sha256": "43d84924c7b769f1e8ed6a2884543e156523c29120ae0e535b58a16f8f31eae0",
+      "bytes": 2082
+    },
+    {
+      "file": "catalog.html",
+      "sha256": "822285ec6836b79e2d6aa2615d54a2889e46c69582b7ada0dea1f07c41437a7f",
+      "bytes": 1600
+    },
+    {
+      "file": "catalog.js",
+      "sha256": "9fa3958ecb47bdb6403c7abcf71fdf0195856db330af1469ed0da070c59f237d",
+      "bytes": 3255
+    },
+    {
+      "file": "changes/audio/confirm.wav",
+      "sha256": "8ce31a377a79e90a3615747ef478257325eb517d8b961dd1aa4bc2647ad8f159",
+      "bytes": 21184
+    },
+    {
+      "file": "changes/cover.webp",
+      "sha256": "2cde6724676d58e126123b405091585a695ddb0de8ac1a58801f48ba8a172b10",
+      "bytes": 401786,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/after-card.webp",
+      "sha256": "7878a5def9f7d6eba7bc2034d8c9c449428d7e0404fc4c140af9ca20c4cd2404",
+      "bytes": 48850,
+      "width": 430,
+      "height": 369,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/before-card.webp",
+      "sha256": "0341803de44a0ad3d56990d179fff587154a43e262f28ebe6582414d9d562da1",
+      "bytes": 51440,
+      "width": 450,
+      "height": 372,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/camera-seal.webp",
+      "sha256": "7037e4e68ab6ce09a40f685b05e99e3d1645bee5b1dca545448c8f2757356515",
+      "bytes": 68392,
+      "width": 343,
+      "height": 448,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/camera.webp",
+      "sha256": "26a8efead21a5cd516782e76527861b892298adfe46f5e1f2cc471e60619c02a",
+      "bytes": 68952,
+      "width": 459,
+      "height": 353,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/compare-handle.webp",
+      "sha256": "9048af8ea620c907a498e394a1f83a110df288be8c9c5f9ecf99a5bca44c88b7",
+      "bytes": 41734,
+      "width": 295,
+      "height": 458,
+      "frames": 1
+    },
+    {
+      "file": "changes/props/magnifier.webp",
+      "sha256": "f5802d1abc60a3b1163c2f9d9481cc2220aeccb032219581e2cc3db312904b66",
+      "bytes": 38232,
+      "width": 391,
+      "height": 430,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/final.webp",
+      "sha256": "321684fc84c5b34dd3ae4ec04b55a4bd5f2ec6c424c7cd3fbe7594cfbd30d46e",
+      "bytes": 38628,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-01.png",
+      "sha256": "b88d778194fdb67386fabc12f787241603414152a1c82ed580c4cfad4695a375",
+      "bytes": 156872,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-02.png",
+      "sha256": "e4da477bb4f2c80efda768dd7c7a0126d7465cd59ec125e2484f1e43e5eb93d8",
+      "bytes": 157270,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-03.png",
+      "sha256": "2e9cf66ef4039bc5a3ec87fc085ca6594f802163d0854d337f6cc89a0bffdc69",
+      "bytes": 157431,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-04.png",
+      "sha256": "d53acc1063f20d7386d12ef808adad7166586f32f49400d8c2260fef7cd4527e",
+      "bytes": 163776,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-05.png",
+      "sha256": "0c26cea009b71fa54e5c68e21a67be6c262895c54623c1f85dad42ef615b0a8d",
+      "bytes": 169083,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/frame-06.png",
+      "sha256": "62572c293c3f547f4ca11ed563fb06ca89e4e5e300de0dba9f778a0d3e8722fe",
+      "bytes": 163541,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "changes/reward/motion.gif",
+      "sha256": "82382acac11385aa9c406971b8b6dcf61c37a85e4ca0578504a0e9ff89c1ee0a",
+      "bytes": 259082,
+      "width": 400,
+      "height": 400,
+      "frames": 6
+    },
+    {
+      "file": "changes/scene.webp",
+      "sha256": "0e4ef453bc3f96e3a2b9d27f9a2580dafa3931056e73818705b752d426bebb2d",
+      "bytes": 324732,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/avatar.webp",
+      "sha256": "336f37ce1347a1dd7483d5bfff7940e3d56e6901ef8ef6153d217788de4033a7",
+      "bytes": 23552,
+      "width": 460,
+      "height": 183,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/button-blue.webp",
+      "sha256": "c17f1f36df2267605570cedf571e1e0ea29eaccb6fc47884c98ef71695891add",
+      "bytes": 24862,
+      "width": 481,
+      "height": 194,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/button-gold.webp",
+      "sha256": "233253fa36da40c286a34d3ce3ffad3909fb7f29b8be869118ddc04ae14486ae",
+      "bytes": 20902,
+      "width": 477,
+      "height": 194,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/photo.webp",
+      "sha256": "69a0fb72424224aed7d5dda2498661c836addf3f34f0fe58edcb4dc84d8dc590",
+      "bytes": 24370,
+      "width": 444,
+      "height": 394,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/progress.webp",
+      "sha256": "4c7823e125a1128c531a66d128acc648ff8c96c36d009b72e337a3719b9013da",
+      "bytes": 17576,
+      "width": 487,
+      "height": 124,
+      "frames": 1
+    },
+    {
+      "file": "changes/ui/speech.webp",
+      "sha256": "ce29b2c9490249064938700a9b24ef4a7967de7b2f9c917ef70e0b3a5c3cd5cd",
+      "bytes": 22318,
+      "width": 475,
+      "height": 198,
+      "frames": 1
+    },
+    {
+      "file": "explorer/audio/confirm.wav",
+      "sha256": "9719d59ab09c3cf85bde059e97fd3fe11348dc318c6ecf8049d1b7058f07c7a5",
+      "bytes": 18308
+    },
+    {
+      "file": "explorer/cover.webp",
+      "sha256": "c2e7031981630d42abc05247a3d38d42ca6ee1616a0a87ddbc76450cbcb41954",
+      "bytes": 96652,
+      "width": 768,
+      "height": 341,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/balloons.webp",
+      "sha256": "d48e6b26f80c9b8acc6cf56c0227d5e9d83ed9d920815e992e66618e6a0458cb",
+      "bytes": 36522,
+      "width": 353,
+      "height": 468,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/footprints.webp",
+      "sha256": "88210024a19886931abd1680ebbf41ccba2ac592a1d7cad7cc5f1d2f60ce4be3",
+      "bytes": 41208,
+      "width": 419,
+      "height": 340,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/fountain.webp",
+      "sha256": "b58d55abab7760a207f567056bd58be72f177e0676492da44e2642b2c63c0584",
+      "bytes": 31590,
+      "width": 360,
+      "height": 436,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/picnic.webp",
+      "sha256": "40bd18f7137f4b7fe1d808c832edb42902d0c845980759d1ef749163e0f6284b",
+      "bytes": 70176,
+      "width": 430,
+      "height": 460,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/pinwheel-rotor.webp",
+      "sha256": "79c62c7bad043db89e46b0428df8b02b873b921d6be05e1863f5bb113481c552",
+      "bytes": 101818,
+      "width": 747,
+      "height": 758,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/pinwheel-stand.webp",
+      "sha256": "b012ee92e6eb11953fa02bbd97f3a7a11c437df1c723604e0cafb3e305da5815",
+      "bytes": 24668,
+      "width": 82,
+      "height": 771,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/pinwheel.webp",
+      "sha256": "1d1bca130600b74eeb5597a3b6fa413b50db95a63e46a35ff06eab1d26fbf80c",
+      "bytes": 33042,
+      "width": 318,
+      "height": 447,
+      "frames": 1
+    },
+    {
+      "file": "explorer/props/sun.webp",
+      "sha256": "724288e561d1157cbb284c6913ff33122da2a2625904f9ecfc193c6177d72a73",
+      "bytes": 36276,
+      "width": 420,
+      "height": 416,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/final.webp",
+      "sha256": "363488efd2e0096a54cc19cbaa73cc0aed4dfe76194e5f202629d18d4a40d048",
+      "bytes": 45286,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-01.png",
+      "sha256": "521d286c5f2b9e7e3d536d6c8798a4203f9415a967eb9ea7b342d2c8b1c49957",
+      "bytes": 125851,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-02.png",
+      "sha256": "d51c82d1ddb040176637921f44da9f5ed526874a173c2a8950227a8689209820",
+      "bytes": 134197,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-03.png",
+      "sha256": "a5d638d8e812de391f21ff7c91e0b24e211d14b7c9cd7a69f07ad3a640548e02",
+      "bytes": 154470,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-04.png",
+      "sha256": "c0be894f601eed6598f8d3488bea64aa4ee8937368ed242b308d3dd8344bf024",
+      "bytes": 181929,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-05.png",
+      "sha256": "1bbf92cca0bf27c9ef10fbfef4f44e0fbf602a598a735e48161023d329bc3ba2",
+      "bytes": 174526,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/frame-06.png",
+      "sha256": "ccb5eb71a2c34e5a7a977bed1f50e71593590095a6ab5bd938ee1616845dffe8",
+      "bytes": 171478,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "explorer/reward/motion.gif",
+      "sha256": "02df481d1ac3c046b83bf35d51f98f420b8e0a31607b8420daa0689e7bf2371c",
+      "bytes": 249569,
+      "width": 400,
+      "height": 400,
+      "frames": 6
+    },
+    {
+      "file": "explorer/scene.webp",
+      "sha256": "6663d4fc022a7241cdebcb1ef7743d995f3c106b00aca36dd7bc36f105603002",
+      "bytes": 300328,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/avatar.webp",
+      "sha256": "5f283ba0105a35347b5f1b541fed8c68da1aca76ca9aeb1fac8526552747fb12",
+      "bytes": 27410,
+      "width": 400,
+      "height": 409,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/button-blue.webp",
+      "sha256": "d6a60758658e50485edade784996d5ae5480d6845e61ebed995c2fdd973ec901",
+      "bytes": 16268,
+      "width": 482,
+      "height": 174,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/button-gold.webp",
+      "sha256": "51b47faa995bae73379a8d41aa391d002590c6fc3e09833c3762d6322cabf97b",
+      "bytes": 14230,
+      "width": 482,
+      "height": 175,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/photo.webp",
+      "sha256": "f20ef94a88dce0c4d49b1e95b60fc8a23bda03c0c659722f3c0a90f358f3d07c",
+      "bytes": 18004,
+      "width": 472,
+      "height": 366,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/progress.webp",
+      "sha256": "19370046ffa2ea087ee3c9b8bc989145bdabd81c7a729cbbf9b4faacfd60069b",
+      "bytes": 10456,
+      "width": 484,
+      "height": 135,
+      "frames": 1
+    },
+    {
+      "file": "explorer/ui/speech.webp",
+      "sha256": "1a843104402fb9a115aecc48ec168bfea0be44cf1e05982c3157f22db027bba0",
+      "bytes": 15694,
+      "width": 483,
+      "height": 226,
+      "frames": 1
+    },
+    {
+      "file": "fix/audio/confirm.wav",
+      "sha256": "7b3f17301417269f17ffb2921a3610ee403d867957a18bb123d7d133da3451de",
+      "bytes": 18540
+    },
+    {
+      "file": "fix/cover.webp",
+      "sha256": "de89225e3251491f77889db24f160cca5dc0807308bdce8f594b50802c86ea79",
+      "bytes": 466048,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/bookmark.webp",
+      "sha256": "80df4d5df1ea4d08413c690e23aa61b110572452ca49cbc39c13752b36981feb",
+      "bytes": 30422,
+      "width": 167,
+      "height": 471,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/bookstand.webp",
+      "sha256": "a02650230da25f8a9bfb86bb07d5b2919cdca63347e5f1da8e975b2a0d062bca",
+      "bytes": 59738,
+      "width": 462,
+      "height": 446,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/feather.webp",
+      "sha256": "6d63ade4aff0035400e6da7cae9ebc15ccd4f15592d7e60ed48e0564cfc0232f",
+      "bytes": 47922,
+      "width": 463,
+      "height": 486,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/stamp.webp",
+      "sha256": "1d152bd33a974b319c8e20ac75368329c3264ff59d9782a024837fadacbb384e",
+      "bytes": 49178,
+      "width": 331,
+      "height": 462,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/tape.webp",
+      "sha256": "2ef426333eed36658f849cd94198d0c974994e535da37f1c0234b9eca8ceeebd",
+      "bytes": 51042,
+      "width": 448,
+      "height": 375,
+      "frames": 1
+    },
+    {
+      "file": "fix/props/tray.webp",
+      "sha256": "f2669f8b441637f013b52a64f66086ecba9457c4a868b8e312aa5a93f78d7213",
+      "bytes": 45114,
+      "width": 500,
+      "height": 266,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/final.webp",
+      "sha256": "c5b7293204061dd193e10d07749b9475390930f4c5da896d316afcc4e8ee2485",
+      "bytes": 41510,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-01.png",
+      "sha256": "c2ecfabdab2e4d73dc65dfd2de2c03c3c501d79e8351f2a9a3ba6398d263ce79",
+      "bytes": 146758,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-02.png",
+      "sha256": "397778a8dd7e99425aa2980ba65bbfe8fd275455776220b3a0716e7701cc0a68",
+      "bytes": 174613,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-03.png",
+      "sha256": "b1274c27dc66bf1465bf30d1c2dd301fcecfef02e7a5d955ca93cbd317862fd2",
+      "bytes": 166428,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-04.png",
+      "sha256": "8dba7073870ada8f599c2c6a8b80700f02d4d992036c098e82f09b19afe9563f",
+      "bytes": 163934,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-05.png",
+      "sha256": "1e97ade3680e28769f13188aae4f1fdb378f539f0d3cf1e39ca21ead295cf642",
+      "bytes": 160162,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/frame-06.png",
+      "sha256": "f6c7f886b906bb4aaf84df698177050ab3389128151df249f703569028c33ad7",
+      "bytes": 163941,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "fix/reward/motion.gif",
+      "sha256": "a68028940d2844d64f6be1c04cf2d74277fe888d0aca9e36e8e90657ba3f7858",
+      "bytes": 249555,
+      "width": 400,
+      "height": 400,
+      "frames": 6
+    },
+    {
+      "file": "fix/scene.webp",
+      "sha256": "6797cb6b2a676aba96e34d67a5634608d0f6d3dda8e6e49d00bcc543b92a9869",
+      "bytes": 318028,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/avatar.webp",
+      "sha256": "9058baf3118026e2d8684ffe9a54f47c36345cf916a38c86c1f6c2a69f6b283a",
+      "bytes": 28276,
+      "width": 417,
+      "height": 174,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/button-blue.webp",
+      "sha256": "f84e40ef75327ed7ccaa550327ea10290fd150b78ea2903f06d907285b3b34c0",
+      "bytes": 40080,
+      "width": 467,
+      "height": 195,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/button-gold.webp",
+      "sha256": "5f9d70e028d543ac59f814791d3a737afc300e3859ffa48370bb36b44ac864bd",
+      "bytes": 38984,
+      "width": 469,
+      "height": 196,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/photo.webp",
+      "sha256": "dea9568cb942e354974de550c9b28dcc09948a161b1134a246c6f2e50c244542",
+      "bytes": 41724,
+      "width": 470,
+      "height": 331,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/progress.webp",
+      "sha256": "72517a19b5670171b7d3bc40b388378733ccc23b3c1db44fe5a74328c48b0eee",
+      "bytes": 21880,
+      "width": 470,
+      "height": 109,
+      "frames": 1
+    },
+    {
+      "file": "fix/ui/speech.webp",
+      "sha256": "9f045c9b14b4355ce2653436d227999efe83a451dca3dbde7cd384b70768f7f3",
+      "bytes": 41510,
+      "width": 478,
+      "height": 220,
+      "frames": 1
+    },
+    {
+      "file": "kits.js",
+      "sha256": "0a24ea73ae16653dc8e2f9297e1f1516604a278c0b2adf86887b3382323bfa8f",
+      "bytes": 8198
+    },
+    {
+      "file": "maker/audio/confirm.wav",
+      "sha256": "f0b590e50ddddd6ea1cc6a22a5f7cf77d828e36b244874a04e16c07d16fcccb7",
+      "bytes": 31796
+    },
+    {
+      "file": "maker/cover.webp",
+      "sha256": "2f0ede26ade40c082ea1df29d48dee5734886a0fb514316b87fc37ef7aec3b74",
+      "bytes": 409134,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/clips.webp",
+      "sha256": "525d070a146d99480fb34639ede743062e190fb7f4d83f659dfb927485892a5d",
+      "bytes": 46110,
+      "width": 441,
+      "height": 415,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/closed-book.webp",
+      "sha256": "11f19cb65eab940459b17233d29b07b25836d2557caacb0f96c2d397de2995e4",
+      "bytes": 58878,
+      "width": 431,
+      "height": 444,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/comic-frame.webp",
+      "sha256": "091da3625871cf92df57cb576db862351483f6c50646ca2f5b1faf18ad20e2d9",
+      "bytes": 40706,
+      "width": 436,
+      "height": 454,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/microphone.webp",
+      "sha256": "00058163b95cab2ee698a74f27fea749b9b09de95bf8d48992ee69139232bf87",
+      "bytes": 38844,
+      "width": 356,
+      "height": 450,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/open-book.webp",
+      "sha256": "296c46b1caa4e16080c045628c641be32b9f900996ee9d2cb1b90bfb5f2fc7e9",
+      "bytes": 32114,
+      "width": 471,
+      "height": 343,
+      "frames": 1
+    },
+    {
+      "file": "maker/props/play-token.webp",
+      "sha256": "e630669157f791a9cbdd91f060dcf86e996550e1ba6016db8d42ced8424b78d5",
+      "bytes": 40230,
+      "width": 409,
+      "height": 417,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/final.webp",
+      "sha256": "3cacf42e020752e647c1cdb6b1d90d30c3b494335edf3883f26eaa2ea0a9de2a",
+      "bytes": 25124,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-01.png",
+      "sha256": "68f2369dd6d462b0b5e46bf81f56da1beff62c162b16877affeeb1859e63bcc7",
+      "bytes": 119543,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-02.png",
+      "sha256": "fb23f522f1dd92a72b676dc236fda667a820e7f51103a4a4b6cceceddeebbc46",
+      "bytes": 119741,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-03.png",
+      "sha256": "cb7a7e08f7d1c09e8a7fb91110a3ae10a100a9c449ddcd482d888ff384d77e70",
+      "bytes": 120513,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-04.png",
+      "sha256": "870f71a03ade6ce4bab855c0bc2f71c69d79535a7230e141ee865133d1f4dab5",
+      "bytes": 122664,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-05.png",
+      "sha256": "86c3669aaba47d2998fe3d4369892b4e2ea0149cb5d7cc5f40c4d22cd09ac4cf",
+      "bytes": 98053,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/frame-06.png",
+      "sha256": "b5b5e361170f0bad51f97fd09acb5c52454ae4b4aedba9a5965748f06a98d4e6",
+      "bytes": 108590,
+      "width": 400,
+      "height": 400,
+      "frames": 1
+    },
+    {
+      "file": "maker/reward/motion.gif",
+      "sha256": "4a65dd6a87dfd725f3f5226d3700e13c60c324dd2a6e4455c4e69ad8efd2fd06",
+      "bytes": 198549,
+      "width": 400,
+      "height": 400,
+      "frames": 6
+    },
+    {
+      "file": "maker/scene.webp",
+      "sha256": "5e3d59919d2d0c6c547e0770baed627c5954323e79564885be39ca5dd214a678",
+      "bytes": 241308,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/avatar.webp",
+      "sha256": "2fd0b219bb28e281dfbfceaa17ddfa66dbd204f966187e39130fe9c6c5bf2d9e",
+      "bytes": 18718,
+      "width": 412,
+      "height": 160,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/button-blue.webp",
+      "sha256": "c8dd0e7cd190de4ea5b9b50b805866fd0ce15b81d8ed11d05c8816b9468b8e90",
+      "bytes": 22474,
+      "width": 460,
+      "height": 168,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/button-gold.webp",
+      "sha256": "4c67b57e79b9c8edad98f665496a71c1ba30d7320e0453f38e4e18b530b5ab38",
+      "bytes": 15598,
+      "width": 465,
+      "height": 169,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/photo.webp",
+      "sha256": "71d850778d049c11c281a3916e541f14c59887de6042203f2904ffdb256879b2",
+      "bytes": 20476,
+      "width": 448,
+      "height": 333,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/progress.webp",
+      "sha256": "aacd0a1907c588721b5a3637f0e65cf35142978c3c2fad1d1e14ba01b7ff86b6",
+      "bytes": 14228,
+      "width": 477,
+      "height": 112,
+      "frames": 1
+    },
+    {
+      "file": "maker/ui/speech.webp",
+      "sha256": "e04a2e10b58c968d3ddfc6d4ac1b4ddd79518bb936bfd62fa4c64371956a4942",
+      "bytes": 24338,
+      "width": 477,
+      "height": 190,
+      "frames": 1
+    },
+    {
+      "file": "sources/builder-background.png",
+      "sha256": "fbd7bbb2e599fdab90c219fe8a9ad6e88d3ff650a49374e39fc66cf5b9640fce",
+      "bytes": 2313128,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/builder-cover.png",
+      "sha256": "65b0e6ce4ee52692c73ebff1a4164763c88a681ea50c4855a67404dc9feae84b",
+      "bytes": 2384968,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "sources/builder-reward.png",
+      "sha256": "1cf920013966fb8cfc8cc54413a7dd441b134acef3cfe24056c9ec18a10cc0ab",
+      "bytes": 2340290,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/builder-ui.png",
+      "sha256": "b905b61a2a686c67a7ceab6bd5c81f70ba16180d1fcdf033162562129ebce940",
+      "bytes": 1549279,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-background.png",
+      "sha256": "a5a42de41d9fc0d3465fd871039db124dc57fab4029d5b92fe4846d17911572e",
+      "bytes": 2227904,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-cover.png",
+      "sha256": "f0c756d076f8b2db44bdd3374f4102bb3259e91b87e148ce4fec646e87284fd3",
+      "bytes": 2333258,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-props.png",
+      "sha256": "c6004486a2fe517fd76f07d24118c5dd01c5f76f9f0839342c64b5fba0aaf963",
+      "bytes": 2357920,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-reward.png",
+      "sha256": "0bdeb80b69aa3a1487e3cfc7ea7252839607ccddfadd9d8c1fc4ae1bc8b704b4",
+      "bytes": 2396130,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-ui-clean.png",
+      "sha256": "9bda196eb93f6156b5bf9d8f758f765b2148aff18d5d253859598bff14917861",
+      "bytes": 1745453,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-ui-final.png",
+      "sha256": "baf18809f57dfd581f747daea6c82e79413b78cd174e3832b00d6e9a923703ff",
+      "bytes": 1660509,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/changes-ui.png",
+      "sha256": "7f314e1010d9c90750a727be1324cf67c34f50a7fdbe16e2c031dc7c8d8e3bd4",
+      "bytes": 1783394,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/explorer-reward.png",
+      "sha256": "99e7d5917a20681088f91e5a420de5b07ab4e14ed54bece9be397011f097e67d",
+      "bytes": 2416656,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-background.png",
+      "sha256": "b54a78ff09bc2584c8e99a6ff80d085ede44dbb215e8b5693a32e221d1533028",
+      "bytes": 2239594,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-cover.png",
+      "sha256": "eaa9ac8bd100edd07de8d287d7870d7cd0e83a987bf8919cbb375e13b0202343",
+      "bytes": 2603782,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-props-clean.png",
+      "sha256": "63399c88a2eb250a32e18d64961f84545058927b303f76ea7b9d52a97bcc5226",
+      "bytes": 2202189,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-props.png",
+      "sha256": "1e4d8147589a1bb6e660f5d4cd81e1fb622fefd5b70462d7f3d9aca630d29eff",
+      "bytes": 2266552,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-reward.png",
+      "sha256": "1b6723a2c31a04ba5fdbd48b8bf14af380ab71df7b429c1d2f4124ee64b5ff28",
+      "bytes": 2158248,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/fix-ui.png",
+      "sha256": "a31c1a640c5ba84499157a64d8248f00b8d4263e928647f9d27f43f1891ec529",
+      "bytes": 1872007,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/generations.json",
+      "sha256": "1848b3e2ae2ce7cc8b891ba5d56fba74b569d6825a897ea4e621bf59e1948bad",
+      "bytes": 30676
+    },
+    {
+      "file": "sources/maker-background.png",
+      "sha256": "00fd885f033d5e1ffab4c1cf1cd4f629e0fd72b5285e6857ccd21d66ec50920e",
+      "bytes": 1937576,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-cover.png",
+      "sha256": "d1412dd9939cbe6be96d8d24679bdf7049e3379b8e538e4b49888c95ab7bc7d0",
+      "bytes": 2348898,
+      "width": 1774,
+      "height": 887,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-props-clean.png",
+      "sha256": "d0b5114588cd7c45408158e0be7e99555f925915cc902db2bbd504668b33b67b",
+      "bytes": 2118062,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-props.png",
+      "sha256": "f735107a83f75a8cb99b54229dc0f7c16e2f10cc75e41288c9e53dd2561392d5",
+      "bytes": 2312263,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-reward.png",
+      "sha256": "02fca28a140fb4edc163ff62243edcf080014ae29263764fc0e39cac2546e57c",
+      "bytes": 1893841,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-ui-clean.png",
+      "sha256": "1a159be46f1c815fa713e78abdf2ac6f2536bab307ec800f4cde7d56ef3ab533",
+      "bytes": 1577258,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    },
+    {
+      "file": "sources/maker-ui.png",
+      "sha256": "e1124446da69f8d133d02abe9beb8d3813cbfe7e9ee55f043fc4471c221bd845",
+      "bytes": 1845222,
+      "width": 1536,
+      "height": 1024,
+      "frames": 1
+    }
+  ],
+  "shared": "Approved Ben/Mia expressions and voice remain explicitly shared; each mode owns scene/UI/task art/cover/reward.",
+  "tools": "Built-in image_gen sources; native Pillow crop/register/GIF export. No Penpot/OpenToonz editor execution claimed.",
+  "sound": "Exact finite Kenney CC0 cues reused per game; see each cueSource and existing Lesson1 source manifest."
+}

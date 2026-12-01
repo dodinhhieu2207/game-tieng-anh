@@ -1,0 +1,19 @@
+/* Per-game art surfaces: each resolved from its own committed kit, not tint variants. */
+.u5p .u5p-world,.u5p .u5p-compare{background-image:var(--kit-scene)}
+.u5p .u5p-btn{background-image:var(--kit-button-gold)}.u5p .u5p-btn.primary{background-image:var(--kit-button-blue)}
+.u5p .u5p-sentence{background-image:var(--kit-speech)}.u5p .u5p-frame{background-image:var(--kit-photo)}
+.u5p .u5p-name{background:#fff9ed var(--kit-avatar) center/100% 100% no-repeat;border:0;padding:7px 16px 10px;min-height:48px}
+.u5p .u5p-medal{width:clamp(90px,14vw,150px);height:auto;aspect-ratio:1;top:25%;right:2%}
+.u5p[data-mode=changes]{--park-ink:#153f69}.u5p[data-mode=changes] .u5p-line span{top:70%}
+.u5p[data-mode=changes] .u5p-line span{width:50px;height:68px;padding-top:19px;border:0;border-radius:0;background:var(--kit-compare-handle) center/contain no-repeat;font-size:0}
+.u5p[data-mode=changes] .u5p-line span:after{content:'↔';font-size:20px;color:#153f69;background:#fff9e9;border-radius:10px}
+.u5p[data-mode=changes] .u5p-scrub>span{min-width:72px;min-height:60px;display:grid;place-items:center;background:var(--kit-before-card) center/100% 100% no-repeat;padding:8px}
+.u5p[data-mode=changes] .u5p-scrub>span:last-child{background-image:var(--kit-after-card)}
+.u5p[data-mode=fix] .u5p-repair{position:relative;border-color:#d38974;background:#fff9ef;padding:22px 18px 18px;box-shadow:0 6px 0 #e0b3a4}
+.u5p[data-mode=fix] .u5p-repair:before{content:'';display:block;width:85px;height:60px;margin:0 auto 4px;background:var(--kit-bookstand) center/contain no-repeat}
+.u5p[data-mode=fix] .u5p-chunk{background:#eef9ee var(--kit-tray) center/100% 100% no-repeat;border:0;min-width:100px;padding:18px 22px}
+.u5p[data-mode=maker] .u5p-action{background:#fff8ef var(--kit-comic-frame) center/100% 100% no-repeat;border:0;box-shadow:none;padding:8px 16px 15px;min-width:110px}
+.u5p[data-mode=maker] .u5p-action img{height:72px;width:65px;object-fit:contain}.u5p[data-mode=maker] .u5p-speech{background:#f4efff;border-color:#b8a3dc}
+.u5p[data-mode=maker] .u5p-speech h3:before{content:'';display:inline-block;vertical-align:middle;width:48px;height:52px;background:var(--kit-microphone) center/contain no-repeat;margin-right:8px}
+.u5p[data-mode=maker] .u5p-frame{padding:15px;background-color:#fff7ef}.u5p[data-mode=maker] .u5p-empty{background:var(--kit-closed-book) center/55% no-repeat;color:#fff;text-shadow:0 2px 2px #34265a}
+@media(max-width:600px){.u5p[data-mode=changes] .u5p-scrub{gap:7px}.u5p[data-mode=changes] .u5p-scrub>span{min-width:62px;font-size:16px}.u5p[data-mode=maker] .u5p-action{min-width:85px;padding:6px 10px 12px}}
