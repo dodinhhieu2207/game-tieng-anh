@@ -1,0 +1,21 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh",
+  "status": "PASS",
+  "speech": {
+    "simulatedRequests": 4,
+    "unclearNoScore": true,
+    "wrongPronounRejectedDespiteServiceCorrect": true,
+    "serviceFailureNoScore": true,
+    "fullSentenceAccepted": true,
+    "allTracksReleased": true,
+    "musicStoppedBeforeCapture": true
+  },
+  "assetFailureRetry": true,
+  "mediaErrorDoesNotAdvance": true,
+  "resizeRecovers": true,
+  "muteClearsVoiceAndGlow": true,
+  "practiceTwoErrors": true,
+  "captureCancellation": true,
+  "recordingURLClearedOnLeave": true,
+  "pageErrors": []
+}

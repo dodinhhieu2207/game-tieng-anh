@@ -1,0 +1,168 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh",
+  "engine": "Native Edge, real GIF decode/native media ended, no game state shortcuts for completion",
+  "checks": {
+    "explorer": {
+      "sixDifferentRoleStateMoments": true,
+      "drag": true,
+      "authoredWalkChanges": true,
+      "nativeWordGlow": true,
+      "noSpeechFromListening": true
+    },
+    "changes": {
+      "sixEmotions": true,
+      "bothRolesBalanced": true,
+      "noAnswerLeak": true,
+      "wrongPersonAndPronounNoReward": true,
+      "keyboardComparison": true
+    },
+    "repair": {
+      "sixRepairs": true,
+      "actualMistakenWholeAudio": true,
+      "wrongDraftDoesNotPass": true,
+      "candidateListenDoesNotSolve": true
+    },
+    "story": {
+      "threeUniqueMoments": true,
+      "bothActorsRequired": true,
+      "reorderAndReplace": true,
+      "replayRequiredAfterEdit": true,
+      "noSpeechScoreFromNarration": true
+    },
+    "widths": [
+      {
+        "route": "park-explorer",
+        "width": 320,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-changes",
+        "width": 320,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-fix",
+        "width": 320,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-maker",
+        "width": 320,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-explorer",
+        "width": 390,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-changes",
+        "width": 390,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-fix",
+        "width": 390,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-maker",
+        "width": 390,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-explorer",
+        "width": 768,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-changes",
+        "width": 768,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-fix",
+        "width": 768,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-maker",
+        "width": 768,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-explorer",
+        "width": 1024,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-changes",
+        "width": 1024,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-fix",
+        "width": 1024,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-maker",
+        "width": 1024,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-explorer",
+        "width": 1366,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-changes",
+        "width": 1366,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-fix",
+        "width": 1366,
+        "noOverflow": true,
+        "targets48": true
+      },
+      {
+        "route": "park-story-maker",
+        "width": 1366,
+        "noOverflow": true,
+        "targets48": true
+      }
+    ],
+    "reducedMotion": {
+      "matchingFinalStill": true,
+      "audioStillRequired": true
+    },
+    "leaveCancels": {
+      "noLiveURLs": true,
+      "noAudio": true,
+      "noMotion": true,
+      "noCompletionFromInterruption": true
+    }
+  },
+  "pageErrors": [],
+  "missingAssets": [],
+  "status": "PASS"
+}

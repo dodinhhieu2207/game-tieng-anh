@@ -1,6 +1,6 @@
 # Unit 5 Lesson 2 — Feelings at the Park
 
-Status: four local activities complete; public deployment verification pending, 2026-12-01. Scope is the four-part park lesson approved after the user asked for a less textbook-bound experience. Implement complete assets/voice/UI/interactions for all four parts; preserve Lesson1 and unrelated Unit4 work. Canonical checkout: C:/Users/Admin/Documents/GitHub/game-tieng-anh. Frontend publication to existing origin/main/Pages remains authorized by the ongoing project session.
+Status: DELIVERED — four playable activities, scoped GitHub push and public runtime verified at c5a294a, 2026-12-01. Scope is the four-part park lesson approved after the user asked for a less textbook-bound experience. Implement complete assets/voice/UI/interactions for all four parts; preserve Lesson1 and unrelated Unit4 work. Canonical checkout: C:/Users/Admin/Documents/GitHub/game-tieng-anh. Frontend publication to existing origin/main/Pages remains authorized by the ongoing project session.
 
 ## Approach and repositories
 
@@ -43,7 +43,7 @@ State flow: boot/asset retry -> orient -> select/drag -> travel/prop event -> em
 - [x] Four actual playable activities integrated, including accessible comparison/drag alternatives and optional real speech adapter.
 - [x] Native browser gameplay, model audio/currentTime glow, wrong/hint/unclear/service failure, cancellation/retry/replay, progress/learner separation, five widths and reduced motion checked.
 - [x] Motion captures/contact frames inspected; source asset audit and relevant Lesson1 regressions pass.
-- [ ] Scoped commit/push, Pages workflow, served hashes and public native route/play checks complete.
+- [x] Scoped commit/push, Pages workflow, served hashes and public native route/play checks complete.
 
 Technical validation, generated-model ASR checks, teacher preference and child learning outcomes are separate. Do not label observation/listening as independent speaking, reading, memory mastery or measured educational effectiveness.
 
@@ -64,3 +64,17 @@ Final touch review: input boxes now follow the body width while full-size artwor
 Public cold-load review found the sentence plaque could fetch after the first spoken word. Fixed by decoding all six UI surfaces and the activity cover, and loading Outfit/Nunito before Begin becomes available. Runtime media/hash scripts now use unique release queries so previous CDN snapshots cannot be mistaken for the latest revision. First deployment 8e6658f succeeded; final cold-load revision verification follows.
 
 Final scene geometry: all standing props share the actors’ ground line; pinwheel support length follows stage height, with the rotor pivot at its bearing. Fountain arc uses normalized spout/bowl anchors from the generated image. Snapshot props use the same grounded composition; a released balloon is shown aloft.
+
+## Public delivery checkpoint — c5a294a
+
+GitHub main contains the scoped implementation (8e6658f), cold-load readiness fix (c56018e) and grounded prop/stream anchors (c5a294a). Existing concurrent Unit4 source/query changes remain local and were excluded from the commits. Pages run46563168655 completed successfully for exact c5a294abe36681bc82c17127f35f4484154a021e.
+
+- public-files.json:100 served runtime/voice files match exact committed bytes, including the index, unit data, controller/CSS/config, actual GIFs/stills, UI/props/covers/SFX and twelve unchanged complete models.
+- evidence-public/runtime-report.json:PASS, all four activities completed via real controls/native Audio.ended; actual GIF frames and currentTime glow;20 activity/viewport layouts across320/390/768/1024/1366; no missing new assets/page exceptions; wrong/hints, editing/replay, reduced motion and owned URL/audio/motion cleanup.
+- edges-public/edge-report.json:PASS on the final public revision, including missing media/renderer retry, view/mute recovery, two-chunk Practice repair, real recorder boundaries with four clearly simulated service outcomes and released tracks.
+- touch-public/touch-navigation.json:PASS, native touch drag, keyboard comparison, class-mode Next, common best-score and learner isolation.
+- live-public/live-report.json:three actual existing Worker responses via native recorder UI:INCOMPLETE for hot alone, WRONG_LOGIC for She’s hot describing Ben, CORRECT for He’s hot. Approved Higgs bytes replaced fake microphone data at transport; responses were real. This smoke check was performed on the first public implementation; the final patches changed asset readiness and scene geometry, not the speech handler/evaluator/Worker. Source hashes and final public recorder edge tests are separate evidence.
+
+First-word plaque was visually rechecked on the public cold-load revision after the preload fix. Standing props and the separate spinning rotor were visually inspected against the actor ground line. Native videos remain local test output; selected public captures and JSON reports are committed. No current activity in the agreed four-part scope is pending. Lessons3–6 are intentionally still planned.
+
+Technical delivery PASS. Child learning effects, independent retention and child-specific recognition accuracy remain NOT_MEASURED; recognition is not a pronunciation score. Penpot/OpenToonz execution is not claimed. Asset prompts/native sources and editable SVG are present in the repository.
