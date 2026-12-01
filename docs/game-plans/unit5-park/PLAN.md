@@ -62,3 +62,5 @@ Technical/source checks are PASS. Local native recorder UI plus three real exist
 Final touch review: input boxes now follow the body width while full-size artwork overflows with pointer-events:none. Transparent sprite padding can no longer steal a neighbour’s tap. Actual touch test scrolls both source and destination into view before dragging; tap/keyboard alternatives remain available.
 
 Public cold-load review found the sentence plaque could fetch after the first spoken word. Fixed by decoding all six UI surfaces and the activity cover, and loading Outfit/Nunito before Begin becomes available. Runtime media/hash scripts now use unique release queries so previous CDN snapshots cannot be mistaken for the latest revision. First deployment 8e6658f succeeded; final cold-load revision verification follows.
+
+Final scene geometry: all standing props share the actors’ ground line; pinwheel support length follows stage height, with the rotor pivot at its bearing. Fountain arc uses normalized spout/bowl anchors from the generated image. Snapshot props use the same grounded composition; a released balloon is shown aloft.
