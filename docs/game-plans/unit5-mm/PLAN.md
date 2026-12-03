@@ -1,6 +1,6 @@
 # Unit 5 Lesson 3 — Mm Mango Adventure
 
-Status: implementation complete; local/public release verification in progress, 2026-12-03. User approved the four-part proposal. Stack delegated/selected: existing vendored Phaser3 scene/sprite/tween/input, HTML learning text/semantic controls, registered original GIF/atlas poses; no new engine import. Frontend publication remains existing GitHub origin/main/Pages. Approved roles preserved.
+Status: complete and publicly verified, 2026-12-03. User approved the four-part proposal. Stack delegated/selected: existing vendored Phaser3 scene/sprite/tween/input, HTML learning text/semantic controls, registered original GIF/atlas poses; no new engine import. Frontend publication remains existing GitHub origin/main/Pages. Approved roles preserved.
 
 ## Games and state flow
 
@@ -35,7 +35,7 @@ Existing synchronous Worker endpoint, unchanged18s inference/20s client/8s recor
 - [x] Higgs words/questions/full answers and exact transcript/alignment/hash QA; isolated sound reviewed separately.
 - [x] Native full flows, no score from listening alone, equal correct No feedback, progressive help, cancel/mute/reduced motion.
 - [x] Mouse/touch/keyboard, five widths, readable nonoverlapping scene/text, own lifecycle and common progress/learner boundaries.
-- [ ] Scoped commit/push, public integrity and actual public scene/media checks. Report learning/human phonetic limits truthfully.
+- [x] Scoped commit/push, public integrity and actual public scene/media checks. Report learning/human phonetic limits truthfully.
 
 
 ## Implemented release behaviour
@@ -66,3 +66,10 @@ Export guard: capital-m.svg and small-m.svg use case-distinct full filenames to 
 Post-delivery speaking review: the earlier No remains the scored original decision. After the correct object is delivered, the optional speaking prompt and replay explicitly ask a new question about that visible delivered object, with Yes,it is. This prevents an old negative answer from being graded against a scene that now shows the correct mango/toy. Native recorder target is the delivered object on both sides. Mr Mix-Up keeps balanced Yes/No speaking over the unchanged visible object.
 
 The previous question/No caption is cleared when the new delivery starts; it is not left over the newly delivered object. The whole earlier answer has already ended and its original decision is preserved.
+
+
+## Final public release gate — PASS
+
+Runtime release b201235801d4590f1c98b1eb1d95ac091f723a37 successfully built/deployed by GitHub Pages run47017614581. All149 required public runtime/media files match that exact committed byte content. Final public native run passes all four complete flows (3 introductions,6 windows,6 Mix-Up decisions,6 picnic deliveries), all20 route/viewport cases, native interruption cleanup/reduced motion and zero page errors/missing runtime assets. Dedicated public six-round picnic review additionally verifies original3 No decisions stay recorded, old captions clear in transit, optional new question/replay/AI target match the delivered object. Earlier public edges and three real native recorder inferences remain applicable to their unchanged paths; current source/file equivalence is explicit in public-files.json. Existing Lesson1/2 scene/model smoke also passes.
+
+Final reports: public/result.json, public-files.json, picnic-speaking-review-public.json, edges-public/result.json, speaking-public/result.json, live-worker.json, asset-audit.json and prior-lesson-smoke.json. native-motion-review.webm/json is a12-second visual excerpt from the final public native run (no audio track; audio gates have their separate evidence). All original assets/GIF/voice/source files, plans/tests and delivery reports are scoped to this lesson. Unrelated dirty Unit4 files and local index bench queries remain outside the commits. No outstanding implementation/release work remains in this approved scope. Child learning/recognition accuracy and independent human phonetic acceptance remain NOT_MEASURED.

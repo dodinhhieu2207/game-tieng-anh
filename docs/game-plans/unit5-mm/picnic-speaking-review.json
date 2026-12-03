@@ -11,9 +11,30 @@
       "matchesVisibleDelivery": true
     },
     {
+      "candidate": "mango",
+      "delivered": "mango",
+      "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
       "candidate": "robot",
       "delivered": "robot",
       "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "mango",
+      "delivered": "mango",
+      "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "plane",
+      "delivered": "robot",
+      "earlierDecision": "no",
       "speakingAfterDelivery": "Yes, it is.",
       "matchesVisibleDelivery": true
     },
@@ -21,27 +42,6 @@
       "candidate": "robot",
       "delivered": "plane",
       "earlierDecision": "no",
-      "speakingAfterDelivery": "Yes, it is.",
-      "matchesVisibleDelivery": true
-    },
-    {
-      "candidate": "mango",
-      "delivered": "robot",
-      "earlierDecision": "no",
-      "speakingAfterDelivery": "Yes, it is.",
-      "matchesVisibleDelivery": true
-    },
-    {
-      "candidate": "mango",
-      "delivered": "mango",
-      "earlierDecision": "yes",
-      "speakingAfterDelivery": "Yes, it is.",
-      "matchesVisibleDelivery": true
-    },
-    {
-      "candidate": "mango",
-      "delivered": "mango",
-      "earlierDecision": "yes",
       "speakingAfterDelivery": "Yes, it is.",
       "matchesVisibleDelivery": true
     }

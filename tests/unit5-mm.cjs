@@ -7,7 +7,7 @@ const state=()=>p.evaluate(()=>{const g=Unit5Mm.current();return{phase:g.phase,r
 const wait=phase=>p.waitForFunction(x=>window.Unit5Mm?.current()?.phase===x,phase,{timeout:35000});
 const click=async a=>{await p.locator(`[data-mm="${a}"]`).click();};
 const shot=async name=>{await p.locator('.u5mm').scrollIntoViewIfNeeded();await p.screenshot({path:out+'/'+name+'.png',fullPage:true});};
-const open=async route=>{await p.goto(origin+'index.html?dev=mm-check#/unit/5/lesson/3?mode=practice&activity='+route);await p.waitForSelector('[data-mm=begin]',{timeout:45000});await click('begin');};
+const open=async route=>{await p.goto(origin+'index.html?release='+report.testedCommit.slice(0,7)+'#/unit/5/lesson/3?mode=practice&activity='+route);await p.waitForSelector('[data-mm=begin]',{timeout:45000});await click('begin');};
 try{
 await open('meet-mm');for(const word of ['letter','man','mango']){await click('meet-'+word);await wait('choose');assert((await state()).seen.includes(word),'native introduction heard '+word);await shot('meet-'+word);await click('meet-menu');}await click('finish');await wait('complete');report.flows.meet=await state();
 await open('surprise-windows');for(let i=0;i<6;i++){await wait('choose');let s=await state();if(i===0){await click('letter-K');assert.equal((await state()).results.length,0);}

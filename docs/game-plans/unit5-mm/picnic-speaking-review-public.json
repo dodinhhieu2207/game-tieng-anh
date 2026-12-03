@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "scope": "Real six picnic rounds; original three No decisions preserved, follow-up spoken prompt and replay match the visible delivered object.",
+  "rows": [
+    {
+      "candidate": "plane",
+      "delivered": "mango",
+      "earlierDecision": "no",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "mango",
+      "delivered": "plane",
+      "earlierDecision": "no",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "robot",
+      "delivered": "robot",
+      "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "mango",
+      "delivered": "mango",
+      "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "mango",
+      "delivered": "mango",
+      "earlierDecision": "yes",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    },
+    {
+      "candidate": "plane",
+      "delivered": "robot",
+      "earlierDecision": "no",
+      "speakingAfterDelivery": "Yes, it is.",
+      "matchesVisibleDelivery": true
+    }
+  ]
+}
