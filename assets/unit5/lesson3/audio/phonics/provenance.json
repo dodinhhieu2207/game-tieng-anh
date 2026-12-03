@@ -1,15 +1,21 @@
 {
-  "kind": "isolated-phoneme-reference",
-  "symbol": "m",
+  "kind": "phoneme",
   "intendedPhoneme": "/m/",
-  "title": "Bilabial nasal",
-  "author": "Peter Isotalo",
-  "sourcePage": "https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg",
-  "sourceURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bilabial_nasal.ogg",
-  "license": "CC BY-SA 3.0",
-  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
-  "changes": "None. Exact original Ogg bytes; no looping, splicing, pitch change or synthetic letter-name substitution.",
-  "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
-  "distinction": "This is an attributed articulation reference, not a Higgs lexical voice. All new words, instructions and sentences use approved Higgs/Belinda. Name M is separate.",
-  "validation": "Published primary file explicitly identifies voiced bilabial nasal [m]. No claim of teacher-approved learner pronunciation or child accuracy."
+  "engine": "Higgs Audio V3 local cached weights",
+  "voice": "Same approved Unit3 Belinda reference as the current Unit5 vocabulary",
+  "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+  "src": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+  "sha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
+  "duration": 0.9933333333333333,
+  "input": "Mmm.",
+  "seed": 22421,
+  "source": "assets/unit5/lesson3/audio/voice-repair/nasal-source.wav",
+  "sourceSha256": "99eb12e63755ca2e6116f429f4ba3bf116a77148ae8a98cef9ce0bfdf540c638",
+  "humanReviewed": false,
+  "processing": "Whole Higgs utterance after standard leading-silence removal, the same loudness process as lexical voice and MP3 encoding. No phonemic splicing, looping, time stretch, pitch shift, external speaker or browser fallback.",
+  "technicalReview": {
+    "sustainedLowBandEnergyRatioMin": 0.959,
+    "ASR": "Mm. (not phoneme approval)",
+    "limits": "Same-reference generation and acoustic no-vowel-transition checks; independent human phonetic approval remains unmeasured."
+  }
 }

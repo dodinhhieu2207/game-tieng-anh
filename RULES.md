@@ -1,5 +1,10 @@
 # Quy tắc phát triển web Family and Friends – Letter Land
 
+## Đồng bộ giọng tên chữ và âm chữ — nhắc lại 2026-12-03
+
+- Mọi voice, bao gồm tên chữ và phoneme, phải dùng Higgs TTS với đúng reference đã duyệt của bộ bài. Không ghép clip IPA/người đọc bên ngoài vào giữa các clip Higgs, dù nguồn tham chiếu phát âm có uy tín. Nguồn ngoài chỉ dùng nghiên cứu, không được tự thay thành voice trong game.
+- Tên chữ và âm chữ là hai nội dung riêng nhưng phải đồng bộ người đọc, pitch gốc và mức âm lượng. Nếu Higgs chưa tạo được âm phù hợp, báo đúng phần còn thiếu; không tự thay người đọc. ASR hoặc chữ nhập “Mmm” không tự chứng minh phoneme đã chuẩn; giữ provenance và tình trạng kiểm tra thật.
+
 ## Bộ repo thiết kế và asset riêng từng game — yêu cầu2026-12-01
 
 - Đọc `docs/GAME_DESIGN_TOOLKIT.md` khi thiết kế/nâng cấp game. Giữ toàn bộ repo đã trao đổi làm thư viện công cụ dùng lâu dài; mỗi kế hoạch ghi repo nào dùng runtime, authoring có file thật, tham khảo hoặc không cần. Không nói đã tích hợp/cài/chạy công cụ nếu chỉ đọc tài liệu hoặc tạo handoff tương thích.

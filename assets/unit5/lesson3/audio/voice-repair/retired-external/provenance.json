@@ -1,0 +1,15 @@
+{
+  "kind": "isolated-phoneme-reference",
+  "symbol": "m",
+  "intendedPhoneme": "/m/",
+  "title": "Bilabial nasal",
+  "author": "Peter Isotalo",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg",
+  "sourceURL": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bilabial_nasal.ogg",
+  "license": "CC BY-SA 3.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "changes": "None. Exact original Ogg bytes; no looping, splicing, pitch change or synthetic letter-name substitution.",
+  "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
+  "distinction": "This is an attributed articulation reference, not a Higgs lexical voice. All new words, instructions and sentences use approved Higgs/Belinda. Name M is separate.",
+  "validation": "Published primary file explicitly identifies voiced bilabial nasal [m]. No claim of teacher-approved learner pronunciation or child accuracy."
+}

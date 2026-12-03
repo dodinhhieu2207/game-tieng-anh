@@ -1,0 +1,80 @@
+{
+  "status": "registered-same-Higgs-reference",
+  "name": {
+    "text": "M.",
+    "src": "assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",
+    "duration": 0.6752916666666666,
+    "sha256": "e115bced924bfe530501b8b0cced49a0377d6f92b5416f1e4837acb2ba0fb7ad",
+    "qaTranscript": "M",
+    "transcriptMatch": true,
+    "humanReviewed": false,
+    "words": [
+      {
+        "word": "M",
+        "start": 0.04,
+        "end": 0.44
+      }
+    ],
+    "alignmentValid": true,
+    "alignmentMethod": "Single letter-name actual 10ms voiced RMS extent; independent ASR transcript M corroborates identity",
+    "seed": 22420,
+    "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07"
+  },
+  "sound": {
+    "kind": "phoneme",
+    "intendedPhoneme": "/m/",
+    "engine": "Higgs Audio V3 local cached weights",
+    "voice": "Same approved Unit3 Belinda reference as the current Unit5 vocabulary",
+    "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+    "src": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+    "sha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
+    "duration": 0.9933333333333333,
+    "input": "Mmm.",
+    "seed": 22421,
+    "source": "assets/unit5/lesson3/audio/voice-repair/nasal-source.wav",
+    "sourceSha256": "99eb12e63755ca2e6116f429f4ba3bf116a77148ae8a98cef9ce0bfdf540c638",
+    "humanReviewed": false,
+    "processing": "Whole Higgs utterance after standard leading-silence removal, the same loudness process as lexical voice and MP3 encoding. No phonemic splicing, looping, time stretch, pitch shift, external speaker or browser fallback.",
+    "technicalReview": {
+      "sustainedLowBandEnergyRatioMin": 0.959,
+      "ASR": "Mm. (not phoneme approval)",
+      "limits": "Same-reference generation and acoustic no-vowel-transition checks; independent human phonetic approval remains unmeasured."
+    }
+  },
+  "protectedOtherClips": {
+    "words/man": "0b7e1f46282eacc58c1f7b680365f744d5005e67d1cc2ce93ee4e85e55bcc38b",
+    "words/mango": "e3e5defe55402f4f72896603b891a86121019ecef5dc5585ea2a218d384800ad",
+    "words/pencil": "7c7fd40f8b5265e48ce33a48669a3bde31802a1d6bb19c5bfd4d94891ed2228b",
+    "words/notebook": "29b72767dd069a8885468cfc354e3ed206c5cd679b7e910334619380491c4238",
+    "words/robot": "97db9d81c38e5c3393a83cb24cb58890ee1bdb59198883b819b87c7ca68950d9",
+    "words/plane": "637d7345e3fd93e6da9db46b420b3067bf441e58e7fd3e5b1c72a03c9d9a91da",
+    "models/man": "719eedba87c7443ca28dd32b0e96e2ff5b82ec74a1184dc87a0e56c93ac3efc4",
+    "models/mango": "9896ce1270c23777b81ac4de61766706a51f0fe834c5bbe93186590e0a2b23f7",
+    "models/pencil": "aeee4c83d50ff70500cf00c7f35a48b6de54711532b49ff85cce1cab96f62960",
+    "models/notebook": "dca488332679e5513e251f07f25882c02667d2cd66decf71b998e00681f47295",
+    "models/robot": "ed7d9f279abe23dfdfe30184944138253f9bd30ffd206640f549a0e9497262c0",
+    "models/plane": "743bcdc7680dcd51104c79b14e3b0401205e1cd99fdd1cc81cf9f0153cb15787",
+    "questions/this-man": "1703bd1a5e53fc2a98b97eb350788ed1ad037b26095ee92e29bfd165ecd055ba",
+    "questions/this-mango": "c6fa4f314191e18505669f65366d86a26bbcb001f47bd466ba8f666bc57e955c",
+    "questions/this-pencil": "7275bf0624b5bd0d7dec4cbdab22de03cc4889c208d8c6d49cb329df13f6ad31",
+    "questions/this-notebook": "0f8bb61ec8e52f08bb29632df7a83d0cfc85e9353ce1a98539ca757041690260",
+    "questions/this-robot": "f3cdc95043b5adfc41d19885e684e13fc25ad937bbd65b6b80f712b5f5f510d6",
+    "questions/this-plane": "a8dcc403c173362aaea5fa41792a6c13a4b769fe30530affe14738dc04ce4cb5",
+    "questions/it-man": "62f0aae8985755a3780e3ff460f5d93bb80b773bd3e7756e8f3179e3ca61bc27",
+    "questions/it-mango": "f0e45f672b31e7c068ddbe60f1180ff5eb73186d4013f600e7aa808606b508df",
+    "questions/it-pencil": "fc970ec17d4eefb8e6c746fcdb7e63aa48da82ef6ac886fff6e67c444c8ce4b6",
+    "questions/it-notebook": "e6abe50a4559768e42132c40884acaa73437b3ec6770194a2e85c69a30505f70",
+    "questions/it-robot": "eeaba1eed2116d922e671145b097c0955eed29563a8c0067ca95954e6e0c320b",
+    "questions/it-plane": "e4f4363ac0d24fac6b8718f57134e8bd75176f29a33e22234925e1b9063f1732",
+    "answers/yes": "e71c5bae94956ad568ac483a3f9cf8c637828d937427fd8fbcf2bacde7a12ffc",
+    "answers/no": "f98a060c9bac6d429e900876ac41229be3d0f28b66edbc8e49804145533493df",
+    "instructions/meet": "33848e1c60f447121fa4e12fe340b4608a02c030d4df0c64d7ee5d227a1e0cca",
+    "instructions/find-upper": "37f13e10f67c4f07aacb8ab95052a4166f1e8960396629280391cd6c9d6f48a1",
+    "instructions/find-lower": "01690f6a1e05f8798866cb54d780d439ddb8dc9d638281469bb9c2ef26370a46",
+    "instructions/reveal": "0a722cb8c2ec75f2cf61841565334504357aaa4dd77a5e024fa63b77292a2c39",
+    "feedback/correct": "98c667c403be72be41c42872b6b55c6ad5c9efe4caee051202e42a8b90db9b24",
+    "feedback/try": "a4291fd69961494921e7fd2ce2182d17b00fbecf80a009679b8b6cfba9491e20"
+  },
+  "allOtherClipsUnchanged": true,
+  "userCorrection": "Every active voice, including letter name and sound, must use the approved Higgs reference; external articulation reference is not an allowed voice fallback."
+}

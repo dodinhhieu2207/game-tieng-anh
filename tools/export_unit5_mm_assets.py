@@ -36,7 +36,7 @@ def words():
    g=cmap[ord(char)];pen=SVGPathPen(glyphs);glyphs[g].draw(pen);paths.append(f'<path transform="translate({10+x*scale:.3f} 61) scale({scale:.6f} {-scale:.6f})" d="{pen.getCommands()}"/>');x+=f['hmtx'][g][0]
   (out/(name+'.svg')).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {x*scale+20:.2f} 80" role="img" aria-label="{text}"><title>{text}</title><g fill="#173f65">'+''.join(paths)+'</g></svg>\n',encoding='utf-8')
 def export():
- conf={'version':'20261203-mm1','modes':{},'motion':{},'props':{},'letters':{},'review':{'mum':'assets/family-treehouse-talk/portraits/mum.png','pencil':'assets/unit2-interactive/objects/pencil.png','notebook':'assets/unit2-interactive/objects/notebook.png','robot':'assets/unit3/toys/robot.webp','plane':'assets/unit3/toys/plane.webp'},'sound':'assets/unit5/lesson3/audio/phonics/m.ogg'}
+ conf={'version':'20261203-mm-voice2','modes':{},'motion':{},'props':{},'letters':{},'review':{'mum':'assets/family-treehouse-talk/portraits/mum.png','pencil':'assets/unit2-interactive/objects/pencil.png','notebook':'assets/unit2-interactive/objects/notebook.png','robot':'assets/unit3/toys/robot.webp','plane':'assets/unit3/toys/plane.webp'},'sound':'assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3'}
  covers=tiles(Image.open(SRC/'covers.png').convert('RGB'),2,2);ui=tiles(Image.open(SRC/'ui-surfaces.png').convert('RGBA'),4,3)
  for i,mode in enumerate(MODES):
   base=f'assets/unit5/lesson3/{mode}/';save(Image.open(SRC/(mode+'-scene.png')).convert('RGB'),mode+'/scene.webp');save(covers[i],mode+'/cover.webp');surfaces={}
@@ -60,7 +60,7 @@ def manifest(conf):
    if p.suffix in ['.png','.webp','.gif']:
     im=Image.open(p);row.update(width=im.width,height=im.height,frames=getattr(im,'n_frames',1))
    rows.append(row)
- (OUT/'manifest.json').write_text(json.dumps({'version':conf['version'],'config':conf,'assets':rows,'provenance':'Original built-in image_gen sources/JSON prompts retained; native crop/register/GIF/atlas export. Exact approved Outfit glyph outlines; Ben/Mia and review pictures explicitly shared. Sound reference retains own credited CC BY-SA3.0 license.'},indent=2)+'\n',encoding='utf-8');print('Mm assets',len(rows),'hashed files')
+ (OUT/'manifest.json').write_text(json.dumps({'version':conf['version'],'config':conf,'assets':rows,'provenance':'Original built-in image_gen sources/JSON prompts retained; native crop/register/GIF/atlas export. Exact approved Outfit glyph outlines; Ben/Mia and review pictures explicitly shared. All active speech including the phoneme uses the same approved Higgs reference. Retired external reference is archived only.'},indent=2)+'\n',encoding='utf-8');print('Mm assets',len(rows),'hashed files')
 if __name__=='__main__':
  if '--manifest-only' in sys.argv:manifest(json.loads((OUT/'mm-assets.js').read_text().split('=',1)[1].strip().rstrip(';')))
  else:export()

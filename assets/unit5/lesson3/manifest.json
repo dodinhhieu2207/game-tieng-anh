@@ -1,7 +1,7 @@
 {
-  "version": "20261203-mm1",
+  "version": "20261203-mm-voice2",
   "config": {
-    "version": "20261203-mm1",
+    "version": "20261203-mm-voice2",
     "modes": {
       "meet": {
         "base": "assets/unit5/lesson3/meet/",
@@ -317,7 +317,7 @@
       "plane": "assets/unit3/toys/plane.webp",
       "mum": "assets/family-treehouse-talk/portraits/mum.png"
     },
-    "sound": "assets/unit5/lesson3/audio/phonics/m.ogg"
+    "sound": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3"
   },
   "assets": [
     {
@@ -332,8 +332,8 @@
     },
     {
       "file": "audio/clips.js",
-      "sha256": "e63624faf7d8861bb1628ba4fada26562e85365c55fb583b528a5ef7dbb8a32d",
-      "bytes": 17454
+      "sha256": "53528eff12b8cedc25f78235d94079f40656f15b3951cfbe1a6feed1f566479e",
+      "bytes": 18704
     },
     {
       "file": "audio/feedback/correct.mp3",
@@ -366,14 +366,19 @@
       "bytes": 25100
     },
     {
+      "file": "audio/letter/name-higgs-v2.mp3",
+      "sha256": "e115bced924bfe530501b8b0cced49a0377d6f92b5416f1e4837acb2ba0fb7ad",
+      "bytes": 9260
+    },
+    {
       "file": "audio/letter/name.mp3",
       "sha256": "af5a0ac4e8fb5f53d0bf6aa7a9b129cfc7fc2dfa75d147dfefec7bf29b5555f7",
       "bytes": 9260
     },
     {
       "file": "audio/manifest.json",
-      "sha256": "5bfe57dbe50df57b8f5af88dd86f10ad6fd70cd0e66ede1fcd35738abd4b8410",
-      "bytes": 26583
+      "sha256": "7c0633effda7e359c31870f937926e7f2c73347f27cafacc764bbaea24f73091",
+      "bytes": 27967
     },
     {
       "file": "audio/models/man.mp3",
@@ -406,19 +411,14 @@
       "bytes": 15884
     },
     {
-      "file": "audio/phonics/ATTRIBUTION.md",
-      "sha256": "260d5490c6f57e4276452079e113583f61db4df850842beb113928790db8cda0",
-      "bytes": 334
-    },
-    {
-      "file": "audio/phonics/m.ogg",
-      "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
-      "bytes": 24826
+      "file": "audio/phonics/m-higgs-v1.mp3",
+      "sha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
+      "bytes": 13004
     },
     {
       "file": "audio/phonics/provenance.json",
-      "sha256": "0837a4bef99304e15bc37f5dca09cc2fe2634aa77d10791625b2449f1663f2b2",
-      "bytes": 955
+      "sha256": "3768440f848b39dbc0a4a8d83d53ad341ec8c35c97baa1e9861f44b89211cc2a",
+      "bytes": 1163
     },
     {
       "file": "audio/questions/it-man.mp3",
@@ -481,6 +481,76 @@
       "bytes": 18476
     },
     {
+      "file": "audio/voice-repair/analysis.json",
+      "sha256": "bfcf28bdcd06a1495470cfbefd5000f1348b6ccff0c777260b968fa9a2bd391c",
+      "bytes": 15136
+    },
+    {
+      "file": "audio/voice-repair/name-source.wav",
+      "sha256": "e69dcc79837d3246cfd4795b597ac719a64cd262a24712f4d67950fbb0d50f6e",
+      "bytes": 34604
+    },
+    {
+      "file": "audio/voice-repair/name.wav",
+      "sha256": "611493d05243ee76e3f3bdc891f047f472a2efde12ab7e1ca8a6a4d797c4f5af",
+      "bytes": 32492
+    },
+    {
+      "file": "audio/voice-repair/nasal-source.wav",
+      "sha256": "99eb12e63755ca2e6116f429f4ba3bf116a77148ae8a98cef9ce0bfdf540c638",
+      "bytes": 49964
+    },
+    {
+      "file": "audio/voice-repair/nasal.wav",
+      "sha256": "045b94016f504bfe76bf0ecc4d97c7982de59aa597401e01856dcffb770c2ff2",
+      "bytes": 47758
+    },
+    {
+      "file": "audio/voice-repair/preview-name-sound-man-mango.mp3",
+      "sha256": "736f1d7bd7858135bcb9f26ae1982cd62bd0fa88a15a2931f9a1236c3fa2c696",
+      "bytes": 54476
+    },
+    {
+      "file": "audio/voice-repair/registration.json",
+      "sha256": "8c87707df8e965fd9652892c3f6b36f5fe9c2fc67590ae8b86bb50d3f8bc44ae",
+      "bytes": 5115
+    },
+    {
+      "file": "audio/voice-repair/retired-external/ATTRIBUTION.md",
+      "sha256": "260d5490c6f57e4276452079e113583f61db4df850842beb113928790db8cda0",
+      "bytes": 334
+    },
+    {
+      "file": "audio/voice-repair/retired-external/m.ogg",
+      "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
+      "bytes": 24826
+    },
+    {
+      "file": "audio/voice-repair/retired-external/provenance.json",
+      "sha256": "0837a4bef99304e15bc37f5dca09cc2fe2634aa77d10791625b2449f1663f2b2",
+      "bytes": 955
+    },
+    {
+      "file": "audio/voice-repair/retired-external/README.md",
+      "sha256": "5f50bf826e34e104c7dd645d17eb007b65e7414c820e7c6693efea29c717ec06",
+      "bytes": 225
+    },
+    {
+      "file": "audio/voice-repair/sequence-source.wav",
+      "sha256": "481c87147e828a9fd0711be68f960a97ae21244051d0a992eea021478d54826a",
+      "bytes": 182444
+    },
+    {
+      "file": "audio/voice-repair/sequence.wav",
+      "sha256": "52378658a94b21e1d1d70136ff12f4812bd9b09bc267ce88e0f19fc56e10a7e5",
+      "bytes": 180440
+    },
+    {
+      "file": "audio/voice-repair/sources.json",
+      "sha256": "4fd26baff03ac610a074029fac0a1fb9ef30a60b804e3bb77cbf3b7431076c4d",
+      "bytes": 1399
+    },
+    {
       "file": "audio/words/man.mp3",
       "sha256": "0b7e1f46282eacc58c1f7b680365f744d5005e67d1cc2ce93ee4e85e55bcc38b",
       "bytes": 11276
@@ -512,8 +582,8 @@
     },
     {
       "file": "catalog.html",
-      "sha256": "d219b1dc3ce6f2a477c8a9c20ccff18e89046a9258532035eecc80c4ab7527f0",
-      "bytes": 6341
+      "sha256": "2060c4222841ccd2dc6bbabb17978e4f10941aa0c1880b03851edab5fc11cf37",
+      "bytes": 6300
     },
     {
       "file": "letters/lower-glow.webp",
@@ -645,8 +715,8 @@
     },
     {
       "file": "mm-assets.js",
-      "sha256": "5b7b0c08e0996d84abd5d43abfb0a8ed955fd0dea0b0b6cd53ec7c1f98757a3a",
-      "bytes": 6835
+      "sha256": "5ec33a41786e6447a48ed8afeb1e187ed6bd452446b7e8cdc3d7aa8b510b5134",
+      "bytes": 6850
     },
     {
       "file": "motion/ben-happy/atlas.json",
@@ -1804,5 +1874,5 @@
       "bytes": 671
     }
   ],
-  "provenance": "Original built-in image_gen sources/JSON prompts retained; native crop/register/GIF/atlas export. Exact approved Outfit glyph outlines; Ben/Mia and review pictures explicitly shared. Sound reference retains own credited CC BY-SA3.0 license."
+  "provenance": "Original built-in image_gen sources/JSON prompts retained; native crop/register/GIF/atlas export. Exact approved Outfit glyph outlines; Ben/Mia and review pictures explicitly shared. All active speech including the phoneme uses the same approved Higgs reference. Retired external reference is archived only."
 }

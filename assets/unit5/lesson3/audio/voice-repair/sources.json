@@ -1,0 +1,38 @@
+{
+  "engine": "Higgs Audio V3 local cached weights",
+  "voice": "Same approved Unit3 Belinda reference as the current Unit5 vocabulary",
+  "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+  "processing": "Native 24kHz mono, same loudness normalization, no pitch shifting, no external speaker",
+  "clips": [
+    {
+      "key": "name",
+      "text": "M.",
+      "seed": 22420,
+      "src": "assets/unit5/lesson3/audio/voice-repair/name.wav",
+      "duration": 0.6752916666666666,
+      "sha256": "611493d05243ee76e3f3bdc891f047f472a2efde12ab7e1ca8a6a4d797c4f5af",
+      "status": "generated-for-phonetic-review",
+      "humanReviewed": false
+    },
+    {
+      "key": "nasal",
+      "text": "Mmm.",
+      "seed": 22421,
+      "src": "assets/unit5/lesson3/audio/voice-repair/nasal.wav",
+      "duration": 0.9933333333333333,
+      "sha256": "045b94016f504bfe76bf0ecc4d97c7982de59aa597401e01856dcffb770c2ff2",
+      "status": "generated-for-phonetic-review",
+      "humanReviewed": false
+    },
+    {
+      "key": "sequence",
+      "text": "M. Mmm. Man. Mango.",
+      "seed": 22422,
+      "src": "assets/unit5/lesson3/audio/voice-repair/sequence.wav",
+      "duration": 3.7575416666666666,
+      "sha256": "52378658a94b21e1d1d70136ff12f4812bd9b09bc267ce88e0f19fc56e10a7e5",
+      "status": "generated-for-phonetic-review",
+      "humanReviewed": false
+    }
+  ]
+}

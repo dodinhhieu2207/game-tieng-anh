@@ -2,22 +2,23 @@
   "clips": {
     "letter/name": {
       "text": "M.",
-      "src": "assets/unit5/lesson3/audio/letter/name.mp3",
-      "duration": 0.706,
-      "sha256": "af5a0ac4e8fb5f53d0bf6aa7a9b129cfc7fc2dfa75d147dfefec7bf29b5555f7",
+      "src": "assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",
+      "duration": 0.6752916666666666,
+      "sha256": "e115bced924bfe530501b8b0cced49a0377d6f92b5416f1e4837acb2ba0fb7ad",
       "qaTranscript": "M",
       "transcriptMatch": true,
       "humanReviewed": false,
       "words": [
         {
           "word": "M",
-          "start": 0.0,
-          "end": 0.2
+          "start": 0.04,
+          "end": 0.44
         }
       ],
       "alignmentValid": true,
-      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
-      "seed": 19710
+      "alignmentMethod": "Single letter-name actual 10ms voiced RMS extent; independent ASR transcript M corroborates identity",
+      "seed": 22420,
+      "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07"
     },
     "words/man": {
       "text": "Man.",
@@ -983,11 +984,32 @@
       "seed": 20126
     }
   },
-  "version": "20261203-mm1",
+  "version": "20261203-mm-voice2",
   "engine": "Higgs Audio V3 local cached weights",
   "voice": "Approved Unit 3 Belinda reference; original pitch, no pitch shift",
   "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
   "humanReviewed": false,
   "limits": "Automated transcript and alignment QA only. Listening approval and child outcomes are not measured.",
-  "scope": "Letter name M is distinct from the isolated nasal sound; words, grounded object questions and full answers are separate recordings."
+  "scope": "Letter name M is distinct from the isolated nasal sound; words, grounded object questions and full answers are separate recordings.",
+  "phoneme": {
+    "kind": "phoneme",
+    "intendedPhoneme": "/m/",
+    "engine": "Higgs Audio V3 local cached weights",
+    "voice": "Same approved Unit3 Belinda reference as the current Unit5 vocabulary",
+    "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+    "src": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+    "sha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
+    "duration": 0.9933333333333333,
+    "input": "Mmm.",
+    "seed": 22421,
+    "source": "assets/unit5/lesson3/audio/voice-repair/nasal-source.wav",
+    "sourceSha256": "99eb12e63755ca2e6116f429f4ba3bf116a77148ae8a98cef9ce0bfdf540c638",
+    "humanReviewed": false,
+    "processing": "Whole Higgs utterance after standard leading-silence removal, the same loudness process as lexical voice and MP3 encoding. No phonemic splicing, looping, time stretch, pitch shift, external speaker or browser fallback.",
+    "technicalReview": {
+      "sustainedLowBandEnergyRatioMin": 0.959,
+      "ASR": "Mm. (not phoneme approval)",
+      "limits": "Same-reference generation and acoustic no-vowel-transition checks; independent human phonetic approval remains unmeasured."
+    }
+  }
 }

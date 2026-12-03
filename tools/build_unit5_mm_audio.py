@@ -17,5 +17,7 @@ engine.TEXTS={
  'feedback/correct':'Well done!',
  'feedback/try':'Look again. Listen, then try again.'}
 if __name__=='__main__':
- engine.main();p=engine.OUT/'manifest.json';data=json.loads(p.read_text());data['version']='20261203-mm1';data['scope']='Letter name M is distinct from the isolated nasal sound; words, grounded object questions and full answers are separate recordings.'
+ repaired=(engine.OUT/'voice-repair/registration.json').exists()
+ if repaired:engine.TEXTS.pop('letter/name',None)
+ engine.main();p=engine.OUT/'manifest.json';data=json.loads(p.read_text());data['version']='20261203-mm-voice2' if repaired else '20261203-mm1';data['scope']='Letter name M is distinct from the isolated nasal sound; words, grounded object questions and full answers are separate recordings.'
  p.write_bytes((json.dumps(data,indent=2)+'\n').encode());(engine.OUT/'clips.js').write_bytes(('window.Unit5MmClips='+json.dumps(data,separators=(',',':'))+';\n').encode())

@@ -1,0 +1,32 @@
+{
+  "origin": "http://127.0.0.1:8765/",
+  "testedCommit": "5a9d067148266ad35a53f7935b1a2b4921664722",
+  "scope": "M name/sound same-reference repair: real browser native media, no mocked voice or game completion",
+  "checks": [
+    "actual distinct name/sound files both Higgs with identical approved reference; sequential native ended before exposure",
+    "Sound-only replay uses the same Higgs phoneme",
+    "missing phoneme cannot award letter exposure; actual retry recovers",
+    "interrupted phoneme remains paused with no stale callback",
+    "native letter playback at five viewport widths",
+    "catalogue and child route never request the retired speaker"
+  ],
+  "pair": [
+    {
+      "src": "http://127.0.0.1:8765/assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",
+      "start": 788.8000000007451,
+      "ended": true,
+      "previousMediaEnded": true,
+      "end": 1554.9000000003725
+    },
+    {
+      "src": "http://127.0.0.1:8765/assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+      "start": 1554.800000000745,
+      "ended": true,
+      "previousMediaEnded": true,
+      "end": 2634.0999999996275
+    }
+  ],
+  "reference": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+  "status": "PASS",
+  "runtimeState": "working tree repair based on the recorded HEAD"
+}
