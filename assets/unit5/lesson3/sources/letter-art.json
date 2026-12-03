@@ -1,0 +1,9 @@
+{
+  "key": "letter-art",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/kl-letters/upper-k.png"
+  ],
+  "alpha": true,
+  "prompt": "Original alphabet artwork matching reference glossy coral/gold/leafgreen tactile3D edges. Six independent objects on transparent1536x1024 3columns2rows grid:1CAPITAL M coralfront goldedge;2lowercase m greenfrontgoldedge (standard lowercase m with two roundedarches, never uppercaseM);3rounded creamboard showing M m as pair clear correctlycased;4same capitalM gentlylit goldrim;5same lowercasem gentlylitgoldrim;6small empty creamwordplaque withtealgoldborder for nativewordtext. Preserve standardLatin M/m legibleeducationalglyphs, no decorativecurl/changeofletter. Eachobjectfitcellandlarge. No words/numbers/labels/backdrop/haze/checkerboard. Lettersareseparatecutouts not on giantposter.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-5049f7b4-8bfa-4670-b487-69ffc46752bd.png"
+}

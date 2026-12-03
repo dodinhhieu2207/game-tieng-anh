@@ -1,0 +1,10 @@
+{
+  "key": "man-mango",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/man-wave.png",
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/meet-scene.png"
+  ],
+  "alpha": true,
+  "prompt": "6 true fullbody storyboard poses,3columns2rows1536x1024 TRANSPARENT. Sameadultman identity orange shirt/tealoveralls/brownshoes reference1. Feetcenter256 y465 each512cell, consistent bodysize/head. Action sequence:1hungry handonbelly emptyotherhand,2reaches right hand toward viewerleft accepting fruit,3bothhands hold a recognizable orange-yellow mango atbelly,4brings SAMEmango to mouth with connected arms,5takes onebite visible smallbite and happyexpression,6lowers fruit inhands satisfiedsmile. Mango fits hands and mouth physically; no loose floatinglimbs/fruit, no scene/table/secondperson. Entirebody allposes fixedgroundline. Exactsamewardrobe and face, transparentalpha0 no brown/grayhaze/text/sparkles. Reference2styleonly.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-afb0e3bd-ec2a-480f-b21e-3839f587b36e.png"
+}

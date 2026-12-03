@@ -1,0 +1,9 @@
+{
+  "key": "man-walk",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/man-wave.png"
+  ],
+  "alpha": true,
+  "prompt": "Exactly6 fullbody WALK cycle poses in3columns2rows1536x1024 transparent sprite sheet. Match SAME ADULT man in reference exactly: adultfriendlyshortwavybrownhairstubble orange short-sleeves tealoverallsbrownshoes. Rightward slight3/4 walk, head calm and stable, alternating connected arms/legs:1leftfootforwardrightback,2passing,3rightforwardleftback,4passing,5leftforward,6passing. Each512cell mancenter256 feet465, samefullbody scale/proportions, fixedgroundline, no crop. Hands naturally swing, feet show real step difference. alpha0 between/aroundallposes, no haze, groundshadow,text,props/UI. Stylized handpainted2.5D.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-8328ea4c-383e-4d84-a8a8-15d598b528d2.png"
+}

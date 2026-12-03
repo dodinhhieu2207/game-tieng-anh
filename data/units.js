@@ -72,8 +72,14 @@
      activity('park-story-fix','u5parkstoryfix',{title:'Fix the Story',coverImage:'assets/unit5/lesson2/game-kits/v2/fix/cover.webp',icon:'listening'}),
      activity('park-sentence-builder','u5parksentencebuilder',{title:'Sentence Builder',coverImage:'assets/unit5/lesson2/game-kits/v2/builder/cover.webp',icon:'matching'}),
      activity('park-story-maker','u5parkstorymaker',{title:'Our Mini Story',coverImage:'assets/unit5/lesson2/game-kits/v2/maker/cover.webp',icon:'speaking',final:true})
+    ]},
+    3:{title:'Mm Mango Adventure',background:'assets/unit5/lesson3/meet/scene.webp',description:'Meet Mm, man and mango. Open surprises and review full Yes/No answers.',status:'available',cardImage:'assets/unit5/lesson3/meet/cover.webp',cardAspect:'2 / 1',selectorLabel:'Sounds and letters',targetLanguage:['M','m','man','mango',"It’s a man.","It’s a mango.",'Yes, it is.',"No, it isn’t."],activities:[
+     activity('meet-mm','u5mmmeet',{title:'Meet Mm',coverImage:'assets/unit5/lesson3/meet/cover.webp',icon:'flashcards'}),
+     activity('surprise-windows','u5mmsurprise',{title:'Surprise Windows',coverImage:'assets/unit5/lesson3/surprise/cover.webp',icon:'listening'}),
+     activity('mr-mix-up','u5mmmix',{title:'Mr Mix-Up',coverImage:'assets/unit5/lesson3/mix/cover.webp',icon:'matching'}),
+     activity('picnic-helpers','u5mmpicnic',{title:'Picnic Helpers',coverImage:'assets/unit5/lesson3/picnic/cover.webp',icon:'play',final:true})
     ]}
-   }).map(l=>l.id<=2?l:{...l,locked:true})}
+   }).map(l=>l.id<=3?l:{...l,locked:true})}
   ],
   // The integrated Ellie lesson has no confirmed textbook lesson assignment.
   migration:[

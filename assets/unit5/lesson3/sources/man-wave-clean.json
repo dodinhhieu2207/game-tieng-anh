@@ -1,0 +1,9 @@
+{
+  "key": "man-wave-clean",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/man-wave.png"
+  ],
+  "alpha": true,
+  "prompt": "Edit exact six-pose3x2 sprite sheet1536x1024. Preserve adult identity/clothes/scale/fullbody positions. FIX ONLY lower-middle pose5: his LEFT arm on viewer RIGHT must hang down, same as poses1-4/6. His RIGHT arm on viewer LEFT must be raised waving, continuing pose4 with connected right wrist/elbow. Never switch waving hands between frames. Remove ALL brown/gray haze outside silhouettes to true alpha0, including spacesbetweenarms. No body recolor/redesign, no text/shadow/backdrop. Keep all feet/heads samecoordinates, no crops.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-51e205cb-0575-44f0-91bd-dc10a7038be7.png"
+}

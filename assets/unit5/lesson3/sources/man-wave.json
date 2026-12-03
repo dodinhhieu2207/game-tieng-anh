@@ -1,0 +1,7 @@
+{
+  "key": "man-wave",
+  "ref": "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson1/actors/happy/idle.webp",
+  "alpha": true,
+  "prompt": "Production animation sprite poses, exactly3columns by2rows on1536x1024 transparent canvas, six separated fullbody poses sameadult. Reference is STYLE ONLY, turn into clearly adult friendly man age35, warm brown shortwavyhair, cheerful face, orange short-sleeve shirt, teal trousers/overalls, brown roundedshoes. Same detailed handpainted2.5D children's game style. All six cells512x512 show entire SAMEman at SAMEscale, feet aligned y465 percell, centerx256. Six true body/arm poses for a greeting: 1relaxed armsdown,2rightelbowbends,3righthandup to wave,4handwavesleft withwrist/elbowconnected,5handwavesright,6armsrest cheerful. Fullhead/torso/hands/feet connected precisely, fixed headsize/stance/soles, no cutoffs. Outside silhouettes truly alpha0. No groundshadow/backdrop/text/sparkles/UI or otherobjects. Mild adult proportions, not child, not primitive3D.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-0e30ff1c-d704-4afd-9041-50d6159f729a.png"
+}

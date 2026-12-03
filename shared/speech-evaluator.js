@@ -7,6 +7,7 @@
  const jj=Object.freeze(['jug','juice']);
  const numbers=Object.freeze(['one','two','three','four','five','six','seven','eight']);
  const family=Object.freeze(['mum','dad','brother','sister','grandpa','grandma']);
+ const mm=Object.freeze(['man','mango','pencil','notebook','robot','plane']);
  const feelings=Object.freeze(['he','she'].flatMap(p=>['happy','sad','hungry','thirsty','hot','cold'].map(w=>p+'-'+w)));
  const storyLines=Object.freeze({
   'teddy-question':[/^is it a teddy(?: bear)?$/],
@@ -20,8 +21,8 @@
   'teddy-cheer':[/^teddy bear(?: teddy bear)?$/],
   'billy-robot':[/^(?:i'm|im|i am) a robot$/]
  });
- const questionTypes=Object.freeze(['yes-no','name','school-name','name-question','mystery-question','toy-word','gg-word','jj-word','gg-letter-name','number-word','story-line','family-introduction','family-yes-no','feeling-sentence']);
- const vocabularyFor=type=>type==='feeling-sentence'?feelings:type==='jj-word'?jj:type==='story-line'?Object.keys(storyLines):['family-introduction','family-yes-no'].includes(type)?family:type==='number-word'?numbers:type==='gg-letter-name'?['G']:type==='school-name'?school:type==='gg-word'?phonics:toys;
+ const questionTypes=Object.freeze(['mm-word','mm-name','mm-yes-no','yes-no','name','school-name','name-question','mystery-question','toy-word','gg-word','jj-word','gg-letter-name','number-word','story-line','family-introduction','family-yes-no','feeling-sentence']);
+ const vocabularyFor=type=>type.startsWith('mm-')?mm:type==='feeling-sentence'?feelings:type==='jj-word'?jj:type==='story-line'?Object.keys(storyLines):['family-introduction','family-yes-no'].includes(type)?family:type==='number-word'?numbers:type==='gg-letter-name'?['G']:type==='school-name'?school:type==='gg-word'?phonics:toys;
  // Bounded ASR spellings/homophones, independent of the displayed answer.
  // Do not fuzzy-match short words such as cat/car, or add missing grammar.
  const aliases=Object.freeze({'plain':'plane','airplane':'plane','aeroplane':'plane','ro bot':'robot','robo':'robot','baloon':'balloon','ballon':'balloon','tedi':'teddy','teddie':'teddy','gurl':'girl','guitah':'guitar','guiter':'guitar','pensil':'pencil','pencill':'pencil','cray on':'crayon','note book':'notebook','elefant':'elephant'});
@@ -58,7 +59,7 @@
    const partial=family.includes(value)||/^this(?: is)?(?: my)?$/.test(value)||new RegExp('^(?:this is |this is my )('+family.join('|')+')$').test(value);
    return {transcript,normalized:value,result:match?(match[1]===displayedToy?'CORRECT':'WRONG_LOGIC'):partial?'INCOMPLETE':'UNCLEAR',answerType:match?'NAME':null};
   }
-  if(questionType==='family-yes-no'){
+  if(questionType==='family-yes-no'||questionType==='mm-yes-no'){
    const positive=normalized==='yes it is',negative=["no it isn't",'no it isnt','no it is not'].includes(normalized);
    const partial=normalized==='yes'||normalized==='no'||normalized==='it is'||["it isn't",'it isnt'].includes(normalized);
    const answerType=positive?'YES':negative?'NO':null;
@@ -69,7 +70,7 @@
    const other=/^(?:letter |the letter )?[abcdefh-z]$/.test(normalized);
    return {transcript,normalized,result:named?'CORRECT':other?'WRONG_LOGIC':'UNCLEAR',answerType:named||other?'NAME':null};
   }
-  if(questionType==='toy-word'||questionType==='gg-word'||questionType==='jj-word'){
+  if(questionType==='mm-word'||questionType==='toy-word'||questionType==='gg-word'||questionType==='jj-word'){
    const word=vocabulary.includes(normalized);
    return {transcript,normalized,result:word?(normalized===displayedToy?'CORRECT':'WRONG_LOGIC'):'UNCLEAR',answerType:word?'WORD':null};
   }
@@ -82,7 +83,7 @@
    const full=["what's this",'whats this','what is this'].includes(normalized);
    return {transcript,normalized,result:full?'CORRECT':['what','what is',"what's",'whats','this'].includes(normalized)?'INCOMPLETE':'UNCLEAR',answerType:full?'QUESTION':null};
   }
-  if(questionType==='name'||questionType==='school-name'){
+  if(questionType==='mm-name'||questionType==='name'||questionType==='school-name'){
    const names=vocabulary.join('|'),match=normalized.match(new RegExp("^(?:it's|its|it is) (a|an) ("+names+")$"));
    const full=match&&match[1]===(['egg','elephant'].includes(match[2])?'an':'a');
    const partial=vocabulary.includes(normalized)||new RegExp("^(?:a |an |(?:it's|its|it is) )("+names+")$").test(normalized)||["it's",'its','it is',"it's a",'its a','it is a'].includes(normalized)||!!match;
@@ -94,7 +95,7 @@
   const result=partial?'INCOMPLETE':!positive&&!negative?'UNCLEAR':positive===(questionToy===displayedToy)?'CORRECT':'WRONG_LOGIC';
   return {transcript,normalized,result,answerType};
  }
- const api=Object.freeze({toys,school,phonics,numbers,family,feelings,questionTypes,vocabularyFor,normalize,evaluate,canonicalWords});
+ const api=Object.freeze({toys,school,phonics,numbers,family,feelings,mm,questionTypes,vocabularyFor,normalize,evaluate,canonicalWords});
  root.ToySpeechEvaluator=api;
  if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(globalThis);

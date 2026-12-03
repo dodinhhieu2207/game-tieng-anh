@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "hashedAssets": 211,
+  "motions": [
+    {
+      "motion": "wave",
+      "frames": 6,
+      "durations": [
+        140,
+        140,
+        140,
+        160,
+        180,
+        240
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        536
+      ]
+    },
+    {
+      "motion": "walk",
+      "frames": 6,
+      "durations": [
+        140,
+        140,
+        140,
+        160,
+        180,
+        240
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        536
+      ]
+    },
+    {
+      "motion": "eat",
+      "frames": 6,
+      "durations": [
+        140,
+        140,
+        140,
+        160,
+        180,
+        240
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        536
+      ]
+    },
+    {
+      "motion": "portal",
+      "frames": 6,
+      "durations": [
+        140,
+        140,
+        140,
+        160,
+        180,
+        240
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        256,
+        536
+      ]
+    },
+    {
+      "motion": "parcel",
+      "frames": 6,
+      "durations": [
+        140,
+        140,
+        140,
+        160,
+        180,
+        240
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        256,
+        536
+      ]
+    },
+    {
+      "motion": "ben-sad",
+      "frames": 6,
+      "durations": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "motion": "ben-happy",
+      "frames": 6,
+      "durations": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "motion": "mia-sad",
+      "frames": 6,
+      "durations": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        508
+      ]
+    },
+    {
+      "motion": "mia-happy",
+      "frames": 6,
+      "durations": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "nativeAtlasMatches": true,
+      "anchor": [
+        200,
+        508
+      ]
+    }
+  ],
+  "voiceClips": 33,
+  "voiceQA": "Automatic transcript and acoustic alignment; not independent human phonetic review.",
+  "childAccuracy": "NOT_MEASURED"
+}

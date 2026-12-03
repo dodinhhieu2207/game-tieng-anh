@@ -1,0 +1,9 @@
+{
+  "key": "ui-surfaces",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/meet-scene.png"
+  ],
+  "alpha": true,
+  "prompt": "Production UI sprite sheet1536x1024, exactly4columns3rows (384x341cell), transparentalpha0 betweenobjects. Four game skins byCOLUMN:1orchard leafgreen/mangogold;2treehouse coral/tealwood;3inspection sapphire/ivorybrass;4picnic peach/sagegingham. ROW1one wide rounded primarybutton percell, ROW2one secondarycream button percell, ROW3one wide blank captionplaque percell. Tactilepremium paintedwood/glossyedge/material matching reference. All surfaces centered and blank inside for native learningtext. Absolutely NO central circles/emblems/icons/labels/text/screws/stamps on the blank textareas. Outer rims can havesmall mango/leaf corners. 12 separateobjects total, samecellpositions, no overlap/crops/coloredhaze/background/checkerboard. Keep button aspect about2.5:1, plaque2.5:1.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-2ae15aec-dd94-48f9-bdc7-85608eed6b72.png"
+}

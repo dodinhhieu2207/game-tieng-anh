@@ -1,0 +1,706 @@
+{
+  "origin": "http://127.0.0.1:8765/",
+  "flows": {
+    "meet": {
+      "phase": "complete",
+      "results": [],
+      "seen": [
+        "letter",
+        "man",
+        "mango"
+      ],
+      "round": 0
+    },
+    "surprise": {
+      "phase": "complete",
+      "results": [
+        {
+          "word": "man",
+          "assisted": true,
+          "teacher": true,
+          "ai": false
+        },
+        {
+          "word": "mango",
+          "assisted": true,
+          "teacher": true,
+          "ai": false
+        },
+        {
+          "word": "mum",
+          "assisted": false,
+          "teacher": true,
+          "ai": false
+        },
+        {
+          "word": "mango",
+          "assisted": false,
+          "teacher": true,
+          "ai": false
+        },
+        {
+          "word": "mum",
+          "assisted": false,
+          "teacher": true,
+          "ai": false
+        },
+        {
+          "word": "man",
+          "assisted": false,
+          "teacher": true,
+          "ai": false
+        }
+      ],
+      "seen": [],
+      "round": 5,
+      "target": {
+        "word": "man",
+        "letter": "m"
+      },
+      "solved": true,
+      "assisted": false
+    },
+    "mix": {
+      "phase": "complete",
+      "results": [
+        {
+          "word": "plane",
+          "asked": "pencil",
+          "answer": "no",
+          "assisted": true
+        },
+        {
+          "word": "robot",
+          "asked": "robot",
+          "answer": "yes",
+          "assisted": true
+        },
+        {
+          "word": "man",
+          "asked": "mango",
+          "answer": "no",
+          "assisted": false
+        },
+        {
+          "word": "pencil",
+          "asked": "pencil",
+          "answer": "yes",
+          "assisted": false
+        },
+        {
+          "word": "mango",
+          "asked": "man",
+          "answer": "no",
+          "assisted": false
+        },
+        {
+          "word": "notebook",
+          "asked": "notebook",
+          "answer": "yes",
+          "assisted": false
+        }
+      ],
+      "seen": [],
+      "round": 5,
+      "target": {
+        "word": "notebook",
+        "asked": "notebook",
+        "form": "it"
+      },
+      "solved": true,
+      "assisted": false
+    },
+    "picnic": {
+      "phase": "complete",
+      "results": [
+        {
+          "word": "mango",
+          "asked": "mango",
+          "answer": "no",
+          "assisted": true
+        },
+        {
+          "word": "mango",
+          "asked": "mango",
+          "answer": "yes",
+          "assisted": true
+        },
+        {
+          "word": "mango",
+          "asked": "mango",
+          "answer": "yes",
+          "assisted": false
+        },
+        {
+          "word": "robot",
+          "asked": "robot",
+          "answer": "yes",
+          "assisted": false
+        },
+        {
+          "word": "plane",
+          "asked": "plane",
+          "answer": "no",
+          "assisted": false
+        },
+        {
+          "word": "robot",
+          "asked": "robot",
+          "answer": "no",
+          "assisted": false
+        }
+      ],
+      "seen": [],
+      "round": 5,
+      "target": {
+        "role": "ben",
+        "word": "robot",
+        "yes": false,
+        "candidate": "mango",
+        "form": "it",
+        "asked": "robot",
+        "wordShown": "mango"
+      },
+      "solved": true,
+      "assisted": false
+    }
+  },
+  "widths": [
+    {
+      "width": 320,
+      "route": "meet-mm",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 245.09375,
+        "width": 233,
+        "height": 486,
+        "top": 245.09375,
+        "right": 269,
+        "bottom": 731.09375,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 243.09375,
+        "width": 237,
+        "height": 490,
+        "top": 243.09375,
+        "right": 271,
+        "bottom": 733.09375,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 320,
+      "route": "surprise-windows",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 296.59375,
+        "width": 233,
+        "height": 486,
+        "top": 296.59375,
+        "right": 269,
+        "bottom": 782.59375,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 294.59375,
+        "width": 237,
+        "height": 490,
+        "top": 294.59375,
+        "right": 271,
+        "bottom": 784.59375,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 320,
+      "route": "mr-mix-up",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 245.09375,
+        "width": 233,
+        "height": 486,
+        "top": 245.09375,
+        "right": 269,
+        "bottom": 731.09375,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 243.09375,
+        "width": 237,
+        "height": 490,
+        "top": 243.09375,
+        "right": 271,
+        "bottom": 733.09375,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 320,
+      "route": "picnic-helpers",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 277,
+        "width": 233,
+        "height": 486,
+        "top": 277,
+        "right": 269,
+        "bottom": 763,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 275,
+        "width": 237,
+        "height": 490,
+        "top": 275,
+        "right": 271,
+        "bottom": 765,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "meet-mm",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 223.5,
+        "width": 303,
+        "height": 486,
+        "top": 223.5,
+        "right": 339,
+        "bottom": 709.5,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 221.5,
+        "width": 307,
+        "height": 490,
+        "top": 221.5,
+        "right": 341,
+        "bottom": 711.5,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "surprise-windows",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 245.09375,
+        "width": 303,
+        "height": 486,
+        "top": 245.09375,
+        "right": 339,
+        "bottom": 731.09375,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 243.09375,
+        "width": 307,
+        "height": 490,
+        "top": 243.09375,
+        "right": 341,
+        "bottom": 733.09375,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "mr-mix-up",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 223.5,
+        "width": 303,
+        "height": 486,
+        "top": 223.5,
+        "right": 339,
+        "bottom": 709.5,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 221.5,
+        "width": 307,
+        "height": 490,
+        "top": 221.5,
+        "right": 341,
+        "bottom": 711.5,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "picnic-helpers",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 245.09375,
+        "width": 303,
+        "height": 486,
+        "top": 245.09375,
+        "right": 339,
+        "bottom": 731.09375,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 243.09375,
+        "width": 307,
+        "height": 490,
+        "top": 243.09375,
+        "right": 341,
+        "bottom": 733.09375,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "meet-mm",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 191.3125,
+        "width": 681,
+        "height": 436,
+        "top": 191.3125,
+        "right": 717,
+        "bottom": 627.3125,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 189.3125,
+        "width": 685,
+        "height": 440,
+        "top": 189.3125,
+        "right": 719,
+        "bottom": 629.3125,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "surprise-windows",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 191.3125,
+        "width": 681,
+        "height": 436,
+        "top": 191.3125,
+        "right": 717,
+        "bottom": 627.3125,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 189.3125,
+        "width": 685,
+        "height": 440,
+        "top": 189.3125,
+        "right": 719,
+        "bottom": 629.3125,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "mr-mix-up",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 191.3125,
+        "width": 681,
+        "height": 436,
+        "top": 191.3125,
+        "right": 717,
+        "bottom": 627.3125,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 189.3125,
+        "width": 685,
+        "height": 440,
+        "top": 189.3125,
+        "right": 719,
+        "bottom": 629.3125,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "picnic-helpers",
+      "overflow": false,
+      "canvas": {
+        "x": 36,
+        "y": 191.3125,
+        "width": 681,
+        "height": 436,
+        "top": 191.3125,
+        "right": 717,
+        "bottom": 627.3125,
+        "left": 36
+      },
+      "world": {
+        "x": 34,
+        "y": 189.3125,
+        "width": 685,
+        "height": 440,
+        "top": 189.3125,
+        "right": 719,
+        "bottom": 629.3125,
+        "left": 34
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "meet-mm",
+      "overflow": false,
+      "canvas": {
+        "x": 44,
+        "y": 210.96875,
+        "width": 921,
+        "height": 497.75,
+        "top": 210.96875,
+        "right": 965,
+        "bottom": 708.71875,
+        "left": 44
+      },
+      "world": {
+        "x": 42,
+        "y": 208.96875,
+        "width": 925,
+        "height": 501.75,
+        "top": 208.96875,
+        "right": 967,
+        "bottom": 710.71875,
+        "left": 42
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "surprise-windows",
+      "overflow": false,
+      "canvas": {
+        "x": 44,
+        "y": 210.96875,
+        "width": 921,
+        "height": 497.75,
+        "top": 210.96875,
+        "right": 965,
+        "bottom": 708.71875,
+        "left": 44
+      },
+      "world": {
+        "x": 42,
+        "y": 208.96875,
+        "width": 925,
+        "height": 501.75,
+        "top": 208.96875,
+        "right": 967,
+        "bottom": 710.71875,
+        "left": 42
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "mr-mix-up",
+      "overflow": false,
+      "canvas": {
+        "x": 44,
+        "y": 210.96875,
+        "width": 921,
+        "height": 497.75,
+        "top": 210.96875,
+        "right": 965,
+        "bottom": 708.71875,
+        "left": 44
+      },
+      "world": {
+        "x": 42,
+        "y": 208.96875,
+        "width": 925,
+        "height": 501.75,
+        "top": 208.96875,
+        "right": 967,
+        "bottom": 710.71875,
+        "left": 42
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "picnic-helpers",
+      "overflow": false,
+      "canvas": {
+        "x": 44,
+        "y": 210.96875,
+        "width": 921,
+        "height": 497.75,
+        "top": 210.96875,
+        "right": 965,
+        "bottom": 708.71875,
+        "left": 44
+      },
+      "world": {
+        "x": 42,
+        "y": 208.96875,
+        "width": 925,
+        "height": 501.75,
+        "top": 208.96875,
+        "right": 967,
+        "bottom": 710.71875,
+        "left": 42
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "meet-mm",
+      "overflow": false,
+      "canvas": {
+        "x": 97.5,
+        "y": 212.171875,
+        "width": 1156,
+        "height": 566,
+        "top": 212.171875,
+        "right": 1253.5,
+        "bottom": 778.171875,
+        "left": 97.5
+      },
+      "world": {
+        "x": 95.5,
+        "y": 210.171875,
+        "width": 1160,
+        "height": 570,
+        "top": 210.171875,
+        "right": 1255.5,
+        "bottom": 780.171875,
+        "left": 95.5
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "surprise-windows",
+      "overflow": false,
+      "canvas": {
+        "x": 97.5,
+        "y": 212.171875,
+        "width": 1156,
+        "height": 566,
+        "top": 212.171875,
+        "right": 1253.5,
+        "bottom": 778.171875,
+        "left": 97.5
+      },
+      "world": {
+        "x": 95.5,
+        "y": 210.171875,
+        "width": 1160,
+        "height": 570,
+        "top": 210.171875,
+        "right": 1255.5,
+        "bottom": 780.171875,
+        "left": 95.5
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "mr-mix-up",
+      "overflow": false,
+      "canvas": {
+        "x": 97.5,
+        "y": 212.171875,
+        "width": 1156,
+        "height": 566,
+        "top": 212.171875,
+        "right": 1253.5,
+        "bottom": 778.171875,
+        "left": 97.5
+      },
+      "world": {
+        "x": 95.5,
+        "y": 210.171875,
+        "width": 1160,
+        "height": 570,
+        "top": 210.171875,
+        "right": 1255.5,
+        "bottom": 780.171875,
+        "left": 95.5
+      },
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "picnic-helpers",
+      "overflow": false,
+      "canvas": {
+        "x": 97.5,
+        "y": 212.171875,
+        "width": 1156,
+        "height": 566,
+        "top": 212.171875,
+        "right": 1253.5,
+        "bottom": 778.171875,
+        "left": 97.5
+      },
+      "world": {
+        "x": 95.5,
+        "y": 210.171875,
+        "width": 1160,
+        "height": 570,
+        "top": 210.171875,
+        "right": 1255.5,
+        "bottom": 780.171875,
+        "left": 95.5
+      },
+      "badTargets": 0
+    }
+  ],
+  "reducedMotion": {
+    "phase": "answer",
+    "results": [],
+    "seen": [],
+    "round": 0,
+    "target": {
+      "word": "plane",
+      "asked": "plane",
+      "form": "this"
+    },
+    "solved": false,
+    "assisted": true
+  },
+  "status": "PASS",
+  "pageErrors": [],
+  "missing": []
+}

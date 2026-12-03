@@ -1,0 +1,7 @@
+{
+  "key": "letter-clean",
+  "target": "letter-art",
+  "prompt": "Remove ONLY all green/yellow background haze around sixexactletter/boardobjects and through open spaces of M/m to alpha0. Preserve EXACT M capital, m lowercase twoarches, pairboard, lit M/m and blankwordplate, theircolors/outlines/positions/sizes1536x1024. Creamboardandwordplateinnerremainopaque. No redesignofletterglyphs,no addedletters/text/backdrop/checkerboard. Realtransparentalpha0 betweenobjects and letternegative space.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-e72e9d9c-fbff-4961-92e4-bf43b762b3ea.png",
+  "alpha": true
+}

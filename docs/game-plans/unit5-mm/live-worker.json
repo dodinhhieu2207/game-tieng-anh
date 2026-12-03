@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "workerVersion": "ba18c3cb-3d20-428d-93e6-967f85150f0d",
+  "scope": "Real live inference using five finite approved Higgs files. No children/user recordings; not child accuracy or pronunciation certification.",
+  "rows": [
+    {
+      "file": "words/man.mp3",
+      "q": "man",
+      "d": "man",
+      "type": "mm-word",
+      "expected": "CORRECT",
+      "status": 200,
+      "transcript": "Man.",
+      "normalized": "man",
+      "result": "CORRECT",
+      "answerType": "WORD"
+    },
+    {
+      "file": "models/mango.mp3",
+      "q": "mango",
+      "d": "mango",
+      "type": "mm-name",
+      "expected": "CORRECT",
+      "status": 200,
+      "transcript": "It's a mango.",
+      "normalized": "it's a mango",
+      "result": "CORRECT",
+      "answerType": "NAME"
+    },
+    {
+      "file": "answers/yes.mp3",
+      "q": "mango",
+      "d": "mango",
+      "type": "mm-yes-no",
+      "expected": "CORRECT",
+      "status": 200,
+      "transcript": "Yes, it is.",
+      "normalized": "yes it is",
+      "result": "CORRECT",
+      "answerType": "YES"
+    },
+    {
+      "file": "answers/no.mp3",
+      "q": "robot",
+      "d": "mango",
+      "type": "mm-yes-no",
+      "expected": "CORRECT",
+      "status": 200,
+      "transcript": "No, it isn't.",
+      "normalized": "no it isn't",
+      "result": "CORRECT",
+      "answerType": "NO"
+    },
+    {
+      "file": "answers/yes.mp3",
+      "q": "robot",
+      "d": "mango",
+      "type": "mm-yes-no",
+      "expected": "WRONG_LOGIC",
+      "status": 200,
+      "transcript": "Yes, it is.",
+      "normalized": "yes it is",
+      "result": "WRONG_LOGIC",
+      "answerType": "YES"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "key": "portal-open",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/meet-scene.png"
+  ],
+  "alpha": true,
+  "prompt": "Exactly6 registered full-object poses3columns2rows1536x1024 on transparentalpha0. Original tactile tealwood magical TREEHOUSE WINDOW/DOOR with coralframe, leafshaped brasshandle, twohingedshutters. Windowouterframe SAMEsizeandposition per512cell (center256 bottom465, width350height420), frontalview. Sequentialmotion:1shuttersclosedfullyopaque center,2handles move and shutterscrack10degrees,3swing30degrees,4swing60degrees,5swing85degrees,6fullyopen100degrees. Outerframe staysfixed; shutters naturally swing on outer hinges, not slide orfloat. On openposes interior hole genuinelyTRANSPARENT so game places picturebehind. No contents/characters/text/letters, no backdrop orgray/brownhaze. Clear sufficientframe/rim, accurateperspectivehinges, premiumchildapp polished2.5D.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-fc2d8ab4-c0f2-41b1-8c5b-0e0d40473029.png"
+}

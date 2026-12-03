@@ -1,0 +1,7 @@
+{
+  "key": "portal-clean",
+  "target": "portal-open",
+  "prompt": "Clean transparency ONLY on exact sixframe3x2 tealcoralshutteranimation. Remove allgreen/brown/graybackground haze OUTSIDE window silhouettes to alpha0. On partially/fullyopen frames also make revealed OPEN APERTURE/INTERIOR alpha0; keep all solidshutters/frame/hinges opaque. Closedshutters frame1 center staysopaque. Preserve exact sizes,coordinates,shutter angles,colors1536x1024. No new art,text,background,checkerboard. Do not remove interior solidwood shutterfaces.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-d2c7458f-fe9b-438b-87a4-ddaa0a84c1bd.png",
+  "alpha": true
+}

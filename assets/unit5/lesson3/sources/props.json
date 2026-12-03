@@ -1,0 +1,9 @@
+{
+  "key": "props",
+  "refs": [
+    "C:/Users/Admin/Documents/GitHub/game-tieng-anh/assets/unit5/lesson3/sources/meet-scene.png"
+  ],
+  "alpha": true,
+  "prompt": "Production game props atlas1536x1024 exactly4columns2rows,384x512cells, one separatedobject percell on alpha0 transparent, no haze/text. Samepremium2.5D paintedwood/coral/tealmango materials asreference. Ordered rowmajor:1single large recognizable oval orange-yellow mango with little greenleaf;2closed woven basketwithleaflid;3same basket open EMPTY interior;4teal rounded wooden doorway/frame open centerTRANSPARENT;5small inspection wagonBODY WITHOUT WHEELS (wood platform,blue/gold front), axle mounts at23%/77%width loweredge;6one separate wooden wagonwheel withbrasshub and8spokes frontview;7small wooden orchard signboard blankcreamcenter;8small open familyphotoalbum withblankcreamphotopages. Wholeobjectsfitcells withgenerousgaps, consistentfrontal/slight2.5D view, no people.",
+  "source": "C:\\Users\\Admin\\.codex\\generated_images\\01a10987-4d44-7173-9799-a54fd1ad82c7\\exec-b2972d33-f476-4100-8c3d-d913561b5381.png"
+}
