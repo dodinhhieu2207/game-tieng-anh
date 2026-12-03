@@ -1779,9 +1779,9 @@
       "frames": 1
     },
     {
-      "file": "words/M.svg",
-      "sha256": "e685c3d3098602d724f272fea64d8559d6da291a6fb417c09402b69172fff469",
-      "bytes": 671
+      "file": "words/capital-m.svg",
+      "sha256": "cc530b53c652120c09de2cae2c0d4d481693de2b126bf6a51f6679a380803282",
+      "bytes": 291
     },
     {
       "file": "words/man.svg",
@@ -1797,6 +1797,11 @@
       "file": "words/mum.svg",
       "sha256": "fff289735e13cea87fb0943d313d0cef0bb27ee07fe53b7f1a34eeaa021214a5",
       "bytes": 1511
+    },
+    {
+      "file": "words/small-m.svg",
+      "sha256": "e685c3d3098602d724f272fea64d8559d6da291a6fb417c09402b69172fff469",
+      "bytes": 671
     }
   ],
   "provenance": "Original built-in image_gen sources/JSON prompts retained; native crop/register/GIF/atlas export. Exact approved Outfit glyph outlines; Ben/Mia and review pictures explicitly shared. Sound reference retains own credited CC BY-SA3.0 license."

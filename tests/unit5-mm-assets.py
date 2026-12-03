@@ -16,6 +16,7 @@ for k in ['mango','frame','wheel','cart']:
  im=Image.open(ROOT/conf['props'][k]);assert im.mode=='RGBA' and im.getchannel('A').getextrema()[0]==0,k
 for k in ['upper','lower','pair']:
  im=Image.open(ROOT/conf['letters'][k]);assert im.mode=='RGBA' and im.getchannel('A').getextrema()[0]==0,k
+assert '<title>M</title>' in (base/'words/capital-m.svg').read_text();assert '<title>m</title>' in (base/'words/small-m.svg').read_text();assert (base/'words/capital-m.svg').read_bytes()!=(base/'words/small-m.svg').read_bytes()
 audio=json.loads((base/'audio/manifest.json').read_text());assert len(audio['clips'])==33
 for k,c in audio['clips'].items():
  assert c['transcriptMatch'] and c['alignmentValid'],k;assert hashlib.sha256((ROOT/c['src']).read_bytes()).hexdigest()==c['sha256'];assert c['words'],k

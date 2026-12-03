@@ -30,7 +30,7 @@ def motion(name,poses,actor=False,shared=False):
  return {'texture':f'assets/unit5/lesson3/motion/{name}/atlas.png','atlas':f'assets/unit5/lesson3/motion/{name}/atlas.json','gif':f'assets/unit5/lesson3/motion/{name}/motion.gif','idle':f'assets/unit5/lesson3/motion/{name}/idle.webp','still':f'assets/unit5/lesson3/motion/{name}/final.webp','frames':6,'frameDurations':durations,'durationMs':sum(durations),'frameSize':list(size),'anchor':[round(size[0]/2),size[1]-(12 if shared else 24)],'sourceScope':'Approved existing child frames, unchanged' if shared else 'Original imagegen full poses; common registered body/foot origin'}
 def words():
  f=TTFont(ROOT/'assets/fonts/Outfit-ExtraBold.ttf');glyphs=f.getGlyphSet();cmap=f.getBestCmap();scale=56/f['head'].unitsPerEm;out=OUT/'words';out.mkdir(exist_ok=True)
- for name,text in [('man','man'),('mango','mango'),('mum','mum'),('M','M'),('m','m')]:
+ for name,text in [('man','man'),('mango','mango'),('mum','mum'),('capital-m','M'),('small-m','m')]:
   x=0;paths=[]
   for char in text:
    g=cmap[ord(char)];pen=SVGPathPen(glyphs);glyphs[g].draw(pen);paths.append(f'<path transform="translate({10+x*scale:.3f} 61) scale({scale:.6f} {-scale:.6f})" d="{pen.getCommands()}"/>');x+=f['hmtx'][g][0]
