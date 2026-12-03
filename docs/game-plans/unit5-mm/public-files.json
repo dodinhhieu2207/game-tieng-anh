@@ -1,12 +1,12 @@
 {
   "status": "PASS",
-  "commit": "b201235801d4590f1c98b1eb1d95ac091f723a37",
+  "commit": "bd93eb41472acf5c931576551611f24ee46bab21",
   "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
   "files": [
     {
       "file": "index.html",
-      "bytes": 1769113,
-      "sha256": "b099f362dc9998b13f33a4639f60e0b225ffeb8318085613b4c6052588626c01",
+      "bytes": 1769128,
+      "sha256": "f44c7c1db7eab8c068763b0d4f8faaf427994fa679571cee540fc8379275b584",
       "matchesCommit": true
     },
     {
@@ -17,8 +17,8 @@
     },
     {
       "file": "shared/unit5-mm.js",
-      "bytes": 36700,
-      "sha256": "778ad169f4d09aa2c2eb0d8ee4f7f6192b6d5655c66024c1cd266ed3b7ea2fe1",
+      "bytes": 36726,
+      "sha256": "e83bb272228f217634f71d1d0404dfe56d1370ba75e95945be09f798051d235c",
       "matchesCommit": true
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "file": "assets/unit5/lesson3/manifest.json",
-      "bytes": 52637,
-      "sha256": "556ba62bec8f8d1bfe0ff7c937cd68f4597bb93e32d9ecd8e24c57b268149dd6",
+      "bytes": 55166,
+      "sha256": "98883ec4d122dc988752f85bf1f60b7660f41d75c611acc60195291e610560fd",
       "matchesCommit": true
     },
     {
@@ -59,8 +59,8 @@
     },
     {
       "file": "assets/unit5/lesson3/audio/clips.js",
-      "bytes": 17454,
-      "sha256": "e63624faf7d8861bb1628ba4fada26562e85365c55fb583b528a5ef7dbb8a32d",
+      "bytes": 18704,
+      "sha256": "53528eff12b8cedc25f78235d94079f40656f15b3951cfbe1a6feed1f566479e",
       "matchesCommit": true
     },
     {
@@ -100,6 +100,12 @@
       "matchesCommit": true
     },
     {
+      "file": "assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",
+      "bytes": 9260,
+      "sha256": "e115bced924bfe530501b8b0cced49a0377d6f92b5416f1e4837acb2ba0fb7ad",
+      "matchesCommit": true
+    },
+    {
       "file": "assets/unit5/lesson3/audio/letter/name.mp3",
       "bytes": 9260,
       "sha256": "af5a0ac4e8fb5f53d0bf6aa7a9b129cfc7fc2dfa75d147dfefec7bf29b5555f7",
@@ -107,8 +113,8 @@
     },
     {
       "file": "assets/unit5/lesson3/audio/manifest.json",
-      "bytes": 26583,
-      "sha256": "5bfe57dbe50df57b8f5af88dd86f10ad6fd70cd0e66ede1fcd35738abd4b8410",
+      "bytes": 27967,
+      "sha256": "7c0633effda7e359c31870f937926e7f2c73347f27cafacc764bbaea24f73091",
       "matchesCommit": true
     },
     {
@@ -148,21 +154,15 @@
       "matchesCommit": true
     },
     {
-      "file": "assets/unit5/lesson3/audio/phonics/ATTRIBUTION.md",
-      "bytes": 334,
-      "sha256": "260d5490c6f57e4276452079e113583f61db4df850842beb113928790db8cda0",
-      "matchesCommit": true
-    },
-    {
-      "file": "assets/unit5/lesson3/audio/phonics/m.ogg",
-      "bytes": 24826,
-      "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
+      "file": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+      "bytes": 13004,
+      "sha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
       "matchesCommit": true
     },
     {
       "file": "assets/unit5/lesson3/audio/phonics/provenance.json",
-      "bytes": 955,
-      "sha256": "0837a4bef99304e15bc37f5dca09cc2fe2634aa77d10791625b2449f1663f2b2",
+      "bytes": 1163,
+      "sha256": "3768440f848b39dbc0a4a8d83d53ad341ec8c35c97baa1e9861f44b89211cc2a",
       "matchesCommit": true
     },
     {
@@ -238,6 +238,90 @@
       "matchesCommit": true
     },
     {
+      "file": "assets/unit5/lesson3/audio/voice-repair/analysis.json",
+      "bytes": 15136,
+      "sha256": "bfcf28bdcd06a1495470cfbefd5000f1348b6ccff0c777260b968fa9a2bd391c",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/name-source.wav",
+      "bytes": 34604,
+      "sha256": "e69dcc79837d3246cfd4795b597ac719a64cd262a24712f4d67950fbb0d50f6e",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/name.wav",
+      "bytes": 32492,
+      "sha256": "611493d05243ee76e3f3bdc891f047f472a2efde12ab7e1ca8a6a4d797c4f5af",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/nasal-source.wav",
+      "bytes": 49964,
+      "sha256": "99eb12e63755ca2e6116f429f4ba3bf116a77148ae8a98cef9ce0bfdf540c638",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/nasal.wav",
+      "bytes": 47758,
+      "sha256": "045b94016f504bfe76bf0ecc4d97c7982de59aa597401e01856dcffb770c2ff2",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/preview-name-sound-man-mango.mp3",
+      "bytes": 54476,
+      "sha256": "736f1d7bd7858135bcb9f26ae1982cd62bd0fa88a15a2931f9a1236c3fa2c696",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/registration.json",
+      "bytes": 5115,
+      "sha256": "8c87707df8e965fd9652892c3f6b36f5fe9c2fc67590ae8b86bb50d3f8bc44ae",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/retired-external/ATTRIBUTION.md",
+      "bytes": 334,
+      "sha256": "260d5490c6f57e4276452079e113583f61db4df850842beb113928790db8cda0",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/retired-external/m.ogg",
+      "bytes": 24826,
+      "sha256": "91092606944ea851ffc5c67d485fb26bae8ec5f4adaf86e58a1a7b4bfeb4d9be",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/retired-external/provenance.json",
+      "bytes": 955,
+      "sha256": "0837a4bef99304e15bc37f5dca09cc2fe2634aa77d10791625b2449f1663f2b2",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/retired-external/README.md",
+      "bytes": 225,
+      "sha256": "5f50bf826e34e104c7dd645d17eb007b65e7414c820e7c6693efea29c717ec06",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/sequence-source.wav",
+      "bytes": 182444,
+      "sha256": "481c87147e828a9fd0711be68f960a97ae21244051d0a992eea021478d54826a",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/sequence.wav",
+      "bytes": 180440,
+      "sha256": "52378658a94b21e1d1d70136ff12f4812bd9b09bc267ce88e0f19fc56e10a7e5",
+      "matchesCommit": true
+    },
+    {
+      "file": "assets/unit5/lesson3/audio/voice-repair/sources.json",
+      "bytes": 1399,
+      "sha256": "4fd26baff03ac610a074029fac0a1fb9ef30a60b804e3bb77cbf3b7431076c4d",
+      "matchesCommit": true
+    },
+    {
       "file": "assets/unit5/lesson3/audio/words/man.mp3",
       "bytes": 11276,
       "sha256": "0b7e1f46282eacc58c1f7b680365f744d5005e67d1cc2ce93ee4e85e55bcc38b",
@@ -275,8 +359,8 @@
     },
     {
       "file": "assets/unit5/lesson3/catalog.html",
-      "bytes": 6341,
-      "sha256": "d219b1dc3ce6f2a477c8a9c20ccff18e89046a9258532035eecc80c4ab7527f0",
+      "bytes": 6300,
+      "sha256": "2060c4222841ccd2dc6bbabb17978e4f10941aa0c1880b03851edab5fc11cf37",
       "matchesCommit": true
     },
     {
@@ -377,8 +461,8 @@
     },
     {
       "file": "assets/unit5/lesson3/mm-assets.js",
-      "bytes": 6835,
-      "sha256": "5b7b0c08e0996d84abd5d43abfb0a8ed955fd0dea0b0b6cd53ec7c1f98757a3a",
+      "bytes": 6850,
+      "sha256": "5ec33a41786e6447a48ed8afeb1e187ed6bd452446b7e8cdc3d7aa8b510b5134",
       "matchesCommit": true
     },
     {
