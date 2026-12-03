@@ -64,3 +64,5 @@ Local release gates PASS: four native full flows, 20 viewport/route scenes, zero
 Export guard: capital-m.svg and small-m.svg use case-distinct full filenames to prevent Windows case-insensitive filename collision. Their M/m titles and different glyph paths are audited. Runtime original letter PNG/WebP pair was already distinct.
 
 Post-delivery speaking review: the earlier No remains the scored original decision. After the correct object is delivered, the optional speaking prompt and replay explicitly ask a new question about that visible delivered object, with Yes,it is. This prevents an old negative answer from being graded against a scene that now shows the correct mango/toy. Native recorder target is the delivered object on both sides. Mr Mix-Up keeps balanced Yes/No speaking over the unchanged visible object.
+
+The previous question/No caption is cleared when the new delivery starts; it is not left over the newly delivered object. The whole earlier answer has already ended and its original decision is preserved.
