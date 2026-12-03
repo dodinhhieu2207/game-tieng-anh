@@ -1,0 +1,15 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "checks": [
+    "native currentTime word light and background music duck/recovery",
+    "failed native word audio earns no exposure/completion; touch retry recovers",
+    "interrupting a walking sprite never calls animation after destruction",
+    "interrupting the isolated phoneme cannot restore a stale state or earn exposure",
+    "touch letter input opens authored portal; no object drawn while closed",
+    "meaningful resize pauses and replays unfinished round, preserving earned results",
+    "interruption stops all voice and clears interaction; no score",
+    "four asset kits, all native previews and 33 voices available in catalogue",
+    "keyboard Enter performs full native introduction"
+  ],
+  "status": "PASS"
+}

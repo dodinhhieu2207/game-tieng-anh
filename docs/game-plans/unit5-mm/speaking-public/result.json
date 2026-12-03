@@ -1,0 +1,41 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "scope": "Real native capture lifecycle and real Worker inference; three finite Higgs fixtures replace fake-device audio bytes. Not human/child speech accuracy.",
+  "status": "PASS",
+  "requests": [
+    {
+      "kind": "incomplete",
+      "file": "words/mango.mp3",
+      "q": "robot",
+      "d": "robot",
+      "status": 200,
+      "transcript": "Mango.",
+      "normalized": "mango",
+      "result": "UNCLEAR",
+      "answerType": null,
+      "reason": "sentence-unrecognized"
+    },
+    {
+      "kind": "wrong",
+      "file": "answers/no.mp3",
+      "q": "robot",
+      "d": "robot",
+      "status": 200,
+      "transcript": "No, it isn't.",
+      "normalized": "no it isn't",
+      "result": "WRONG_LOGIC",
+      "answerType": "NO"
+    },
+    {
+      "kind": "correct",
+      "file": "answers/yes.mp3",
+      "q": "robot",
+      "d": "robot",
+      "status": 200,
+      "transcript": "Yes, it is.",
+      "normalized": "yes it is",
+      "result": "CORRECT",
+      "answerType": "YES"
+    }
+  ]
+}
