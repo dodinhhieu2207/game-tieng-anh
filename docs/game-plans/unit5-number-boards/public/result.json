@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "checks": [
+    "four match boards both numeral/word directions, optional ten review, real drag, keyboard and tap; retry does not auto-correct; one real completion",
+    "six balanced missing-number boards, numeral/word rows, explicit help and local retry, real completion",
+    "native voice failure cannot grant placement/progress; retry recovers",
+    "native SPA Back stops actual owned audio, animations and drag",
+    "ten route/width layouts, decoded art,48px targets, reduced motion, short-desktop controls visible",
+    "native full-screen enter/exit with readable own background",
+    "real390px touchscreen tap card/place",
+    "standalone catalogue: all art/GIF decoded and all three new Higgs recordings played natively"
+  ],
+  "widths": [
+    {
+      "mode": "number-match",
+      "width": 320,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "missing-number",
+      "width": 320,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "number-match",
+      "width": 390,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "missing-number",
+      "width": 390,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "number-match",
+      "width": 768,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "missing-number",
+      "width": 768,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "number-match",
+      "width": 1024,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "missing-number",
+      "width": 1024,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "number-match",
+      "width": 1366,
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "mode": "missing-number",
+      "width": 1366,
+      "overflow": false,
+      "badTargets": 0
+    }
+  ],
+  "cue": {
+    "number": 11,
+    "time": 0.04364,
+    "dy": -16.6332,
+    "active": true,
+    "speechStart": 0.04
+  },
+  "errors": [],
+  "missing": []
+}

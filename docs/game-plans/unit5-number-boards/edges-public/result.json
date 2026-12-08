@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "checks": [
+    "real390px native touchscreen drag to correct slot; no stranded ghost",
+    "muting pauses actual Higgs audio and preserves only completed slot; native unmute/resume",
+    "pause/resume after resolved board cannot duplicate its result",
+    "reduced motion retains voice and removes glyph translation"
+  ],
+  "errors": []
+}

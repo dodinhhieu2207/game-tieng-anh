@@ -1,6 +1,6 @@
 # Number Match / Missing Number
 
-Status: both native flows and asset checks PASS; scoped public publication pending.
+Status: shipped; native/public gameplay, audio cue, touch and exact-file checks PASS.
 
 ## Scope and accepted direction
 
@@ -32,7 +32,7 @@ Paused/failed/interrupted voice does not grant match or completion. Pause restor
 - [x] Three new whole Higgs takes/transcript checks and measured speech onset.
 - [x] One playable matching board checked at running speed.
 - [x] Both full flows, native input/audio/cue/error/cleanup and five widths.
-- [ ] Public delivery and exact files verified.
+- [x] Public delivery and exact files verified.
 
 
 First native IAB board: real mouse drag eleven into11 succeeded with real audio and retained correct pair; no score for merely selecting. Visual review found the bank touching the lower pair and two non-ASCII control glyphs inheriting legacy document encoding. Added26px bank separation and replaced those control glyphs with SVG/HTML entity. Production teaching glyphs are exact PNGs and were unaffected.
@@ -42,3 +42,17 @@ Local verification findings: game flows, native onset cue, error recovery, keybo
 
 
 Final local gates PASS: four complete Match boards in both directions, optional ten review, six balanced Missing boards, wrong/local retry, optional model, native mouse drag/keyboard/tap, real completed events, blocked voice failure/retry, original owner cleanup on Back. All ten route/width cases320/390/768/1024/1366 decoded art, no overflow and48px controls;1366x768 footer visible. Measured native eleven onset cue at currentTime>=speechStart, negative glyph translation and active soft emphasis, exactly one cue per playback. Separate390px native touch drag/mute/unmute/resume and completed-result pause safety PASS; reduced motion removes translation. Catalogue all images/GIF and all three new voices PASS. Asset audit38 hashed files,12 glyph states,8 registered frames480ms/nonloop,3 whole Higgs takes with approved reference. Technical gates are not child-learning measurements or independent human voice approval.
+
+
+## Final public delivery
+
+Runtime revision b7d7a13; Pages run48003474085 completed successfully. Public integrity:31 integration/art/audio/catalogue files match committed bytes, public-files.json. Full public native replay PASS for four Match boards, six balanced Missing boards, wrong retry, native audio failure/retry, actual one-shot onset cue and negative glyph motion, model support, preserved matched cards, keyboard/mouse/touch, ten route/width layouts320/390/768/1024/1366,48px targets, no overflow,1366x768 controls and native fullscreen enter/exit, catalogue image/GIF decoding and all three voice playbacks. No page errors or missing responses; public/result.json. Separate native390px touchscreen drag, mute/unmute/resume, completed-result pause safety and reduced motion PASS; edges-public/result.json. Independent listening approval and child learning effects remain unmeasured.
+
+The initial scoped commit000966c did not stage index integration because a documentation read used the Windows default codec. Immediately corrected with explicit UTF-8 and staged only the owned index hunk in b95813b; both earlier Pages runs were cancelled. The successful publication and exact-file/playback gates above target b7d7a13, which includes the integration and fullscreen styling. Unrelated Unit4 bench query tags and files remain uncommitted; prior three game scripts/art/voice were preserved.
+
+Delivered the actual public Number Match tab, pressed Play to expose its board without completing an activity or changing the user's59stars. Public routes:
+- https://dodinhhieu2207.github.io/game-tieng-anh/index.html?release=b7d7a13-boards#/unit/5/lesson/4?mode=practice&activity=number-match
+- https://dodinhhieu2207.github.io/game-tieng-anh/index.html?release=b7d7a13-boards#/unit/5/lesson/4?mode=practice&activity=missing-number
+- https://dodinhhieu2207.github.io/game-tieng-anh/assets/unit5/lesson4/number-boards/catalog.html
+
+Source prompts: assets/unit5/lesson4/number-boards/prompts.json; generated native surfaces retained in sources; deterministic glyphs/registered cue frames and original raw Higgs takes retained with hashes. Full native recordings/videos and screenshots stay local; compact machine-readable public results are versioned.
