@@ -1,6 +1,6 @@
 # Shared GIF answer feedback
 
-Status: shared implementation and native verification complete; publication checks pending.
+Status: published and public native checks PASS at implementation revision 8479cd7.
 
 ## Scope and tool roles
 
@@ -27,8 +27,17 @@ Correct: rounded golden star with connected arms clapping at frame2, six full po
 - [x] Source inventory: 57 gameplay source families / 124 registered games, 121 routed activities; no unclassified family. This is source signal coverage, not full branch play coverage.
 - [x] Live Number Match checked through native controls; GIF decoded, SFX actually played, nonblocking placement and no duplicate/progress change.
 - [x] Native representative old/new DOM/Pixi/Letter Land paths, neutral error protocol, cleanup, sound/voice and reduced motion checked; see native/result.json and native/families.json. Touch-only device/microphone inference has not been newly measured in this change.
-- [ ] Exact public source/art/audio and native replay verified.
+- [x] Exact public source/art/audio: 36 production files byte-match revision 8479cd7. Public real-input replay PASS for Number Match, legacy Egg Count, Unit4 Story, Sound Garden, Letter Land Letterfly, Feelings Camera and Number Repair Lab.
 
 These are interface/playability observations, not proof of child learning or improved AI pronunciation scoring.
 
 Native checks: shared-emotes.cjs and shared-emotes-families.cjs; existing speech-adapter.spec.cjs PASS, including permission/no mic/empty/network/AI/timeouts/cancellation. New feedback does not alter those evaluated outcomes. Letter Workshop now emits feedback after each actual correct snap, including partial words, while retaining its placement motion.
+
+## Published verification
+
+- Implementation: 8479cd7; GitHub Pages run 48009418205 completed success.
+- public/files.json: 36 files match exact Git bytes; checked after deployment completed. An earlier pre-deployment probe saw the prior version/404s and was superseded by this post-deploy check.
+- public/result.json: actual Number Match/legacy Egg Count/story, five widths 320/390/768/1024/1366, native original SFX playback, voice queue, reduced motion and SPA cleanup PASS. Protocol-only UNCLEAR/provider-error checks are separately labelled; no live microphone/Cloudflare inference was performed for this feedback-only change.
+- public/families.json: actual Sound Garden (Pixi), Letterfly drag, Feelings Camera, Number Repair count check PASS; no page errors. Public catalogue also opened in the user browser, with both replay buttons exercised.
+- Source review covers 57 gameplay source families and 124 registered games (121 routed activities), not proof every individual answer branch has been played. Touch-only and fullscreen device coverage remain unmeasured here. Creative/presentation activities get task completion feedback; they have no invented wrong-answer state.
+- No educational-efficacy or improved AI assessment claim. Existing graders, mechanics, words, Higgs clips and stars/progress retained. Unrelated Unit4 bench edits and old cache tags remain outside this release.

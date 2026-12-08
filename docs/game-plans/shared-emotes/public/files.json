@@ -1,0 +1,224 @@
+{
+  "status": "PASS",
+  "revision": "8479cd7",
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "files": [
+    {
+      "file": "index.html",
+      "match": true,
+      "sha256": "6f5c89208b42293f04481dd0d5a46a1844a6a919c82e3613d102d748dda1cb3d",
+      "expected": "6f5c89208b42293f04481dd0d5a46a1844a6a919c82e3613d102d748dda1cb3d"
+    },
+    {
+      "file": "unit3-speech.js",
+      "match": true,
+      "sha256": "9f17b6622142fd3c017b156e253904223c83913b6780461a9b325ef99ced8114",
+      "expected": "9f17b6622142fd3c017b156e253904223c83913b6780461a9b325ef99ced8114"
+    },
+    {
+      "file": "shared/learning-emotes.css",
+      "match": true,
+      "sha256": "18fdecf02ffc681b2bf62ca6d9eeabb28520040a2727b2f5d65296b1bd870e87",
+      "expected": "18fdecf02ffc681b2bf62ca6d9eeabb28520040a2727b2f5d65296b1bd870e87"
+    },
+    {
+      "file": "shared/learning-emotes.js",
+      "match": true,
+      "sha256": "4011c0c9f7024053052c10e7b07d061a1fe93fe4df906dd321038a3e68f09a7a",
+      "expected": "4011c0c9f7024053052c10e7b07d061a1fe93fe4df906dd321038a3e68f09a7a"
+    },
+    {
+      "file": "shared/learning-feedback.js",
+      "match": true,
+      "sha256": "dc402a0b2a942a1171af8a4ad741ef8937ce26b7e21563c01110cec7fc22da40",
+      "expected": "dc402a0b2a942a1171af8a4ad741ef8937ce26b7e21563c01110cec7fc22da40"
+    },
+    {
+      "file": "shared/letter-workshop.js",
+      "match": true,
+      "sha256": "f6b17593ff449b2dfa2231dadd1b6b67b726584da4e184190fe9534bb997e932",
+      "expected": "f6b17593ff449b2dfa2231dadd1b6b67b726584da4e184190fe9534bb997e932"
+    },
+    {
+      "file": "shared/family-hide-seek.js",
+      "match": true,
+      "sha256": "c26c9749fc7dcf19fbd49d9195a70017453225eb29db147937a2bc4a37ee9b9b",
+      "expected": "c26c9749fc7dcf19fbd49d9195a70017453225eb29db147937a2bc4a37ee9b9b"
+    },
+    {
+      "file": "shared/juice-pipe-lab.js",
+      "match": true,
+      "sha256": "c745357eecdf029ec75e0a8d1abbe9a2956eeff9fb6cfb418928683bceeca431",
+      "expected": "c745357eecdf029ec75e0a8d1abbe9a2956eeff9fb6cfb418928683bceeca431"
+    },
+    {
+      "file": "shared/missing-key.js",
+      "match": true,
+      "sha256": "3bb9358163ac0efbf5cff71b1c338158be00c24a8ca37cd988b11e4061dd98ec",
+      "expected": "3bb9358163ac0efbf5cff71b1c338158be00c24a8ca37cd988b11e4061dd98ec"
+    },
+    {
+      "file": "shared/scene-director.js",
+      "match": true,
+      "sha256": "b54b786e4ae7e52fa233a69006c3f67bb4743bff94e56eee56ccbe1be6d3001d",
+      "expected": "b54b786e4ae7e52fa233a69006c3f67bb4743bff94e56eee56ccbe1be6d3001d"
+    },
+    {
+      "file": "shared/unit4-story.js",
+      "match": true,
+      "sha256": "403f854e00cc3e2e0f8e1077647e27ddc30d0f73ed3ee9ca63063d543b721729",
+      "expected": "403f854e00cc3e2e0f8e1077647e27ddc30d0f73ed3ee9ca63063d543b721729"
+    },
+    {
+      "file": "assets/shared-emotes/CREDITS.md",
+      "match": true,
+      "sha256": "4873b78dedf39457fb645edbd6a1db6f0a077a5ac1c05752de7de4e685e4b5c7",
+      "expected": "4873b78dedf39457fb645edbd6a1db6f0a077a5ac1c05752de7de4e685e4b5c7"
+    },
+    {
+      "file": "assets/shared-emotes/catalog.html",
+      "match": true,
+      "sha256": "2ec33d90de643f59c708c939fc7735d303474f84ec395f24984b251ac11f984c",
+      "expected": "2ec33d90de643f59c708c939fc7735d303474f84ec395f24984b251ac11f984c"
+    },
+    {
+      "file": "assets/shared-emotes/correct/contact.wav",
+      "match": true,
+      "sha256": "a112ec09d0dcda2c312a31fee9784ae1e66ed6573a4290de2146eab95a411789",
+      "expected": "a112ec09d0dcda2c312a31fee9784ae1e66ed6573a4290de2146eab95a411789"
+    },
+    {
+      "file": "assets/shared-emotes/correct/emote.gif",
+      "match": true,
+      "sha256": "6d655ce4524aacded4257aaf4195c35ff7482e90f313c479c339192518c3d26f",
+      "expected": "6d655ce4524aacded4257aaf4195c35ff7482e90f313c479c339192518c3d26f"
+    },
+    {
+      "file": "assets/shared-emotes/correct/final.webp",
+      "match": true,
+      "sha256": "070d7cceddea3ec09cd4b0c15a31d5fee5920e2b79c72f44b3c140b54c2c443f",
+      "expected": "070d7cceddea3ec09cd4b0c15a31d5fee5920e2b79c72f44b3c140b54c2c443f"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-0.png",
+      "match": true,
+      "sha256": "57b3dbbcf78563a5b7f9c85603deea304a5b941109c09c7eb25c9b4fcf2bae03",
+      "expected": "57b3dbbcf78563a5b7f9c85603deea304a5b941109c09c7eb25c9b4fcf2bae03"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-1.png",
+      "match": true,
+      "sha256": "064c4ef2f9ef9162cb45ab35122d9007b9aa0e964cdc2be2ca21c73d79a754e8",
+      "expected": "064c4ef2f9ef9162cb45ab35122d9007b9aa0e964cdc2be2ca21c73d79a754e8"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-2.png",
+      "match": true,
+      "sha256": "52a6427fb7c303d6f9dbdb56249a95b16efa5798797ee8e7a8b7909d6be4b49c",
+      "expected": "52a6427fb7c303d6f9dbdb56249a95b16efa5798797ee8e7a8b7909d6be4b49c"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-3.png",
+      "match": true,
+      "sha256": "d8be324d9438ee1fb72ac6df2e9d5d0b48f5700fdafca8ffffe8e9f36e89f237",
+      "expected": "d8be324d9438ee1fb72ac6df2e9d5d0b48f5700fdafca8ffffe8e9f36e89f237"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-4.png",
+      "match": true,
+      "sha256": "b5547ffb7696c44bdb3d4f9ab9811d393236fc15dd808c99dbaf892ec88cfacc",
+      "expected": "b5547ffb7696c44bdb3d4f9ab9811d393236fc15dd808c99dbaf892ec88cfacc"
+    },
+    {
+      "file": "assets/shared-emotes/correct/frame-5.png",
+      "match": true,
+      "sha256": "4375147a75951aed582c55f555dcd644353d53fa83a2b68661995edf08e483ab",
+      "expected": "4375147a75951aed582c55f555dcd644353d53fa83a2b68661995edf08e483ab"
+    },
+    {
+      "file": "assets/shared-emotes/correct/idle.webp",
+      "match": true,
+      "sha256": "c1d4f19b3a2d480623ea2c81f55b4a47299695e16865f78cd878295a2383b754",
+      "expected": "c1d4f19b3a2d480623ea2c81f55b4a47299695e16865f78cd878295a2383b754"
+    },
+    {
+      "file": "assets/shared-emotes/emotes.js",
+      "match": true,
+      "sha256": "f141384a3db4237b67b235114de01980eb55aef0dfa1f0d320f59ada6df1c9c5",
+      "expected": "f141384a3db4237b67b235114de01980eb55aef0dfa1f0d320f59ada6df1c9c5"
+    },
+    {
+      "file": "assets/shared-emotes/manifest.json",
+      "match": true,
+      "sha256": "189290645d8f0d0a66c101666fdb3f6e37d1d89c1e40bbc4e49baa5e253833df",
+      "expected": "189290645d8f0d0a66c101666fdb3f6e37d1d89c1e40bbc4e49baa5e253833df"
+    },
+    {
+      "file": "assets/shared-emotes/prompts.json",
+      "match": true,
+      "sha256": "fa73f718acdb6938e6afccea9c4058cc4b6d5f92787b54dfd830815baec1ab36",
+      "expected": "fa73f718acdb6938e6afccea9c4058cc4b6d5f92787b54dfd830815baec1ab36"
+    },
+    {
+      "file": "assets/shared-emotes/retry/contact.wav",
+      "match": true,
+      "sha256": "63b2b167757e5b44c9a49dac93fa3e3fb93857cd4644b0ad55b5c9262fb5ddb1",
+      "expected": "63b2b167757e5b44c9a49dac93fa3e3fb93857cd4644b0ad55b5c9262fb5ddb1"
+    },
+    {
+      "file": "assets/shared-emotes/retry/emote.gif",
+      "match": true,
+      "sha256": "b1a8999f665b08c37a8da270a5fb94d0ce81b3f2891122d962d03345a17dae55",
+      "expected": "b1a8999f665b08c37a8da270a5fb94d0ce81b3f2891122d962d03345a17dae55"
+    },
+    {
+      "file": "assets/shared-emotes/retry/final.webp",
+      "match": true,
+      "sha256": "380812dfcf23419189f5d309f99ca94fcacb1f1bd3c68df3ea9ac9f716a392da",
+      "expected": "380812dfcf23419189f5d309f99ca94fcacb1f1bd3c68df3ea9ac9f716a392da"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-0.png",
+      "match": true,
+      "sha256": "4529f329a9be7a264614ae86137d60ca4f067193aa46a5212184997903b4c2f9",
+      "expected": "4529f329a9be7a264614ae86137d60ca4f067193aa46a5212184997903b4c2f9"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-1.png",
+      "match": true,
+      "sha256": "78a7ba78abc6c3615e0c431c6d480c2f3f666a88f67c64dfd29ab292166527e5",
+      "expected": "78a7ba78abc6c3615e0c431c6d480c2f3f666a88f67c64dfd29ab292166527e5"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-2.png",
+      "match": true,
+      "sha256": "a4fea9b07a03b274f1a23635932a041c221086cd0bd9df96887d1cdd0f167426",
+      "expected": "a4fea9b07a03b274f1a23635932a041c221086cd0bd9df96887d1cdd0f167426"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-3.png",
+      "match": true,
+      "sha256": "22e084800fd14dd591b9e401a7e1f75ec38d5f53f5908c527ab7c3f6b963d7be",
+      "expected": "22e084800fd14dd591b9e401a7e1f75ec38d5f53f5908c527ab7c3f6b963d7be"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-4.png",
+      "match": true,
+      "sha256": "3586af88bcff56adcc4657eca06710467d85813a1b0869962674eaec34747e13",
+      "expected": "3586af88bcff56adcc4657eca06710467d85813a1b0869962674eaec34747e13"
+    },
+    {
+      "file": "assets/shared-emotes/retry/frame-5.png",
+      "match": true,
+      "sha256": "53cf8b341a1f9a89d675eb924724d0f47c241c5347a2338a745c4a528e8b8a5b",
+      "expected": "53cf8b341a1f9a89d675eb924724d0f47c241c5347a2338a745c4a528e8b8a5b"
+    },
+    {
+      "file": "assets/shared-emotes/retry/idle.webp",
+      "match": true,
+      "sha256": "f2a49a3fd1ad28423d7922cb80dd6af8c464a43e3ca0f62324b4cc4c470cc489",
+      "expected": "f2a49a3fd1ad28423d7922cb80dd6af8c464a43e3ca0f62324b4cc4c470cc489"
+    }
+  ],
+  "limits": "Exact bytes only; native gameplay is recorded separately."
+}
