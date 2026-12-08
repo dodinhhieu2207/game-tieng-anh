@@ -45,3 +45,6 @@ The reference platform can attach any question set to its vegetable reward. This
 Use the already-approved Phaser + HTML stack if this existing game is upgraded; do not reopen the stack selection or import another engine just to claim inspiration. New motion should use the approved full-pose GIF/atlas convention, with visible causal contact. Actual transformed outcomes need assets/states for their distinct results; backgrounds alone cannot provide that variation.
 
 Status: hands-on reference/comparison completed; findings recorded. No runtime redesign or semantic pose fix is implemented in this review turn. Technical release PASS from earlier reports does not certify this experience against the user's interaction standard.
+
+
+Follow-up: after this review, the user asked whether the repair was done. The bounded Picnic interaction repair is now implemented and publicly verified at runtime commit dede92f. See PLAN.md / Picnic repair public gate and the public interaction regression report. The earlier no-implementation status above describes the review checkpoint, not the final repair state.

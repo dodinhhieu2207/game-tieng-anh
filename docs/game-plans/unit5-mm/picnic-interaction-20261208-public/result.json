@@ -1,0 +1,86 @@
+{
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "status": "PASS",
+  "rounds": [
+    {
+      "role": "man",
+      "candidate": "mango",
+      "answer": "yes",
+      "delivered": "mango",
+      "pose": "eat"
+    },
+    {
+      "role": "ben",
+      "candidate": "plane",
+      "answer": "no",
+      "delivered": "robot",
+      "pose": "ben-happy"
+    },
+    {
+      "role": "mia",
+      "candidate": "mango",
+      "answer": "no",
+      "delivered": "plane",
+      "pose": "mia-happy"
+    },
+    {
+      "role": "man",
+      "candidate": "mango",
+      "answer": "yes",
+      "delivered": "mango",
+      "pose": "eat"
+    },
+    {
+      "role": "man",
+      "candidate": "robot",
+      "answer": "no",
+      "delivered": "mango",
+      "pose": "eat"
+    },
+    {
+      "role": "ben",
+      "candidate": "robot",
+      "answer": "yes",
+      "delivered": "robot",
+      "pose": "ben-happy"
+    }
+  ],
+  "widths": [
+    {
+      "width": 320,
+      "overflow": false,
+      "badTargets": 0,
+      "keyboardSend": true
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "badTargets": 0,
+      "keyboardSend": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "badTargets": 0,
+      "keyboardSend": true
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "badTargets": 0,
+      "keyboardSend": true
+    },
+    {
+      "width": 1366,
+      "overflow": false,
+      "badTargets": 0,
+      "keyboardSend": true
+    }
+  ],
+  "checks": [
+    "six native deliveries; both polarities require object selection and learner send; real word audio, sad-to-happy pose, visible collection and original speech truth",
+    "word audio failure cannot send/score; retry recovers; interruption clears unsent cart without awarding a result"
+  ],
+  "errors": [],
+  "missing": []
+}

@@ -1,6 +1,6 @@
 # Unit 5 Lesson 3 — Mm Mango Adventure
 
-Status: gameplay released and M name/sound same-Higgs voice repair publicly verified, 2026-12-03. User approved the four-part proposal. Stack delegated/selected: existing vendored Phaser3 scene/sprite/tween/input, HTML learning text/semantic controls, registered original GIF/atlas poses; no new engine import. Frontend publication remains existing GitHub origin/main/Pages. Approved roles preserved.
+Status: Picnic interaction repair publicly verified2026-12-08; existing four-game release and same-Higgs M voice pair preserved. User approved the four-part proposal. Stack delegated/selected: existing vendored Phaser3 scene/sprite/tween/input, HTML learning text/semantic controls, registered original GIF/atlas poses; no new engine import. Frontend publication remains existing GitHub origin/main/Pages. Approved roles preserved.
 
 ## Games and state flow
 
@@ -102,3 +102,14 @@ Assets/font/voice: reuse the approved Picnic kit, word pictures, full-pose GIF a
 Checks: asset audit PASS226 hashes /9 registered motions /33 Higgs clips; no approved media changed. New tests/unit5-mm-picnic-interaction.cjs exercises six real audio/Phaser rounds, sad pose, wrong answer/item feedback, both polarities, manual send/no automatic score, reversible selection, visible keepsakes, post-delivery speech truth, five widths, reduced motion, keyboard, file failure/retry and pause. Existing native game/picnic regressions are updated to require the new manual send. One initial QA attempt completed six rounds but its same-URL navigation left the completed view open; that harness issue was corrected with unique visit URLs. Final local/public gate evidence to be recorded below. Browser manual review already verified Mia sad → wrong Yes → correct No → choose plane → send → happy with visible plane in basket. Later layer/travel refinements require final public review.
 
 Local interaction regression PASS: all six real deliveries, both original Yes/No polarities, existing sad/happy source frames, visible collection, five widths320/390/768/1024/1366, keyboard/reduced motion and word-failure/retry/pause gates. result.json under picnic-interaction-20261208 records the run. The final basket/travel refinement was loaded by the five-width reopens; final exact public six-round replay remains mandatory before delivery. No child learning outcomes measured.
+
+
+## Picnic repair public gate — PASS, 2026-12-08
+
+Runtime commit dede92f, Pages deployment47954883723 completed successfully. Exact committed index.html, unit5-mm.js and unit5-mm.css bytes match public files (picnic-interaction-public-files.json). All approved media remained unchanged and passed226-file audit.
+
+Final public native regression PASS: six full real-audio/Phaser rounds (three Yes/three No), all three recipients, original decisions preserved, registered sad-to-happy frame mapping, both answer branches waiting for object choice and Send, no score while waiting, reversible selection, localized wrong-choice cue, delivered toy depth/collection and correct new post-delivery speech target. Five public widths320/390/768/1024/1366 passed no horizontal overflow and48px minimum actionable heights, keyboard Send and reduced-motion flow. Word audio failure prevents sending/scoring, retry recovers; interruption cancels voice and unsent round without a result. No page errors/missing resources. See picnic-interaction-20261208-public/result.json and native video/screens beside it.
+
+Separate mobile390 native touch PASS: a real touchscreen tap on the Phaser cart (not HTML fallback) starts and completes exactly one delivery; picnic-touch-public.json. CUA hands-on public review also played correct No → choose robot → direct canvas cart tap → visible robot in a foreground-layered basket beside Ben → happy ending; the empty cart travels back out. Public Mia and man receiving/eat results visually inspected as well. User-facing public tab reset to ready intro; existing59-star record unchanged.
+
+This is a bounded interaction repair informed by the observed Academoo loop, not a claim to reproduce every Academoo game or complete an all-lesson redesign. Classroom learning effectiveness, independent pronunciation judgment and child ASR accuracy remain unmeasured; AI service and its scoring rules were not changed or re-certified by these UI tests.
