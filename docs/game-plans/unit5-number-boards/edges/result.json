@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8765/",
+  "checks": [
+    "real390px native touchscreen drag to correct slot; no stranded ghost",
+    "muting pauses actual Higgs audio and preserves only completed slot; native unmute/resume",
+    "pause/resume after resolved board cannot duplicate its result",
+    "reduced motion retains voice and removes glyph translation"
+  ],
+  "errors": []
+}

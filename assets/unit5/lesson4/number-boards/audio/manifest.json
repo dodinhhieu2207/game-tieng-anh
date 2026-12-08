@@ -1,0 +1,77 @@
+{
+  "clips": {
+    "numbers/ten": {
+      "text": "Ten.",
+      "src": "assets/unit5/lesson4/number-boards/audio/numbers/ten.mp3",
+      "duration": 0.807,
+      "sha256": "521065ce02a53f784ed6443b160de0ab98af58a2de4e3c979fc5ca35c3254e2a",
+      "qaTranscript": "10",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Ten",
+          "start": 0.0,
+          "end": 0.32
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19710,
+      "speechStart": 0.04,
+      "speechEnd": 0.56,
+      "speechTimingMethod": "Measured 10ms RMS voiced extent; one isolated number, used only for the one-shot visual cue, not scoring"
+    },
+    "numbers/eleven": {
+      "text": "Eleven.",
+      "src": "assets/unit5/lesson4/number-boards/audio/numbers/eleven.mp3",
+      "duration": 0.943,
+      "sha256": "478eb7e6f04c8e0a4eeed424e1ce877cfbdc20d7b8aed6ca11a4f49d39f84295",
+      "qaTranscript": "11.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Eleven",
+          "start": 0.0,
+          "end": 0.1
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19723,
+      "speechStart": 0.04,
+      "speechEnd": 0.71,
+      "speechTimingMethod": "Measured 10ms RMS voiced extent; one isolated number, used only for the one-shot visual cue, not scoring"
+    },
+    "numbers/twelve": {
+      "text": "Twelve.",
+      "src": "assets/unit5/lesson4/number-boards/audio/numbers/twelve.mp3",
+      "duration": 0.91,
+      "sha256": "9e17ed94683ba46db0c549808aad264c6e885c1d5f8c51dc4d8a4c5d697d1af7",
+      "qaTranscript": "12",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Twelve",
+          "start": 0.0,
+          "end": 0.06
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19736,
+      "speechStart": 0.04,
+      "speechEnd": 0.59,
+      "speechTimingMethod": "Measured 10ms RMS voiced extent; one isolated number, used only for the one-shot visual cue, not scoring"
+    }
+  },
+  "version": "20261208-boards1",
+  "engine": "Higgs Audio V3 local cached weights",
+  "voice": "Approved Unit 3 Belinda reference; original pitch, no pitch shift",
+  "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+  "humanReviewed": false,
+  "limits": "Automated transcript and alignment QA only. Listening approval and child outcomes are not measured.",
+  "scope": "New whole isolated ten, eleven and twelve recordings; native ended gates hearing, measured speech onset triggers one visual bounce/soft flash."
+}

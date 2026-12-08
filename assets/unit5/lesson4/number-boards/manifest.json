@@ -1,0 +1,202 @@
+{
+  "version": "20261208-boards1",
+  "assets": [
+    {
+      "file": "audio/clips.js",
+      "bytes": 2316,
+      "sha256": "e7d42bb9e49aa483910c2b3851aee5fa63002a7723d752772e6671533c5b5c22"
+    },
+    {
+      "file": "audio/numbers/eleven.mp3",
+      "bytes": 12140,
+      "sha256": "478eb7e6f04c8e0a4eeed424e1ce877cfbdc20d7b8aed6ca11a4f49d39f84295"
+    },
+    {
+      "file": "audio/numbers/ten.mp3",
+      "bytes": 10412,
+      "sha256": "521065ce02a53f784ed6443b160de0ab98af58a2de4e3c979fc5ca35c3254e2a"
+    },
+    {
+      "file": "audio/numbers/twelve.mp3",
+      "bytes": 11564,
+      "sha256": "9e17ed94683ba46db0c549808aad264c6e885c1d5f8c51dc4d8a4c5d697d1af7"
+    },
+    {
+      "file": "audio/raw/numbers-eleven.wav",
+      "bytes": 46124,
+      "sha256": "277d4a7b285c8562c54fdf916b8f4bfffd85e8db60949dd5055503b555c5a970"
+    },
+    {
+      "file": "audio/raw/numbers-ten.wav",
+      "bytes": 40364,
+      "sha256": "53f0ccef7bc2024fc6892d80b3f6a5da897f0c48802273318719df7ba623790c"
+    },
+    {
+      "file": "audio/raw/numbers-twelve.wav",
+      "bytes": 46124,
+      "sha256": "1c53e8f6370f779e376ed29c580064887b1830e2850341d6c71c29307c2fc741"
+    },
+    {
+      "file": "catalog.html",
+      "bytes": 4934,
+      "sha256": "836ff1b0a17a742a7ae205bcb85082b6d0f2063f3b4d95a21b1e27de1664c8e0"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 2322,
+      "sha256": "97fd01dfb535f054f5fe2fca5264ae818cf230823bbd1cc6bb5da174c2bd3bf9"
+    },
+    {
+      "file": "glyphs/10-numeral-glow.png",
+      "bytes": 5506,
+      "sha256": "6d3d0ee36ae6fd90a7b52a55e0bca4a3227f18d59984bfcf02e1d85cd3edd0c9"
+    },
+    {
+      "file": "glyphs/10-numeral.png",
+      "bytes": 3931,
+      "sha256": "5e7f3ab23819045f842b43747121da405914bb95e7882b5f246df43a6b1a304e"
+    },
+    {
+      "file": "glyphs/10-word-glow.png",
+      "bytes": 4647,
+      "sha256": "e6e603e3c87dfb0d4a0eb685efd94d9e7ab80c17c7120b1004ce0f1ca97b514e"
+    },
+    {
+      "file": "glyphs/10-word.png",
+      "bytes": 3254,
+      "sha256": "0b1bb5751131da2131ea66bbe078cebd29581d39c4041d1738be82cab6f94cbe"
+    },
+    {
+      "file": "glyphs/11-numeral-glow.png",
+      "bytes": 1559,
+      "sha256": "7933bf037e66e8e2f3260e7a81283258e582e271ec070bca6fe393a55dcdfe36"
+    },
+    {
+      "file": "glyphs/11-numeral.png",
+      "bytes": 1034,
+      "sha256": "e90fb9ee282b3602aa0a151c9df0f2ed8db863ffc99188e6524a838afe1c4541"
+    },
+    {
+      "file": "glyphs/11-word-glow.png",
+      "bytes": 6592,
+      "sha256": "ed1de00e2e5bc7bd5946a9b05748f664bf050425e96f5dcd9037571ef233ad59"
+    },
+    {
+      "file": "glyphs/11-word.png",
+      "bytes": 4900,
+      "sha256": "71bdfe8f35911f0b29a0e1a8a2d7be97646fa221cc732de88d621590b6236239"
+    },
+    {
+      "file": "glyphs/12-numeral-glow.png",
+      "bytes": 4542,
+      "sha256": "d475560d5399efc879e9cc5be74685c00707dfb60f16bcfe4152454b10fe24a9"
+    },
+    {
+      "file": "glyphs/12-numeral.png",
+      "bytes": 3339,
+      "sha256": "cfbe7576196f1cc42bad0948522040fb30aac7b4a59ddb84e646602503901af1"
+    },
+    {
+      "file": "glyphs/12-word-glow.png",
+      "bytes": 7617,
+      "sha256": "f01b767b69bcfb1ee91708cec9a69359c3b0fc5bc9aa2f866e7f233dccfa4f5d"
+    },
+    {
+      "file": "glyphs/12-word.png",
+      "bytes": 5778,
+      "sha256": "762a2ea3ac35bd61aac3060320ac0ffe633f865d86bc82cbc753587a1ca8af2d"
+    },
+    {
+      "file": "match/cover.webp",
+      "bytes": 19022,
+      "sha256": "092b0f9f8e2a7529b97d261438c5fa9e59924c9ad64cc21286ef742105fc838b"
+    },
+    {
+      "file": "match/surface.webp",
+      "bytes": 43900,
+      "sha256": "91b1a8d4f3245fa30f1ae06e999a35667c189a243370cefa51e6ae3fcb14abe0"
+    },
+    {
+      "file": "missing/cover.webp",
+      "bytes": 30540,
+      "sha256": "df289f30e55560863a6ccf7a0b7a8846fb63d925ee4f283cfc9294ce8030de2a"
+    },
+    {
+      "file": "missing/surface.webp",
+      "bytes": 61378,
+      "sha256": "631be7fc25f303793fb248158fe04384d2de7f03529f9de2103924049c636b66"
+    },
+    {
+      "file": "motion/frame-0.png",
+      "bytes": 1352,
+      "sha256": "b55c5d5990884ac60db6dd2bed7b59e6f6b2bb347b190da87b7fbdd2f1295f89"
+    },
+    {
+      "file": "motion/frame-1.png",
+      "bytes": 1613,
+      "sha256": "7d52a4d76689c79dad861f36ddee9395ecac2a6f600f49d9366ac56d7ec349f7"
+    },
+    {
+      "file": "motion/frame-2.png",
+      "bytes": 1613,
+      "sha256": "b7a756d87c1c0c2d07122dfa541e189c48e2a567482731ecf8aa55e8460652cc"
+    },
+    {
+      "file": "motion/frame-3.png",
+      "bytes": 1613,
+      "sha256": "cbbea29b25831ad861dfda896bf00d26a66198228c50d115a277a9695bf47a0e"
+    },
+    {
+      "file": "motion/frame-4.png",
+      "bytes": 1613,
+      "sha256": "2ad532167a8cbf9963719b6ef579f452518f884e839a36b6e3c78ad3d762f411"
+    },
+    {
+      "file": "motion/frame-5.png",
+      "bytes": 1352,
+      "sha256": "b55c5d5990884ac60db6dd2bed7b59e6f6b2bb347b190da87b7fbdd2f1295f89"
+    },
+    {
+      "file": "motion/frame-6.png",
+      "bytes": 1352,
+      "sha256": "f2f86e1011c9ff69430353c37e8a945c927c35f8490e4c2a8fe90852aff0b5c2"
+    },
+    {
+      "file": "motion/frame-7.png",
+      "bytes": 1352,
+      "sha256": "b55c5d5990884ac60db6dd2bed7b59e6f6b2bb347b190da87b7fbdd2f1295f89"
+    },
+    {
+      "file": "motion/read-once.gif",
+      "bytes": 14513,
+      "sha256": "a98c9d522b745d5267a7a1706d4d6a9180fbd456d98cbd46d002519297f45fb5"
+    },
+    {
+      "file": "motion/timing.json",
+      "bytes": 516,
+      "sha256": "9eb51e0eb5f53e70fda072ef39b54ee289e2336d73ff5077824dbc06f3f49657"
+    },
+    {
+      "file": "prompts.json",
+      "bytes": 1295,
+      "sha256": "01b0ff95b4590d6f3a03838e881eea0363344962b07179cef4bf4e8ce174aa10"
+    },
+    {
+      "file": "sources/match-generated.png",
+      "bytes": 1729548,
+      "sha256": "966883c44dac8722a210258cccce3920362f5cca6a6f5d609611f356659f2a2f"
+    },
+    {
+      "file": "sources/missing-generated.png",
+      "bytes": 1532207,
+      "sha256": "9197e656163aadbdee5437bca64ea4756d9ca351f2e736591872342f0070353e"
+    }
+  ],
+  "sources": {
+    "match": "exec-ce759736-f620-4541-84bc-15b7f8721fe8.png",
+    "missing": "exec-bdf34c93-3d2f-47d1-8269-91c72f6a45d9.png"
+  },
+  "font": "assets/fonts/Outfit-ExtraBold.ttf",
+  "fontSha256": "27147c0353ecafbb8e69fe02da56680f7d12bdc2764c8346012ec031374036d6",
+  "scope": "Two quiet original surfaces, covers, equal visual glyph assets, one-shot registered read motion; no borrowed site assets."
+}

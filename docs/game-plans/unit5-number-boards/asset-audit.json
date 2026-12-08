@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "hashedAssets": 38,
+  "kits": 2,
+  "glyphStates": 12,
+  "registeredCueFrames": 8,
+  "durationMs": 480,
+  "looping": false,
+  "newWholeHiggsTakes": 3,
+  "referenceMatchesApproved": true,
+  "speechOnset": "actual measured10ms RMS in each recorded clip",
+  "limits": "Technical checks only; no independent human pronunciation acceptance or measured child learning effect."
+}

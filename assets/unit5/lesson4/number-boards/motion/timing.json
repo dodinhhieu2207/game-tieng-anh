@@ -1,0 +1,32 @@
+{
+  "frames": 8,
+  "durationsMs": [
+    50,
+    60,
+    70,
+    60,
+    70,
+    60,
+    50,
+    60
+  ],
+  "offsetsY": [
+    0,
+    -6,
+    -16,
+    -18,
+    -11,
+    0,
+    2,
+    0
+  ],
+  "durationMs": 480,
+  "trigger": "native audio currentTime >= measured speechStart, once per playback",
+  "peakFlashFrame": 3,
+  "anchor": [
+    310,
+    160
+  ],
+  "repeat": false,
+  "runtime": "Web Animations of exact glyph PNG, same bounce path; reduced motion uses brief color emphasis only"
+}

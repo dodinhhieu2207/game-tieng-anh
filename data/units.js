@@ -81,8 +81,10 @@
     ]},
     4:{title:'Numbers 11–12',background:'assets/unit5/lesson4/present/scene.webp',description:'Meet eleven and twelve. Unlock surprises and pack the right number.',status:'available',cardImage:'assets/unit5/lesson4/present/cover.webp',cardAspect:'2 / 1',selectorLabel:'Numbers',targetLanguage:['11 · eleven','12 · twelve','There are eleven mangoes.','There are twelve mangoes.'],activities:[
      activity('meet-eleven-twelve','u5numbersmeet',{title:'Meet Eleven & Twelve',coverImage:'assets/unit5/lesson4/present/cover.webp',icon:'flashcards'}),
-     activity('mystery-crates','u5mysterycrates',{title:'Mystery Crates',coverImage:'assets/unit5/lesson4/mystery/cover.webp',icon:'play'}),
-     activity('pack-it-right','u5packitright',{title:'Pack It Right',coverImage:'assets/unit5/lesson4/pack/cover.webp',icon:'play',final:true})
+     activity('mystery-crates','u5mysterycrates',{title:'Mystery Crates',coverImage:'assets/unit5/lesson4/mystery/cover.webp',icon:'matching'}),
+     activity('pack-it-right','u5packitright',{title:'Pack It Right',coverImage:'assets/unit5/lesson4/pack/cover.webp',icon:'matching'}),
+     activity('number-match','u5numbermatch',{title:'Number Match',coverImage:'assets/unit5/lesson4/number-boards/match/cover.webp',icon:'matching'}),
+     activity('missing-number','u5numbermissing',{title:'Missing Number',coverImage:'assets/unit5/lesson4/number-boards/missing/cover.webp',icon:'matching',final:true})
     ]}
    }).map(l=>l.id<=4?l:{...l,locked:true})}
   ],
