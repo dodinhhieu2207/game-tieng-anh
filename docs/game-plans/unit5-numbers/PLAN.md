@@ -18,7 +18,7 @@ Ink#173f65, jade#298d87, mango#ffc64a, coral#ed8866, ivory#fff9e7. Nunito contro
 
 ## Audio / motion
 
-New finite scripts: Eleven/Twelve; There are eleven/twelve mangoes/robots/planes; How many?; Let's count together; Listen and choose; Open the crate; Pack eleven/twelve mangoes. Same cached Belinda reference, original pitch, loudnorm. Reuse licensed finite SFX for latch, tile contact, wood close, confirmation; no random stretched speech. All timings from actual files/pose contact events. Same pose canvas and foot/base anchor for idle/GIF/atlas/final. Crate stays opaque while locked; quantity is not drawn before opening. Reducing motion never bypasses answer/count/packing gates.
+New finite scripts: Eleven/Twelve; There are eleven/twelve mangoes/robots/planes; How many?; Let's count together; Listen and choose; Open the crate; Pack eleven/twelve mangoes. Same cached Belinda reference, original pitch, loudnorm. Use five original seeded procedural SFX for latch, tile contact, wood close and confirmation; no random stretched speech. All timings from actual files/pose contact events. Same pose canvas and foot/base anchor for idle/GIF/atlas/final. Crate stays opaque while locked; quantity is not drawn before opening. Reducing motion never bypasses answer/count/packing gates.
 
 ## Checkpoints
 
@@ -28,7 +28,7 @@ New finite scripts: Eleven/Twelve; There are eleven/twelve mangoes/robots/planes
 - [x] One playable presentation/crate verified at native speed.
 - [x] Pack activity and all three complete progress flows.
 - [x] Native audio, retry/error, cancellation, touch/keyboard, reduced motion and five widths.
-- [ ] Scoped publication and exact public files/native replay.
+- [x] Scoped publication and exact public files/native replay.
 
 No child learning efficacy, independent phonetic certification or speech AI performance is inferred from these implementation gates.
 
@@ -52,3 +52,12 @@ Final local gates PASS: two complete introductions, count11, six balanced myster
 
 
 First public attempt: Pages deployment47967773609 succeeded; all89 runtime/media byte checks matched ad9edd8. All three native game flows, fifteen route/width cases, short-desktop dock and public mobile error/touch/glow/cleanup gates passed. The suite failed only when the standalone catalogue resolved four parent paths and escaped the GitHub project subdirectory. Changed its project-root links from four parents to three; the two-parent font link was already correct. Raw first result retained at public-first/result.json. Final public retest follows this targeted catalogue fix; runtime/gameplay JS/CSS/index/data remain unchanged from ad9edd8.
+
+
+## Final public release verification
+
+Runtime/art/audio published in ad9edd8; standalone catalogue project-root links fixed in c7526b1429efe11ce91dcac111917342377c438f. GitHub Pages deployment47998590732 completed successfully for c7526b1. Public integrity check: all89 runtime/media files match that commit byte for byte. Final public native replay PASS: two number introductions and count11; six balanced mystery rounds, wrong-choice retry, manual latch/open/surprise and two grounded Yes/No bonuses; four balanced packing rounds with reversible edits and explicit check/seal/send. All fifteen route/viewport cases320/390/768/1024/1366, reduced motion and1366x768 action-dock visibility PASS, with zero page errors or missing responses. See public/result.json and public-files.json.
+
+Focused standalone catalogue public check PASS: every preview decoded, all14 voice buttons/four replayable GIFs present, actual number and full-sentence native playback completed, play links stay within /game-tieng-anh/, no missing responses/page errors; see catalog-public.json. Separate edges-public/result.json PASS covers real390px touchscreen actions, audio error/retry, currentTime word glow, music recovery, pause scoring safety, parcel contact anchor and original-owner cleanup on SPA Back. These are technical/playability observations, not independent voice approval or measured child-learning outcomes.
+
+Public delivery: https://dodinhhieu2207.github.io/game-tieng-anh/index.html?release=c7526b1-numberfair#/unit/5/lesson/4?mode=practice . Asset/GIF/audio catalogue: https://dodinhhieu2207.github.io/game-tieng-anh/assets/unit5/lesson4/catalog.html . No changes to AI speech scoring. Prior dirty Unit4/index bench work remains outside the scoped release.
