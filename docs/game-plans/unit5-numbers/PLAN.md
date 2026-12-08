@@ -49,3 +49,6 @@ Publication scope is only this lesson's art/audio/scripts, three new routes/keys
 
 
 Final local gates PASS: two complete introductions, count11, six balanced mystery rounds including two Yes/No bonus checks, four packing rounds, fifteen route/width cases, reduced motion, catalogue14 voices/four GIFs,1366x768 main dock visible, zero page errors/missing files. Separate native mobile390 touch/error/glow/music/owner cleanup checks PASS. Evidence native/result.json, edges/result.json, asset-audit.json and their native screenshots/videos. A later small arrow above the bonus focus disambiguates the singular object question; final exact-public replay validates that final source.
+
+
+First public attempt: Pages deployment47967773609 succeeded; all89 runtime/media byte checks matched ad9edd8. All three native game flows, fifteen route/width cases, short-desktop dock and public mobile error/touch/glow/cleanup gates passed. The suite failed only when the standalone catalogue resolved four parent paths and escaped the GitHub project subdirectory. Changed its project-root links from four parents to three; the two-parent font link was already correct. Raw first result retained at public-first/result.json. Final public retest follows this targeted catalogue fix; runtime/gameplay JS/CSS/index/data remain unchanged from ad9edd8.
