@@ -105,6 +105,7 @@
       stopMic();
       stopVoice();
       phase = 'revealed';
+      window.LearningEmotes?.play('correct',{target:root,source:'accepted-speaking-turn'});
       if (round < 4 && guests.includes(word())) root.classList.add('mk-gate-open');
       q('.mk-teacher').hidden = true;
       const sprite = new Image();
@@ -157,7 +158,7 @@
         const heard = Array.from(event.results[0], result =>
           result.transcript.toLowerCase().match(/[a-z]+/g) || []);
         if (heard.some(tokens => tokens.includes(word()))) acceptSpeech();
-        else retry('Try the word again, or ask your teacher to confirm.');
+        else { retry('Try the word again, or ask your teacher to confirm.'); window.LearningEmotes?.play('retry',{target:root,source:'recognized-word-mismatch'}); }
       };
       active.onerror = () => retry('The microphone could not hear clearly. Try again or ask your teacher.');
       active.onend = () => retry('Tap Speak to try again.');

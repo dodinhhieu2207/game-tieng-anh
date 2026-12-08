@@ -2,6 +2,7 @@
 (()=>{
  'use strict';
  const config=window.Unit3SpeechConfig||{};
+ const notify=(name,detail)=>{if(typeof document!=='undefined'&&typeof CustomEvent==='function')document.dispatchEvent(new CustomEvent(name,{detail}));};
  let current=null;
  const api=window.Unit3Speech={
   get available(){return !!(config.endpoint&&navigator.mediaDevices?.getUserMedia&&window.MediaRecorder);},
@@ -34,7 +35,7 @@
    const controller=new AbortController();
    const release=()=>{clearTimeout(recordTimer);clearTimeout(permissionTimer);clearTimeout(requestTimer);stream?.getTracks().forEach(track=>track.stop());};
    const cancel=()=>{if(!active)return;active=false;release();controller.abort();if(recorder?.state==='recording'){recorder.onstop=null;recorder.ondataavailable=null;try{recorder.stop();}catch{}}chunks=[];if(current===handle)current=null;};
-   const fail=reason=>{if(!active)return;cancel();onError(reason);};
+   const fail=reason=>{if(!active)return;cancel();onError(reason);notify('learning:answer-feedback',{kind:'error',source:'speech-capture-error'});};
    const finish=()=>{if(active&&recorder?.state==='recording'){clearTimeout(recordTimer);recorder.stop();}};
    const handle={stop:finish,cancel};current=handle;
    (async()=>{
@@ -53,10 +54,10 @@
       if(!audio.size){fail('empty-recording');return;}
       if(audio.size>1024*1024){fail('recording-too-large');return;}
       onRecording(audio);onProcessing();requestTimer=setTimeout(()=>fail('network-timeout'),Math.min(config.requestTimeoutMs||20000,30000));
-      try{const result=await api.evaluate(audio,{questionToy,displayedToy,questionType},controller.signal);if(!active)return;active=false;release();if(current===handle)current=null;onResult(result);}
+      try{const result=await api.evaluate(audio,{questionToy,displayedToy,questionType},controller.signal);if(!active)return;active=false;release();if(current===handle)current=null;onResult(result);notify('learning:answer-feedback',{kind:result.result==='CORRECT'?'correct':['INCOMPLETE','WRONG_LOGIC'].includes(result.result)?'retry':'unclear',source:'validated-speech-result'});}
       catch(e){if(active)fail(e.name==='AbortError'?'network-timeout':e.message||'network');}
      };
-     recorder.start();onStart();recordTimer=setTimeout(finish,Math.min(config.maxRecordingMs||8000,10000));
+     recorder.start();notify('learning:speech-capture-start');onStart();recordTimer=setTimeout(finish,Math.min(config.maxRecordingMs||8000,10000));
     }catch(e){fail(['NotAllowedError','SecurityError'].includes(e.name)?'permission-denied':e.name==='NotFoundError'?'no-microphone':'recording-error');}
    })();
    return handle;

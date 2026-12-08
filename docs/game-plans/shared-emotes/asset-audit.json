@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files": 26,
+  "gifs": 2,
+  "nativePoses": 12,
+  "nonlooping": true,
+  "alphaStills": true,
+  "originalContactSfx": 2,
+  "limits": "Asset/registration/finite GIF checks; native play and coverage verified separately."
+}

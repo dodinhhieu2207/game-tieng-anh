@@ -111,6 +111,7 @@
       }
       phase = 'playing';
       voice?.pause();
+      window.LearningEmotes?.play('correct',{target,source:'scene-director-accepted-prop',sound:false});
       q('[data-hear]').disabled = true;
       const from = prop.querySelector('img').getBoundingClientRect();
       let gif;

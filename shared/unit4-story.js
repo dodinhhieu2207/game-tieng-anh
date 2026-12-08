@@ -125,12 +125,14 @@
       const options = [...root.querySelectorAll('[data-story-person]')];
       options.forEach((option,i) => option.onclick = () => {
         if (i !== scene.correct) {
+          window.LearningEmotes?.play('retry',{target:option,source:'story-person-mismatch'});
           status.textContent = 'Look again and try another person.';
           return;
         }
         stopAudio();
         options.forEach(other => {if(other!==option) other.hidden=true;});
         option.dataset.found = 'true';
+        window.LearningEmotes?.play('correct',{target:option,source:'story-person-match'});
         option.setAttribute('aria-disabled','true');
         option.onclick=null;
         headline.textContent=lines[scene.person].text;

@@ -1,5 +1,16 @@
 # Quy tắc phát triển web Family and Friends – Letter Land
 
+## Shared answer emote GIF and sound standard - 2026-12-08
+
+The user explicitly requests animated correct/retry emotes with accompanying sound for all existing games and future games. Use the original shared set in assets/shared-emotes through LearningEmotes / LearningFeedback. This extends feedback in the existing games; it does not authorize rewriting their mechanics, grading, content or progress.
+
+- Every actual checked correct/wrong answer must signal its semantic result, including canvas games. Prefer LearningFeedback.play('correct'/'retry', target) when that game already uses the shared lane, or dispatch learning:answer-feedback with kind correct/retry at the authoritative result. Existing legacy correctFx/retryFx, class/SFX/foley adapters are retained for older games. Never infer correctness from generic notification text, a selected tile, a heard model, score appearance or an HTTP success.
+- The short original GIF plays once near a free corner, never over the answer/character or as a blocking modal. Correct is warm celebration; retry is curious/encouraging, never angry, crying or humiliating. Do not add unlocks, extra buttons, long celebrations, repetitive flashes or arbitrary confetti. Preserve game-specific character GIFs and the number/Higgs bounce already approved.
+- Keep native pose sheets, registered frames, alpha stills, GIF timing/contact markers, audio sources and hashes. SFX is short and soft; do not layer duplicate sounds or talk over Higgs/microphone. Use existing compatible game SFX when already paired, otherwise the original contact chime. New spoken feedback, if needed, must use the approved Higgs reference.
+- UNCLEAR, silence, failed microphone/network and provider errors are neutral technical states, never a wrong-answer emote or a success. Emotes consume existing validated results; they must never change an evaluator, grant stars or advance a round.
+- Stop pending/current emotes and sound on leave, new game, hidden, restart, mute and capture; native fullscreen placement must work. Reduced motion uses the registered still with the same semantic result. Test real native correct/retry paths across old/new game families, touch and audio interruption; report source coverage separately from individual gameplay verification.
+
+
 ## Đồng bộ giọng tên chữ và âm chữ — nhắc lại 2026-12-03
 
 - Mọi voice, bao gồm tên chữ và phoneme, phải dùng Higgs TTS với đúng reference đã duyệt của bộ bài. Không ghép clip IPA/người đọc bên ngoài vào giữa các clip Higgs, dù nguồn tham chiếu phát âm có uy tín. Nguồn ngoài chỉ dùng nghiên cứu, không được tự thay thành voice trong game.

@@ -1,0 +1,983 @@
+{
+  "status": "INVENTORY",
+  "registered": [
+    "elliejourney",
+    "spin",
+    "listen",
+    "bag",
+    "team",
+    "sentence",
+    "reveal",
+    "race",
+    "missing",
+    "match",
+    "puzzle",
+    "colour",
+    "eeintro",
+    "ffintro",
+    "ffsort",
+    "fffeed",
+    "ffpack",
+    "ffbuild",
+    "ffmatch",
+    "eefind",
+    "eetrace",
+    "fftrace",
+    "eecolour",
+    "ffcolour",
+    "numberwords",
+    "egglisten",
+    "eggcount",
+    "numberpaint",
+    "letterfly",
+    "abcflash",
+    "u3learn",
+    "u3catch",
+    "u3mystery",
+    "u3missing",
+    "u3match",
+    "u3trace",
+    "u3colour",
+    "u3buddy",
+    "u3pattern",
+    "u3detective",
+    "u3answer",
+    "u3sentence",
+    "u3decide",
+    "u3ggmeet",
+    "u3ggsound",
+    "u3ggcatch",
+    "u3ggsort",
+    "u3ggfix",
+    "u3ggtrace",
+    "u3ggfinal",
+    "u3nparade",
+    "u3ndetective",
+    "u3ngift",
+    "u3nsnap",
+    "u3nsay",
+    "u3nrelay",
+    "u3hipond",
+    "u3himine",
+    "u3storypreview",
+    "u3storyturn",
+    "u3storymix",
+    "u4storyfind",
+    "u4storyorder",
+    "u4pictureclue",
+    "u4storyrole",
+    "u4storyclues",
+    "u3storystage",
+    "u3himeet",
+    "u3toycatch",
+    "u4familymeet",
+    "u4familyfind",
+    "u4familypack",
+    "u4familyrelay",
+    "u4familylinks",
+    "u4familyalbum",
+    "u4robotworkshop",
+    "u4familytalk",
+    "u4familyrescue",
+    "u4familydialogue",
+    "u4familypuzzle",
+    "u4familyhide",
+    "u4familyswitch",
+    "u4familywrite",
+    "u4familycolour",
+    "u4magicjug",
+    "u4jellytrail",
+    "u4juiceartist",
+    "u4juicelab",
+    "u4jellyjump",
+    "u4jjrub",
+    "u4jjsounddetective",
+    "u4fireflygarden",
+    "u4familynumberlift",
+    "u4jjdeliverybelt",
+    "u4numberrepair",
+    "u4keyquest",
+    "u4klknock",
+    "u4klexpress",
+    "u4klworkshop",
+    "u4klspotlight",
+    "u4missingkey",
+    "u4shadowstage",
+    "u4scenedirector",
+    "u4letterparade",
+    "u4cloudpilot",
+    "u5feelingshouse",
+    "u5feelingscamera",
+    "u5helpinghands",
+    "u5feelingsworkshop",
+    "u5littlereporter",
+    "u5parkexplorer",
+    "u5parkchanges",
+    "u5parkstoryfix",
+    "u5parkstorymaker",
+    "u5parksentencebuilder",
+    "u5mmmeet",
+    "u5mmsurprise",
+    "u5mmmix",
+    "u5mmpicnic",
+    "u5numbersmeet",
+    "u5mysterycrates",
+    "u5packitright",
+    "u5numbermatch",
+    "u5numbermissing"
+  ],
+  "routed": [
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "spin",
+      "key": "spin",
+      "title": "Spin & Say"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "listen",
+      "key": "listen",
+      "title": "Listen & Catch"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "bag",
+      "key": "bag",
+      "title": "Mystery Bag"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "reveal",
+      "key": "reveal",
+      "title": "Magic Reveal"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "missing",
+      "key": "missing",
+      "title": "What's Missing?"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "match",
+      "key": "match",
+      "title": "Match & Connect"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "puzzle",
+      "key": "puzzle",
+      "title": "Picture Puzzle"
+    },
+    {
+      "unit": 2,
+      "lesson": 1,
+      "id": "colour",
+      "key": "colour",
+      "title": "Color Pilot"
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "id": "sentence",
+      "key": "sentence",
+      "title": "Build the Sentence"
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "id": "team",
+      "key": "team",
+      "title": "Team Challenge"
+    },
+    {
+      "unit": 2,
+      "lesson": 2,
+      "id": "race",
+      "key": "race",
+      "title": "Team Race"
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "id": "eeintro",
+      "key": "eeintro",
+      "title": "Meet Letter Ee"
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "id": "eefind",
+      "key": "eefind",
+      "title": "Find E and e"
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "id": "eetrace",
+      "key": "eetrace",
+      "title": "Trace & Hatch"
+    },
+    {
+      "unit": 2,
+      "lesson": 3,
+      "id": "eecolour",
+      "key": "eecolour",
+      "title": "Colour the Ee Garden"
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "id": "egglisten",
+      "key": "egglisten",
+      "title": "Crack and Count"
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "id": "eggcount",
+      "key": "eggcount",
+      "title": "Count the Eggs"
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "id": "numberwords",
+      "key": "numberwords",
+      "title": "Number Word Pairs"
+    },
+    {
+      "unit": 2,
+      "lesson": 4,
+      "id": "numberpaint",
+      "key": "numberpaint",
+      "title": "Colour by Number"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffintro",
+      "key": "ffintro",
+      "title": "Meet Letter Ff"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffsort",
+      "key": "ffsort",
+      "title": "Sort F and f"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "fffeed",
+      "key": "fffeed",
+      "title": "Feed the Fish"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffpack",
+      "key": "ffpack",
+      "title": "Pack the Farm"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffbuild",
+      "key": "ffbuild",
+      "title": "Build the F Words"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffmatch",
+      "key": "ffmatch",
+      "title": "Match, Drag and Say"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "fftrace",
+      "key": "fftrace",
+      "title": "Trace & Swim"
+    },
+    {
+      "unit": 2,
+      "lesson": 5,
+      "id": "ffcolour",
+      "key": "ffcolour",
+      "title": "Colour the Ff Farm"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3learn",
+      "key": "u3learn",
+      "title": "Say & Play"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3catch",
+      "key": "u3catch",
+      "title": "Listen & Catch"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3mystery",
+      "key": "u3mystery",
+      "title": "Mystery Box"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3missing",
+      "key": "u3missing",
+      "title": "What's Missing?"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3match",
+      "key": "u3match",
+      "title": "Toy Delivery"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3trace",
+      "key": "u3trace",
+      "title": "Trace the Toy"
+    },
+    {
+      "unit": 3,
+      "lesson": 1,
+      "id": "u3colour",
+      "key": "u3colour",
+      "title": "Colour the Toy"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "meet-pattern",
+      "key": "u3pattern",
+      "title": "Meet the Pattern"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "question-detective",
+      "key": "u3detective",
+      "title": "Question Detective"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "match-answer",
+      "key": "u3answer",
+      "title": "Answer Islands"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "build-sentence",
+      "key": "u3sentence",
+      "title": "Sentence Express"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "listen-decide",
+      "key": "u3decide",
+      "title": "Toy Machine"
+    },
+    {
+      "unit": 3,
+      "lesson": 2,
+      "id": "talk-to-toy-buddy",
+      "key": "u3buddy",
+      "title": "Talk to Toy Buddy"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "meet-gg",
+      "key": "u3ggmeet",
+      "title": "Learn Gg"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "sound-detective",
+      "key": "u3ggsound",
+      "title": "Sound Garden"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "catch-g",
+      "key": "u3ggcatch",
+      "title": "Find Gg"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "big-small",
+      "key": "u3ggsort",
+      "title": "Gg Maze Relay"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "fix-word",
+      "key": "u3ggfix",
+      "title": "Build & Say"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "trace-say",
+      "key": "u3ggtrace",
+      "title": "Trace & Write"
+    },
+    {
+      "unit": 3,
+      "lesson": 3,
+      "id": "final-challenge",
+      "key": "u3ggfinal",
+      "title": "My Gg Check"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "number-parade",
+      "key": "u3nparade",
+      "title": "Number Parade"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "toy-detective",
+      "key": "u3ndetective",
+      "title": "Toy Detective"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "gift-workshop",
+      "key": "u3ngift",
+      "title": "Gift Workshop"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "number-snap",
+      "key": "u3nsnap",
+      "title": "Number Snap"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "say-open",
+      "key": "u3nsay",
+      "title": "Say & Open"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "toy-relay",
+      "key": "u3nrelay",
+      "title": "Toy Town Relay"
+    },
+    {
+      "unit": 3,
+      "lesson": 4,
+      "id": "toy-catch",
+      "key": "u3toycatch",
+      "title": "Toy Catch"
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "id": "meet-hi",
+      "key": "u3himeet",
+      "title": "Learn Hh and Ii"
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "id": "letter-pond",
+      "key": "u3hipond",
+      "title": "Letter Pond"
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "id": "word-mine",
+      "key": "u3himine",
+      "title": "Word Mine"
+    },
+    {
+      "unit": 3,
+      "lesson": 5,
+      "id": "review-ai",
+      "key": "letterfly",
+      "title": "A–I Word Builder"
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "id": "story-preview",
+      "key": "u3storypreview",
+      "title": "Story Studio"
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "id": "your-turn",
+      "key": "u3storyturn",
+      "title": "Your Turn"
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "id": "story-mix-up",
+      "key": "u3storymix",
+      "title": "Story Mix-Up"
+    },
+    {
+      "unit": 3,
+      "lesson": 6,
+      "id": "story-stage",
+      "key": "u3storystage",
+      "title": "Story Stage"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-meet",
+      "key": "u4familymeet",
+      "title": "Meet the Family"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-find",
+      "key": "u4familyfind",
+      "title": "Family Finder"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-links",
+      "key": "u4familylinks",
+      "title": "Family Links"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "pack-picnic",
+      "key": "u4familypack",
+      "title": "Pack the Picnic"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-hide-seek",
+      "key": "u4familyhide",
+      "title": "Family Hide & Seek"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-switcheroo",
+      "key": "u4familyswitch",
+      "title": "Family Switcheroo"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-trace-write",
+      "key": "u4familywrite",
+      "title": "Trace & Write"
+    },
+    {
+      "unit": 4,
+      "lesson": 1,
+      "id": "family-colour-studio",
+      "key": "u4familycolour",
+      "title": "Family Colour Studio"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "family-album",
+      "key": "u4familyalbum",
+      "title": "My Family Album"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "robot-workshop",
+      "key": "u4robotworkshop",
+      "title": "Family Robot Workshop"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "family-treehouse-talk",
+      "key": "u4familytalk",
+      "title": "Family Treehouse Talk"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "family-photo-rescue",
+      "key": "u4familyrescue",
+      "title": "Family Show"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "family-dialogue",
+      "key": "u4familydialogue",
+      "title": "Family Dialogue Studio"
+    },
+    {
+      "unit": 4,
+      "lesson": 2,
+      "id": "family-sentence-puzzle",
+      "key": "u4familypuzzle",
+      "title": "Family Sentence Puzzle"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "magic-jug",
+      "key": "u4magicjug",
+      "title": "Magic Jug"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "jelly-letter-trail",
+      "key": "u4jellytrail",
+      "title": "Jelly Letter Trail"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "juice-drop-lab",
+      "key": "u4juicelab",
+      "title": "Juice Drop Lab"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "little-juice-artist",
+      "key": "u4juiceartist",
+      "title": "Little Juice Artist"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "jelly-jump",
+      "key": "u4jellyjump",
+      "title": "Jelly Jump"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "jj-sound-detective",
+      "key": "u4jjsounddetective",
+      "title": "Jj Sound Detective"
+    },
+    {
+      "unit": 4,
+      "lesson": 3,
+      "id": "jj-treasure-rub",
+      "key": "u4jjrub",
+      "title": "Jj Treasure Rub"
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "id": "firefly-garden",
+      "key": "u4fireflygarden",
+      "title": "Firefly Garden"
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "id": "family-number-lift",
+      "key": "u4familynumberlift",
+      "title": "Family Number Lift"
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "id": "jj-delivery-belt",
+      "key": "u4jjdeliverybelt",
+      "title": "Jj Delivery Belt"
+    },
+    {
+      "unit": 4,
+      "lesson": 4,
+      "id": "number-repair-lab",
+      "key": "u4numberrepair",
+      "title": "Number Repair Lab"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "cloud-pilot",
+      "key": "u4cloudpilot",
+      "title": "Cloud Pilot"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "letter-parade",
+      "key": "u4letterparade",
+      "title": "Letter Parade"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "scene-director",
+      "key": "u4scenedirector",
+      "title": "Scene Director"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "shadow-stage",
+      "key": "u4shadowstage",
+      "title": "Shadow Stage"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "missing-key",
+      "key": "u4missingkey",
+      "title": "The Missing Key"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "knock-knock",
+      "key": "u4klknock",
+      "title": "Knock, Knock!"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "key-quest",
+      "key": "u4keyquest",
+      "title": "Key Quest"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "kl-express",
+      "key": "u4klexpress",
+      "title": "Kangaroo & Lion Express"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "letter-workshop",
+      "key": "u4klworkshop",
+      "title": "Letter Workshop"
+    },
+    {
+      "unit": 4,
+      "lesson": 5,
+      "id": "mystery-spotlight",
+      "key": "u4klspotlight",
+      "title": "Mystery Spotlight"
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "id": "listen-and-find",
+      "key": "u4storyfind",
+      "title": "Listen & Find"
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "id": "picture-clue",
+      "key": "u4pictureclue",
+      "title": "Picture Clue Challenge"
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "id": "story-order",
+      "key": "u4storyorder",
+      "title": "Story Order & Tell"
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "id": "roleplay-stage",
+      "key": "u4storyrole",
+      "title": "Your Turn"
+    },
+    {
+      "unit": 4,
+      "lesson": 6,
+      "id": "story-clues",
+      "key": "u4storyclues",
+      "title": "Story Clues"
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "id": "feelings-house",
+      "key": "u5feelingshouse",
+      "title": "The Feelings House"
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "id": "feelings-camera",
+      "key": "u5feelingscamera",
+      "title": "Feelings Camera"
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "id": "helping-hands",
+      "key": "u5helpinghands",
+      "title": "Helping Hands"
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "id": "feelings-workshop",
+      "key": "u5feelingsworkshop",
+      "title": "Feelings Photo Workshop"
+    },
+    {
+      "unit": 5,
+      "lesson": 1,
+      "id": "little-reporter",
+      "key": "u5littlereporter",
+      "title": "Little Reporter"
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "id": "park-explorer",
+      "key": "u5parkexplorer",
+      "title": "Park Explorer"
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "id": "park-changes",
+      "key": "u5parkchanges",
+      "title": "Who Changed?"
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "id": "park-story-fix",
+      "key": "u5parkstoryfix",
+      "title": "Fix the Story"
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "id": "park-sentence-builder",
+      "key": "u5parksentencebuilder",
+      "title": "Sentence Builder"
+    },
+    {
+      "unit": 5,
+      "lesson": 2,
+      "id": "park-story-maker",
+      "key": "u5parkstorymaker",
+      "title": "Our Mini Story"
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "id": "meet-mm",
+      "key": "u5mmmeet",
+      "title": "Meet Mm"
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "id": "surprise-windows",
+      "key": "u5mmsurprise",
+      "title": "Surprise Windows"
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "id": "mr-mix-up",
+      "key": "u5mmmix",
+      "title": "Mr Mix-Up"
+    },
+    {
+      "unit": 5,
+      "lesson": 3,
+      "id": "picnic-helpers",
+      "key": "u5mmpicnic",
+      "title": "Picnic Helpers"
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "id": "meet-eleven-twelve",
+      "key": "u5numbersmeet",
+      "title": "Meet Eleven & Twelve"
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "id": "mystery-crates",
+      "key": "u5mysterycrates",
+      "title": "Mystery Crates"
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "id": "pack-it-right",
+      "key": "u5packitright",
+      "title": "Pack It Right"
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "id": "number-match",
+      "key": "u5numbermatch",
+      "title": "Number Match"
+    },
+    {
+      "unit": 5,
+      "lesson": 4,
+      "id": "missing-number",
+      "key": "u5numbermissing",
+      "title": "Missing Number"
+    }
+  ],
+  "letterGames": [
+    "letterfly",
+    "abcflash"
+  ],
+  "limit": "Global protocol availability and route inventory, not individual gameplay verification."
+}

@@ -1,0 +1,515 @@
+{
+  "status": "SOURCE_AUDIT",
+  "families": [
+    {
+      "file": "index.html",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/answer-islands.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/cloud-pilot.js",
+      "lanes": [
+        "inherits-ToyDelivery-shared-feedback"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/color-pilot.js",
+      "lanes": [
+        "inherits-ToyDelivery-shared-feedback"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-album.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-classroom.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-dialogue.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-hide-seek.js",
+      "lanes": [
+        "explicit-checked-result",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-lesson2-games.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-sentence-puzzle.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/family-show.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/gg-maze-relay.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/gg-workshop.js",
+      "lanes": [
+        "shared-feedback",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/hi-adventures.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/hi-intro.js",
+      "lanes": [
+        "task-completion",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/jj-adventures.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/jj-fine-motor.js",
+      "lanes": [
+        "task-completion",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/jj-sound-detective.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/juice-pipe-lab.js",
+      "lanes": [
+        "explicit-checked-result",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/key-quest.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/kl-adventures.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/letter-parade.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/letter-workshop.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "explicit-checked-letter-snap"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/magic-jug.js",
+      "lanes": [
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/missing-key.js",
+      "lanes": [
+        "explicit-checked-result",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/number-studio.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/picture-clue.js",
+      "lanes": [
+        "task-completion",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/robot-workshop.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/scene-director.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "explicit-checked-result",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/school-missions.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/school-sensory.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/sentence-express.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/shadow-stage.js",
+      "lanes": [
+        "task-completion",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/sound-garden.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/speaking-play.js",
+      "lanes": [
+        "shared-feedback",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/story-clues.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/story-games.js",
+      "lanes": [
+        "shared-feedback",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/story-reader.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "discovery-or-creative-no-invented-wrong-answer"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/story-stage.js",
+      "lanes": [
+        "shared-feedback",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/story-studio.js",
+      "lanes": [
+        "foley-or-known-sfx"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/toy-catch.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/toy-delivery.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/toy-detective.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/toy-machine.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit2-sentence-words.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit2-speaking.js",
+      "lanes": [
+        "validated-speech-or-existing-owner"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit4-family-links.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit4-family-park.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit4-numbers.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion",
+        "specific-validated-u4n-reading-state"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit4-story-speaking.js",
+      "lanes": [
+        "shared-feedback",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit4-story.js",
+      "lanes": [
+        "explicit-checked-result",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit5-feelings.js",
+      "lanes": [
+        "shared-feedback",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit5-mm.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit5-number-boards.js",
+      "lanes": [
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit5-numbers.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "semantic-states",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/unit5-park.js",
+      "lanes": [
+        "shared-feedback",
+        "foley-or-known-sfx",
+        "semantic-states",
+        "validated-speech-or-existing-owner",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    },
+    {
+      "file": "shared/word-mine.js",
+      "lanes": [
+        "foley-or-known-sfx",
+        "task-completion"
+      ],
+      "status": "SOURCE_REVIEWED"
+    }
+  ],
+  "gaps": [],
+  "limits": "Source signal inventory, not proof every individual game/answer branch was played. Native outcomes are listed separately.",
+  "utilities": [
+    {
+      "file": "shared/unit2-higgs-voice.js",
+      "role": "voice-only adapter over legacy game owners; no independent answer evaluator; legacy index correctFx/retryFx retained"
+    }
+  ]
+}

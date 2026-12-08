@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8765/",
+  "native": [
+    "Number Match actual wrong/correct placement produces one GIF and paired sound; no duplicate emote/progress or target overlap",
+    "SPA Back clears pending GIF, blob, sound and timers",
+    "legacy Unit2 Count the Eggs actual wrong/right answer reaches GIF through old correctFx/retryFx",
+    "original textbook story actual wrong/right person selection uses explicit semantics",
+    "reduced motion uses matching alpha still instead of GIF",
+    "catalogue decodes two GIFs/twelve native poses and plays two original SFX natively"
+  ],
+  "protocol": [
+    "UNCLEAR/error protocol suppresses shared retry; no mic/cloud inference claimed",
+    "real Higgs playback queues interface-only feedback until actual speech ends"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "visible": true,
+      "insideViewport": true
+    },
+    {
+      "width": 390,
+      "visible": true,
+      "insideViewport": true
+    },
+    {
+      "width": 768,
+      "visible": true,
+      "insideViewport": true
+    },
+    {
+      "width": 1024,
+      "visible": true,
+      "insideViewport": true
+    },
+    {
+      "width": 1366,
+      "visible": true,
+      "insideViewport": true
+    }
+  ],
+  "inventoryCounts": {
+    "registered": 124,
+    "routed": 121
+  },
+  "errors": [],
+  "missing": []
+}

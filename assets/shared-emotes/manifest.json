@@ -1,0 +1,192 @@
+{
+  "version": "20261208-emotes1",
+  "assets": [
+    {
+      "file": "catalog.html",
+      "sha256": "2ec33d90de643f59c708c939fc7735d303474f84ec395f24984b251ac11f984c",
+      "bytes": 3204
+    },
+    {
+      "file": "correct/contact.wav",
+      "sha256": "a112ec09d0dcda2c312a31fee9784ae1e66ed6573a4290de2146eab95a411789",
+      "bytes": 10124
+    },
+    {
+      "file": "correct/emote.gif",
+      "sha256": "6d655ce4524aacded4257aaf4195c35ff7482e90f313c479c339192518c3d26f",
+      "bytes": 82395
+    },
+    {
+      "file": "correct/final.webp",
+      "sha256": "070d7cceddea3ec09cd4b0c15a31d5fee5920e2b79c72f44b3c140b54c2c443f",
+      "bytes": 16206
+    },
+    {
+      "file": "correct/frame-0.png",
+      "sha256": "57b3dbbcf78563a5b7f9c85603deea304a5b941109c09c7eb25c9b4fcf2bae03",
+      "bytes": 285705
+    },
+    {
+      "file": "correct/frame-1.png",
+      "sha256": "064c4ef2f9ef9162cb45ab35122d9007b9aa0e964cdc2be2ca21c73d79a754e8",
+      "bytes": 281525
+    },
+    {
+      "file": "correct/frame-2.png",
+      "sha256": "52a6427fb7c303d6f9dbdb56249a95b16efa5798797ee8e7a8b7909d6be4b49c",
+      "bytes": 278931
+    },
+    {
+      "file": "correct/frame-3.png",
+      "sha256": "d8be324d9438ee1fb72ac6df2e9d5d0b48f5700fdafca8ffffe8e9f36e89f237",
+      "bytes": 278601
+    },
+    {
+      "file": "correct/frame-4.png",
+      "sha256": "b5547ffb7696c44bdb3d4f9ab9811d393236fc15dd808c99dbaf892ec88cfacc",
+      "bytes": 283262
+    },
+    {
+      "file": "correct/frame-5.png",
+      "sha256": "4375147a75951aed582c55f555dcd644353d53fa83a2b68661995edf08e483ab",
+      "bytes": 284706
+    },
+    {
+      "file": "correct/idle.webp",
+      "sha256": "c1d4f19b3a2d480623ea2c81f55b4a47299695e16865f78cd878295a2383b754",
+      "bytes": 15372
+    },
+    {
+      "file": "CREDITS.md",
+      "sha256": "4873b78dedf39457fb645edbd6a1db6f0a077a5ac1c05752de7de4e685e4b5c7",
+      "bytes": 1522
+    },
+    {
+      "file": "emotes.js",
+      "sha256": "cbfec19624e6863ae099a7ac40fb6c166f9ce326913f9699ad5412818a002e90",
+      "bytes": 849
+    },
+    {
+      "file": "prompts.json",
+      "sha256": "fa73f718acdb6938e6afccea9c4058cc4b6d5f92787b54dfd830815baec1ab36",
+      "bytes": 2400
+    },
+    {
+      "file": "retry/contact.wav",
+      "sha256": "63b2b167757e5b44c9a49dac93fa3e3fb93857cd4644b0ad55b5c9262fb5ddb1",
+      "bytes": 9164
+    },
+    {
+      "file": "retry/emote.gif",
+      "sha256": "b1a8999f665b08c37a8da270a5fb94d0ce81b3f2891122d962d03345a17dae55",
+      "bytes": 103000
+    },
+    {
+      "file": "retry/final.webp",
+      "sha256": "380812dfcf23419189f5d309f99ca94fcacb1f1bd3c68df3ea9ac9f716a392da",
+      "bytes": 15496
+    },
+    {
+      "file": "retry/frame-0.png",
+      "sha256": "4529f329a9be7a264614ae86137d60ca4f067193aa46a5212184997903b4c2f9",
+      "bytes": 304025
+    },
+    {
+      "file": "retry/frame-1.png",
+      "sha256": "78a7ba78abc6c3615e0c431c6d480c2f3f666a88f67c64dfd29ab292166527e5",
+      "bytes": 305147
+    },
+    {
+      "file": "retry/frame-2.png",
+      "sha256": "a4fea9b07a03b274f1a23635932a041c221086cd0bd9df96887d1cdd0f167426",
+      "bytes": 308868
+    },
+    {
+      "file": "retry/frame-3.png",
+      "sha256": "22e084800fd14dd591b9e401a7e1f75ec38d5f53f5908c527ab7c3f6b963d7be",
+      "bytes": 305102
+    },
+    {
+      "file": "retry/frame-4.png",
+      "sha256": "3586af88bcff56adcc4657eca06710467d85813a1b0869962674eaec34747e13",
+      "bytes": 305796
+    },
+    {
+      "file": "retry/frame-5.png",
+      "sha256": "53cf8b341a1f9a89d675eb924724d0f47c241c5347a2338a745c4a528e8b8a5b",
+      "bytes": 304451
+    },
+    {
+      "file": "retry/idle.webp",
+      "sha256": "f2a49a3fd1ad28423d7922cb80dd6af8c464a43e3ca0f62324b4cc4c470cc489",
+      "bytes": 14960
+    },
+    {
+      "file": "sources/correct.png",
+      "sha256": "06db0eb893f26ec709beecc335e6e8c2570ef50023a5435cb94618f6f8579830",
+      "bytes": 1670223
+    },
+    {
+      "file": "sources/retry.png",
+      "sha256": "4c39f04a14cd5ca08f540077136871e07cd5ecd48472201bc4710a800c157c75",
+      "bytes": 1798772
+    }
+  ],
+  "config": {
+    "correct": {
+      "gif": "assets/shared-emotes/correct/emote.gif",
+      "idle": "assets/shared-emotes/correct/idle.webp",
+      "still": "assets/shared-emotes/correct/final.webp",
+      "sound": "assets/shared-emotes/correct/contact.wav",
+      "frames": 6,
+      "frameDurations": [
+        90,
+        90,
+        140,
+        90,
+        100,
+        190
+      ],
+      "durationMs": 700,
+      "soundAtMs": 180,
+      "anchor": [
+        256,
+        285
+      ],
+      "frameSize": [
+        512,
+        512
+      ],
+      "loop": false,
+      "meaning": "correct answer or completed checked task"
+    },
+    "retry": {
+      "gif": "assets/shared-emotes/retry/emote.gif",
+      "idle": "assets/shared-emotes/retry/idle.webp",
+      "still": "assets/shared-emotes/retry/final.webp",
+      "sound": "assets/shared-emotes/retry/contact.wav",
+      "frames": 6,
+      "frameDurations": [
+        100,
+        120,
+        140,
+        120,
+        100,
+        160
+      ],
+      "durationMs": 740,
+      "soundAtMs": 100,
+      "anchor": [
+        256,
+        285
+      ],
+      "frameSize": [
+        512,
+        512
+      ],
+      "loop": false,
+      "meaning": "gentle retry for an actual answer; never microphone/network/UNCLEAR"
+    }
+  },
+  "provenance": "Original built-in imagegen full poses; original seeded procedural non-speech chimes; existing Higgs recordings untouched"
+}
