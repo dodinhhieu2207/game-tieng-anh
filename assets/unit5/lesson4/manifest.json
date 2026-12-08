@@ -1,0 +1,1131 @@
+{
+  "version": "20261208-number-fair1",
+  "config": {
+    "version": "20261208-number-fair1",
+    "modes": {
+      "present": {
+        "scene": "assets/unit5/lesson4/present/scene.webp",
+        "cover": "assets/unit5/lesson4/present/cover.webp"
+      },
+      "mystery": {
+        "scene": "assets/unit5/lesson4/mystery/scene.webp",
+        "cover": "assets/unit5/lesson4/mystery/cover.webp"
+      },
+      "pack": {
+        "scene": "assets/unit5/lesson4/pack/scene.webp",
+        "cover": "assets/unit5/lesson4/pack/cover.webp"
+      }
+    },
+    "motion": {
+      "crate": {
+        "texture": "assets/unit5/lesson4/motion/crate/atlas.png",
+        "atlas": "assets/unit5/lesson4/motion/crate/atlas.json",
+        "gif": "assets/unit5/lesson4/motion/crate/motion.gif",
+        "idle": "assets/unit5/lesson4/motion/crate/idle.webp",
+        "still": "assets/unit5/lesson4/motion/crate/final.webp",
+        "frames": 6,
+        "frameDurations": [
+          140,
+          140,
+          140,
+          160,
+          180,
+          240
+        ],
+        "durationMs": 1000,
+        "frameSize": [
+          512,
+          560
+        ],
+        "anchor": [
+          256,
+          536
+        ],
+        "sourceScope": "Original imagegen full poses; common registered body/foot origin"
+      },
+      "parcel": {
+        "texture": "assets/unit5/lesson4/motion/parcel/atlas.png",
+        "atlas": "assets/unit5/lesson4/motion/parcel/atlas.json",
+        "gif": "assets/unit5/lesson4/motion/parcel/motion.gif",
+        "idle": "assets/unit5/lesson4/motion/parcel/idle.webp",
+        "still": "assets/unit5/lesson4/motion/parcel/final.webp",
+        "frames": 6,
+        "frameDurations": [
+          140,
+          140,
+          140,
+          160,
+          180,
+          240
+        ],
+        "durationMs": 1000,
+        "frameSize": [
+          512,
+          560
+        ],
+        "anchor": [
+          256,
+          536
+        ],
+        "sourceScope": "Original imagegen full poses; common registered body/foot origin",
+        "contact": {
+          "labelCenter": [
+            256,
+            449
+          ],
+          "stampPoint": [
+            342,
+            325
+          ],
+          "source": "Inspected registered final parcel pose; coordinates in512x560 canvas"
+        }
+      },
+      "robot-dance": {
+        "texture": "assets/unit5/lesson4/motion/robot-dance/atlas.png",
+        "atlas": "assets/unit5/lesson4/motion/robot-dance/atlas.json",
+        "gif": "assets/unit5/lesson4/motion/robot-dance/motion.gif",
+        "idle": "assets/unit5/lesson4/motion/robot-dance/idle.webp",
+        "still": "assets/unit5/lesson4/motion/robot-dance/final.webp",
+        "frames": 6,
+        "frameDurations": [
+          140,
+          140,
+          140,
+          160,
+          180,
+          240
+        ],
+        "durationMs": 1000,
+        "frameSize": [
+          512,
+          560
+        ],
+        "anchor": [
+          256,
+          536
+        ],
+        "sourceScope": "Original imagegen full poses; common registered body/foot origin"
+      },
+      "lever-pull": {
+        "texture": "assets/unit5/lesson4/motion/lever-pull/atlas.png",
+        "atlas": "assets/unit5/lesson4/motion/lever-pull/atlas.json",
+        "gif": "assets/unit5/lesson4/motion/lever-pull/motion.gif",
+        "idle": "assets/unit5/lesson4/motion/lever-pull/idle.webp",
+        "still": "assets/unit5/lesson4/motion/lever-pull/final.webp",
+        "frames": 6,
+        "frameDurations": [
+          140,
+          140,
+          140,
+          160,
+          180,
+          240
+        ],
+        "durationMs": 1000,
+        "frameSize": [
+          512,
+          560
+        ],
+        "anchor": [
+          256,
+          536
+        ],
+        "sourceScope": "Original imagegen full poses; common registered body/foot origin"
+      }
+    },
+    "props": {
+      "tray": "assets/unit5/lesson4/props/tray.webp",
+      "pedestal": "assets/unit5/lesson4/props/pedestal.webp",
+      "shipping-label": "assets/unit5/lesson4/props/shipping-label.webp",
+      "stamp-up": "assets/unit5/lesson4/props/stamp-up.webp",
+      "stamp-down": "assets/unit5/lesson4/props/stamp-down.webp",
+      "ribbon": "assets/unit5/lesson4/props/ribbon.webp"
+    },
+    "ui": {
+      "caption": "assets/unit5/lesson4/ui/caption.webp",
+      "primary": "assets/unit5/lesson4/ui/primary.webp",
+      "secondary": "assets/unit5/lesson4/ui/secondary.webp",
+      "number-tile": "assets/unit5/lesson4/ui/number-tile.webp",
+      "latch": "assets/unit5/lesson4/ui/latch.webp",
+      "lever": "assets/unit5/lesson4/ui/lever.webp"
+    },
+    "shared": {
+      "mango": "assets/unit5/lesson3/props/mango.webp",
+      "robot": "assets/unit3/toys/robot.webp",
+      "plane": "assets/unit3/toys/plane.webp"
+    },
+    "music": "assets/unit5/lesson1/audio/music/feelings-room-loop.wav"
+  },
+  "assets": [
+    {
+      "file": "audio/clips.js",
+      "bytes": 7857,
+      "sha256": "f8ed867e49f2922ee5921cc0248ab75c729940175f903ea8edb02535fb28d63f"
+    },
+    {
+      "file": "audio/cue/choose.mp3",
+      "bytes": 25388,
+      "sha256": "0b6f7b9165aa9136994651fd294d92d84e0f404236694373fcc4b94bb323e029"
+    },
+    {
+      "file": "audio/cue/count.mp3",
+      "bytes": 19340,
+      "sha256": "c8181148af0db928c2ae4cacfc24255967647e06ffd26dde9b6e686a09aaf335"
+    },
+    {
+      "file": "audio/cue/how-many.mp3",
+      "bytes": 13004,
+      "sha256": "48f48f78e5b2fcdfc41a52bca609b0c3fd836164ac89cd8d30f3f361cbb9684c"
+    },
+    {
+      "file": "audio/cue/open.mp3",
+      "bytes": 15884,
+      "sha256": "b93ce42c9d7b65c9f771cb6a305293673d7ec9165cd7cbf8efc44e90854bf7e4"
+    },
+    {
+      "file": "audio/manifest.json",
+      "bytes": 12094,
+      "sha256": "314e1f5676b65373914855ae38364664b67fadd8e03da82f4c14fa7f873f2837"
+    },
+    {
+      "file": "audio/models/eleven-mango.mp3",
+      "bytes": 27980,
+      "sha256": "216b8ca68d4ea4a2c83b8094a9331f45a6ca64851448f418f081597417abbe85"
+    },
+    {
+      "file": "audio/models/eleven-plane.mp3",
+      "bytes": 25388,
+      "sha256": "8c23a23b207ad784fba0bc4fad3836c3db9152f2db86e1fa0c3c97e82a019e43"
+    },
+    {
+      "file": "audio/models/eleven-robot.mp3",
+      "bytes": 23948,
+      "sha256": "584fc438ce0ba2431d38c6a5bb168dc4212e8599119c4cd47ee13f2a9267cd4a"
+    },
+    {
+      "file": "audio/models/twelve-mango.mp3",
+      "bytes": 23660,
+      "sha256": "1ef865930919967d6ab505bbd793edcfd5f8529aa99cbf6cf9c0bac3d1144536"
+    },
+    {
+      "file": "audio/models/twelve-plane.mp3",
+      "bytes": 22508,
+      "sha256": "420bc4113179bfe76c01c9875bd81ec4688cd6e49d93b891f60ec967aeaf9250"
+    },
+    {
+      "file": "audio/models/twelve-robot.mp3",
+      "bytes": 25964,
+      "sha256": "c02558f67adb89acd275529053b380dfcef512cc534e6cdfc397176240187127"
+    },
+    {
+      "file": "audio/numbers/eleven.mp3",
+      "bytes": 11276,
+      "sha256": "00015e7c7c941f8547f4f4ecaba808eda8c21018fe573a5acd1d36f1e2502d9e"
+    },
+    {
+      "file": "audio/numbers/twelve.mp3",
+      "bytes": 11564,
+      "sha256": "3fdbab8d3f6e5b36f910d9eaee3d0c5e2037a3e4c131cd84786a702690e4c0a1"
+    },
+    {
+      "file": "audio/orders/eleven.mp3",
+      "bytes": 30572,
+      "sha256": "7b17159430c9d24949fd319e95dd53ce97ca8f0b0dc024351c738acc0111fc15"
+    },
+    {
+      "file": "audio/orders/twelve.mp3",
+      "bytes": 29708,
+      "sha256": "5af4bb47e509701695057cffa46752a5b745ad521b96487805cda5911d995248"
+    },
+    {
+      "file": "audio/raw/cue-choose.wav",
+      "bytes": 99884,
+      "sha256": "5c1b33bd88843ba83e18e2ee8f58caf2b8fe91f459ad98a12d0e2c6de01c0523"
+    },
+    {
+      "file": "audio/raw/cue-count.wav",
+      "bytes": 74924,
+      "sha256": "9baa25f025d631baaef3b32418c1f652189145bb5c4ff575d140efcdbb98124c"
+    },
+    {
+      "file": "audio/raw/cue-how-many.wav",
+      "bytes": 48044,
+      "sha256": "c787051de58483b4dc7a6c9e431b7f9a143674f20a2280e9a556b7f443fe2f6b"
+    },
+    {
+      "file": "audio/raw/cue-open.wav",
+      "bytes": 61484,
+      "sha256": "872513c5b6ee3d7fb170269582aa686c74d2abdef682f473f054119c939bc400"
+    },
+    {
+      "file": "audio/raw/models-eleven-mango.wav",
+      "bytes": 109484,
+      "sha256": "9bdde8505d45424a3a542d77af015a4bda161666e6b01c83ece9f3d3fd3017e3"
+    },
+    {
+      "file": "audio/raw/models-eleven-plane.wav",
+      "bytes": 99884,
+      "sha256": "d53a4064c4bde79a26050609743721b967c21670fc2dc08d60fa53bfc86d12f8"
+    },
+    {
+      "file": "audio/raw/models-eleven-robot.wav",
+      "bytes": 96044,
+      "sha256": "aa47b5aec98189f7e156b6fa7f4df84a6894774c1a1b60416033faaf7271dac2"
+    },
+    {
+      "file": "audio/raw/models-twelve-mango.wav",
+      "bytes": 92204,
+      "sha256": "c0bdaa9ecbd3f1adb7bd294adbdcb4af80f55b843601ded151b176a154041b1a"
+    },
+    {
+      "file": "audio/raw/models-twelve-plane.wav",
+      "bytes": 88364,
+      "sha256": "1ac9928507127589e3e600d133b89d4b2e7b4185a6807ee28a56153e5303648b"
+    },
+    {
+      "file": "audio/raw/models-twelve-robot.wav",
+      "bytes": 103724,
+      "sha256": "b1012599e52dfb37636845023a557ab0094438f5e5ee0fc65c8d29b300b096b4"
+    },
+    {
+      "file": "audio/raw/numbers-eleven.wav",
+      "bytes": 42284,
+      "sha256": "8c8048c1599d422c8d3962ed2ecc4e286ae89875faa870eb1350e0a1643c8236"
+    },
+    {
+      "file": "audio/raw/numbers-twelve.wav",
+      "bytes": 44204,
+      "sha256": "9f72ed0474e54edbe875ad0957a4d17c9187212c7d4d873263e86333e2d534bb"
+    },
+    {
+      "file": "audio/raw/orders-eleven.wav",
+      "bytes": 121004,
+      "sha256": "6462beb7623d7e2df9116e721cb2f0c2f6411987424ef34e9479bab47c386c51"
+    },
+    {
+      "file": "audio/raw/orders-twelve.wav",
+      "bytes": 117164,
+      "sha256": "d78e0539ea1bb5d180979a27516403628c3da8e3559af92443ec7ae3879c8ca9"
+    },
+    {
+      "file": "audio/sfx/open.wav",
+      "bytes": 23084,
+      "sha256": "b7f03ffe0a0b13fa53a9af72cbf12477d4a64a1e6f664c2a8787585306e49ff3"
+    },
+    {
+      "file": "audio/sfx/pop.wav",
+      "bytes": 8684,
+      "sha256": "e56748513af08db547486cc765738653aaa33c6cb80bddc870cf0a99c420fe2b"
+    },
+    {
+      "file": "audio/sfx/slide.wav",
+      "bytes": 26444,
+      "sha256": "d11a0ef03c5f18f3714e9227ccbcbd02668a0adc34aa8f1c899a2fd8da98ba23"
+    },
+    {
+      "file": "audio/sfx/stamp.wav",
+      "bytes": 10604,
+      "sha256": "ed990725d0aee5a8f6890cf9c07f9832eaa4d66a935911a6012b30e379521539"
+    },
+    {
+      "file": "audio/sfx/unlock.wav",
+      "bytes": 11564,
+      "sha256": "db76e521b6160a9396ac599e46c33ef7cfb7affbf639c930099d3021f4bf22c8"
+    },
+    {
+      "file": "catalog.html",
+      "bytes": 5429,
+      "sha256": "2f5970a0589639a482607b6365abec2a2dc6756ada5d119800e71d9306601d68"
+    },
+    {
+      "file": "CREDITS.md",
+      "bytes": 591,
+      "sha256": "50d9da3a72b55f804c62d5e2698294bcce1e9360bf1f9602a7733ddbaf5db352"
+    },
+    {
+      "file": "motion/crate/atlas.json",
+      "bytes": 1038,
+      "sha256": "4ca6b6b6873f3eb4ec12d4b0b9c7bd718e2f2cac8260292e146943bbcef48a2d"
+    },
+    {
+      "file": "motion/crate/atlas.png",
+      "bytes": 1548447,
+      "sha256": "896b9a48d742737b256b1635135cfc7643d307f03d0be1a463cb2aa0d4e2bb5e",
+      "size": [
+        1536,
+        1120
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/final.webp",
+      "bytes": 57080,
+      "sha256": "c4023c8ac52a1559f2a455c36c019b20054b8bd8c78b9387b70e6d6b67a200f6",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-01.png",
+      "bytes": 230143,
+      "sha256": "a3878a25c903e5af57dc655b2181c0241ef2806346da9d296c29b63e0e5cf21e",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-02.png",
+      "bytes": 230864,
+      "sha256": "b2f170e385d8b1e37f9feb7ce3528510f03e245cb5e4c15b724adbdfa7c9a838",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-03.png",
+      "bytes": 250867,
+      "sha256": "fa201342b853ef720cececda721277d32e356483114bd17f8375d200f58f2256",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-04.png",
+      "bytes": 275540,
+      "sha256": "dbc9b89bc10cd90eb88f02db2db3c45948656585ee1662499049fc7375fc4af5",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-05.png",
+      "bytes": 286126,
+      "sha256": "92b4a491188cd176ff443a44797ea40d1b886ded517907bfe8dd4ae28a8ed8f2",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/frame-06.png",
+      "bytes": 284489,
+      "sha256": "c05e7a4280683b887d3fa4428ece9316025b94e65f005af513072a9eb15c315e",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/idle.webp",
+      "bytes": 48790,
+      "sha256": "bfda91fa20dfe995f2f202427386a27c83e18b718d842a1d3aee3c3c315529bf",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/crate/motion.gif",
+      "bytes": 366494,
+      "sha256": "cff10659cf43797304c96398a77af679103ef22dc97ffa64caf34f533cbde18a",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 6
+    },
+    {
+      "file": "motion/lever-pull/atlas.json",
+      "bytes": 1038,
+      "sha256": "4ca6b6b6873f3eb4ec12d4b0b9c7bd718e2f2cac8260292e146943bbcef48a2d"
+    },
+    {
+      "file": "motion/lever-pull/atlas.png",
+      "bytes": 1258709,
+      "sha256": "d1ff67dad94ef4201ae31a2ce4e96e07b89c8ab086d9d529c377885a0a116192",
+      "size": [
+        1536,
+        1120
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/final.webp",
+      "bytes": 50438,
+      "sha256": "77ea53cc516f402936908ddda35d752342efbe440ac0dda08210ab54bdcd52e4",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-01.png",
+      "bytes": 211479,
+      "sha256": "8deed3f0aea1cd23385f68f466e29704f3a533de73dc1214a9061e864ca4128e",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-02.png",
+      "bytes": 216851,
+      "sha256": "2899afc9b1358fd2cadd1131e64a167183a1a9143f2d144dfd2e6584698d1ba1",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-03.png",
+      "bytes": 215129,
+      "sha256": "f76a1b0b26bf74221efe9d0559601f2e1cd2e61d3e3731d19afb6e7b5434a19a",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-04.png",
+      "bytes": 204953,
+      "sha256": "b9fd6f343d2377192a8f37a546c081bb0f764c9430ca6187fc9f2b7183f26a18",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-05.png",
+      "bytes": 209774,
+      "sha256": "7e6a47d62cecbf8950248007b4f5b20f1bbf75a52ef42a52bbfc86aebaf80f0e",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/frame-06.png",
+      "bytes": 206399,
+      "sha256": "6a9083dfcae99b622c1f0f87ae8835bbcf19ed194b73ffee540158781a0de550",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/idle.webp",
+      "bytes": 52628,
+      "sha256": "4246a2de512e12414c5bc78166a1378670088fa0bf8dd9ab6cdc4c4248d830bc",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/lever-pull/motion.gif",
+      "bytes": 331226,
+      "sha256": "158d17fa460678a33a1db1e0cefefe303e0d0389a2248821c030f2194d2a721f",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 6
+    },
+    {
+      "file": "motion/parcel/atlas.json",
+      "bytes": 1038,
+      "sha256": "4ca6b6b6873f3eb4ec12d4b0b9c7bd718e2f2cac8260292e146943bbcef48a2d"
+    },
+    {
+      "file": "motion/parcel/atlas.png",
+      "bytes": 1493191,
+      "sha256": "800ea8b758492922968040eab13f8d993a1122a0a4ac24bf369cf0f6edd77696",
+      "size": [
+        1536,
+        1120
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/final.webp",
+      "bytes": 56166,
+      "sha256": "818868fa6b52970f9c12f476e334c3653a037c6c2c25ccaba88db1faccf007c8",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-01.png",
+      "bytes": 305324,
+      "sha256": "3a6a6606c59bbed92575123a9de16a1235e96a82e2378e9bc061903935841161",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-02.png",
+      "bytes": 276605,
+      "sha256": "9c652f13fdb5176cc5210aca354619d33679a77bf4088e361eb4fdf6fe81bde9",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-03.png",
+      "bytes": 242278,
+      "sha256": "4bc5778516d776185b23cc8f3ea4c57640d09492a08c6bc6eb81c27832e25366",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-04.png",
+      "bytes": 219543,
+      "sha256": "3a6ad5dfb8a6c3888ccca9b626ee075ba68b20a135a419e5b13a3d2ca0592f85",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-05.png",
+      "bytes": 221893,
+      "sha256": "f768e778388b2947d4d44270e786c16830915bbaa9c701ffd7d20c2a003d5ba5",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/frame-06.png",
+      "bytes": 235814,
+      "sha256": "dc3aaae2b21d5bc0bbbcc56aa60f2f4036e1a84578c60273cb4a3cce59947683",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/idle.webp",
+      "bytes": 68362,
+      "sha256": "ae5693005e43fa1cfa017362ed8a8eeb05daa37d83086665c34e7e0747572bf5",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/parcel/motion.gif",
+      "bytes": 318042,
+      "sha256": "675731b7021626e008ce269a9d574831d4a2bfe08b632b3d5ff92b01010b3069",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 6
+    },
+    {
+      "file": "motion/robot-dance/atlas.json",
+      "bytes": 1038,
+      "sha256": "4ca6b6b6873f3eb4ec12d4b0b9c7bd718e2f2cac8260292e146943bbcef48a2d"
+    },
+    {
+      "file": "motion/robot-dance/atlas.png",
+      "bytes": 1261806,
+      "sha256": "bf1f744828a370b91596b943eb05b4dec5e2d2bcf0430b18db79832b8bb260db",
+      "size": [
+        1536,
+        1120
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/final.webp",
+      "bytes": 64126,
+      "sha256": "ae4d3fd6dcbe7250bb43bb13d93959d84b305cc53c71f38058a77f93338c0d53",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-01.png",
+      "bytes": 213813,
+      "sha256": "1b39eb1d84ed29915d7d64356bdd14998bfedb8e65a35f00a35d3e4ecc925792",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-02.png",
+      "bytes": 203214,
+      "sha256": "4151fbd24436162456366e923da1f64016daf8e4f4d9225520a00ae1712c661b",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-03.png",
+      "bytes": 209917,
+      "sha256": "51e4566dacc54526b39b817901c0b7e1d16667b83afe8a4818b209f1c96e47b3",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-04.png",
+      "bytes": 213975,
+      "sha256": "f776aad85898b4cb46e08d9168db4329c7f6e89e4c43f890af5ea08335dfc219",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-05.png",
+      "bytes": 216858,
+      "sha256": "8e378e1c2f421efe506a853c1e90891ab5ce6b384e1e690981797c3bef07e0b2",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/frame-06.png",
+      "bytes": 213682,
+      "sha256": "1366f827111f55e8a8a85601d02e30e17fb329b209f71c2605b1e7ea75f0c455",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/idle.webp",
+      "bytes": 62932,
+      "sha256": "652f8e114b6df16a5f2d8b4f0ea99ec2b103240b0ae876dccd61801ea363a40a",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 1
+    },
+    {
+      "file": "motion/robot-dance/motion.gif",
+      "bytes": 279829,
+      "sha256": "aa136e54ffc9e88a483c6ad100b076b22ea83fda0cc65ebc2024397adede4599",
+      "size": [
+        512,
+        560
+      ],
+      "frames": 6
+    },
+    {
+      "file": "mystery/cover.webp",
+      "bytes": 92354,
+      "sha256": "7f626e372bd9c7b2c11707af0abdcc3e3f5605d80885900c6f748f9d1caa9854",
+      "size": [
+        900,
+        450
+      ],
+      "frames": 1
+    },
+    {
+      "file": "mystery/scene.webp",
+      "bytes": 298704,
+      "sha256": "0bcbb2e1332bc85b878151328bfe487fb9176541e90c74f0cd29f1c886cded57",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "numbers-assets.js",
+      "bytes": 3372,
+      "sha256": "027369bd8ee49e973c1bcdb63b0cf1951a22a5f3d224f8f5967057b178324ba1"
+    },
+    {
+      "file": "pack/cover.webp",
+      "bytes": 97008,
+      "sha256": "5a4937e40de272888e2379ee605efb90ab96eb8ede6f0dade24578af3340ad3f",
+      "size": [
+        900,
+        450
+      ],
+      "frames": 1
+    },
+    {
+      "file": "pack/scene.webp",
+      "bytes": 414066,
+      "sha256": "c51a1ef009ab595117e997b4a669dfce3e0e28553a013c9e6532739d3f3bc3cf",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "present/cover.webp",
+      "bytes": 111592,
+      "sha256": "76a03afe7810303dd8cfc20e5085aa06d84bd64b4474b756cf1743d656f1ec89",
+      "size": [
+        900,
+        450
+      ],
+      "frames": 1
+    },
+    {
+      "file": "present/scene.webp",
+      "bytes": 453588,
+      "sha256": "28d033c58e8ff746f314608862ffdfc598c063e5c3fb9da80e30efd5ab4bed78",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/pedestal.webp",
+      "bytes": 40830,
+      "sha256": "f2f48c6cb6bfde89a821b87bdded479294d885d533f9dc11e0d7b5fc85e6f28b",
+      "size": [
+        395,
+        384
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/ribbon.webp",
+      "bytes": 52704,
+      "sha256": "83c83e82f4cdb14da77ad40fff63961385e19dcd82734844e0c7f7057bd1283d",
+      "size": [
+        480,
+        374
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/shipping-label.webp",
+      "bytes": 28164,
+      "sha256": "2c9ca1ea17e5ab57b0cd58ba04224502b7b49e4a4534f98fd26a382c79af78dd",
+      "size": [
+        480,
+        245
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/stamp-down.webp",
+      "bytes": 41268,
+      "sha256": "c30091f9d516d399b65cb4ac3758b3f846a130477aa0f4a5b1ce3a065e84bf31",
+      "size": [
+        369,
+        411
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/stamp-up.webp",
+      "bytes": 34262,
+      "sha256": "57f283a881832de05922f7f328341b1bcfbadffc66026de460cd631bc7d50594",
+      "size": [
+        285,
+        418
+      ],
+      "frames": 1
+    },
+    {
+      "file": "props/tray.webp",
+      "bytes": 29326,
+      "sha256": "4acb9d06a74a9613a6ef2af21072c0634ce46d084d41c7b87c297385cbe59a3d",
+      "size": [
+        510,
+        217
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/crate-motion.png",
+      "bytes": 1835575,
+      "sha256": "e5c8889611b12fb20224931c48a56847b307b285152168a7101eeacdca7504f3",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/lever-motion-prompt.json",
+      "bytes": 1640,
+      "sha256": "2f3a36070e3084f357a65e9d4c917fd0eff6cf7cf1a5d32e96b459bc5d3471ee"
+    },
+    {
+      "file": "sources/lever-motion.png",
+      "bytes": 2038030,
+      "sha256": "0c82c9f1fcd8ec15f3b4f37c469de0471084a1f5c0b912c47ca49325357ad018",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/mystery-scene-clean-prompt.json",
+      "bytes": 1368,
+      "sha256": "fd1bb43f5a0230a141395834c5c7cc8d5e6f64ab58bbf38d8b48880997104a92"
+    },
+    {
+      "file": "sources/mystery-scene-original.png",
+      "bytes": 2413878,
+      "sha256": "b4511f24e899216a8d8aa8988f18f4a097ed3cca55cba9f2b10806591c19fc16",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/mystery-scene.png",
+      "bytes": 2107452,
+      "sha256": "34e4e9eb8b1ca33675ea114e46e29fc7f9b7a4ed360f40fffe2878d606c86e8e",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/packing-scene.png",
+      "bytes": 2538134,
+      "sha256": "527adf56d188dd7724a9cc0479ce7e01c673fed91b041b38f022a5c6ac2f8dee",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/parcel-motion.png",
+      "bytes": 2062299,
+      "sha256": "ff3dfe73b2e87b0225af68d894fa9296de22567fb5e4f3b6852c938da5ab4f97",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/present-scene.png",
+      "bytes": 2559000,
+      "sha256": "f09c5ddb786e69e70896ca416486d55a08619d797b7b22a81a07aacb9701e89c",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/prompts.json",
+      "bytes": 16062,
+      "sha256": "2f50c4f02b9f77ca28c2734b49e96eae86ec72578e049ed9002934a4fb748091"
+    },
+    {
+      "file": "sources/props-kit.png",
+      "bytes": 2033403,
+      "sha256": "c73d09311b5e0681c5507f156f737f1a815008130b11edf2867bffac0eb71bda",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/robot-motion.png",
+      "bytes": 1893675,
+      "sha256": "c14a806d82d348d4dc36c220bad3ddc25cd1b166b99fcb84bc3b1f0402c2d6d4",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "sources/robot-prompt.json",
+      "bytes": 1945,
+      "sha256": "1c358a3661934770bf6eb7c4943e8c52bed99fc4262f46b896b304c9a5819c61"
+    },
+    {
+      "file": "sources/ui-kit.png",
+      "bytes": 1978575,
+      "sha256": "e4357fc3c9a2583affb631c0036c8e72dd69cb96ad5f96764b16a884d545d5b7",
+      "size": [
+        1536,
+        1024
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/caption.webp",
+      "bytes": 36418,
+      "sha256": "09a0fdf1f895c23656157ba9f387221a5ac106fe276173fdb280cb70e608ec23",
+      "size": [
+        494,
+        217
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/latch.webp",
+      "bytes": 37422,
+      "sha256": "a46957834ba9756ddc92fa4f0f32c42dd1d1922365e275175d658cf458da6f59",
+      "size": [
+        299,
+        308
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/lever.webp",
+      "bytes": 47628,
+      "sha256": "18811f7df2b278e28367fc68704bbefd312f9e6865d76f90694cbc0f3ab6bf25",
+      "size": [
+        280,
+        462
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/number-tile.webp",
+      "bytes": 48794,
+      "sha256": "0f74aba9f8fac4f20866b1532f08d9f32b30eaaea12dc671aeb642effe93f000",
+      "size": [
+        370,
+        373
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/primary.webp",
+      "bytes": 32170,
+      "sha256": "1c7859dfe7cac29f4fbd40e4b0fa5e103402ef405b96c67fd1555eebb97cb103",
+      "size": [
+        461,
+        183
+      ],
+      "frames": 1
+    },
+    {
+      "file": "ui/secondary.webp",
+      "bytes": 26216,
+      "sha256": "1564108e38e7c6c7ddedb9b2695d418e31a137f2f8c9931353b9e35242b237e9",
+      "size": [
+        464,
+        183
+      ],
+      "frames": 1
+    },
+    {
+      "file": "words/11.svg",
+      "bytes": 358,
+      "sha256": "c809dbb83d5e1fbfa6976ad6f7d562f8f9eaf28d0eaff2e8a0588a9df1cc1e7a"
+    },
+    {
+      "file": "words/11.webp",
+      "bytes": 298,
+      "sha256": "5543967782e1b4dff37382f5b912a2cad82c942c577e2810c06400c9c01c0899",
+      "size": [
+        52,
+        53
+      ],
+      "frames": 1
+    },
+    {
+      "file": "words/12.svg",
+      "bytes": 648,
+      "sha256": "599a04b71b49b902d35cb0fe6a6c9f08b7afcff3349c6483f99758954d5e1d47"
+    },
+    {
+      "file": "words/12.webp",
+      "bytes": 900,
+      "sha256": "0b1b199980d920216a8fcb535aac73455b54634226620588cc5a09de3563df60",
+      "size": [
+        69,
+        53
+      ],
+      "frames": 1
+    },
+    {
+      "file": "words/eleven.svg",
+      "bytes": 2369,
+      "sha256": "ca0ca9193c5c90163d32ec0810d1c51a21c52f93754bcd7af83602347d4654aa"
+    },
+    {
+      "file": "words/eleven.webp",
+      "bytes": 2400,
+      "sha256": "9da7d922b404c61f018cc542432d6d9e77c0f4c8c8e6de5c7f36d247a86f0623",
+      "size": [
+        224,
+        55
+      ],
+      "frames": 1
+    },
+    {
+      "file": "words/twelve.svg",
+      "bytes": 1789,
+      "sha256": "57b9ba7323385bdc464bc1f16deea29136faa95e3f9bd109f1b27d56b10751c1"
+    },
+    {
+      "file": "words/twelve.webp",
+      "bytes": 2720,
+      "sha256": "a45a3d0bb9e960cfa3e6acb6a306e7afb00b1d736dcec8309f1ec7682a531be9",
+      "size": [
+        232,
+        55
+      ],
+      "frames": 1
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Unit 5 Lesson 4 — Number Wonder Fair
+
+Status2026-12-08: all three activities implemented with original art, authored motion and same-reference Higgs; final native/public delivery gates in progress. Three activities only.
+
+## Approved approach and tool roles
+
+User's “va lam di” follows the recommended Phaser + HTML + GIF proposal and narrowed one-presentation/two-game scope. Existing vendored Phaser3.90 handles scene input, anchored sprites, tween/physics and the authored atlas; HTML handles readable words, semantic controls and teacher pacing. No framework migration. imagegen is the actual raster authoring tool; existing Pillow export is deterministic crop/register/GIF encoding of generated sources, not replacement artwork. frontend-design and interaction-design define quiet centered stages, large targets, explicit state ownership and causal feedback; design-critique/native browser review checks the result. Higgs V3 is actual local audio generation. Penpot/OpenToonz/Rive/Theatre/Pixi/GSAP/Howler/Hexi remain documented alternatives/reference in GAME_DESIGN_TOOLKIT, not falsely claimed integrations.
+
+## Art direction / kits
+
+Ink#173f65, jade#298d87, mango#ffc64a, coral#ed8866, ivory#fff9e7. Nunito controls18–22px, Baloo2 headings30–42px; Outfit number glyphs and learning captions28–42px. Stage has quiet central65%, fixed teaching caption above, action props below and minimal contextual controls. Each mode has its own generated backdrop and principal surface/prop; common UI skin is an explicitly shared local generated kit. Approved Unit3 robot/plane, Unit5 mango and actor identities are retained.
+
+| Mode / stable route / key | Asset kit | Learning state flow |
+|---|---|---|
+| present / meet-eleven-twelve / u5numbersmeet | orchard pavilion, two-row counting tray, lever,11/12 number/word tiles | select numeral → reveal ten + extras → native number/full-model → count or hear again → next discovery; exposure only |
+| mystery / mystery-crates / u5mysterycrates | blue toy pavilion, registered6-pose crate opening, latch, number plaques, toy surprise | native number → choose11/12 → local retry or unlocked latch → manual open → actual revealed quantity → count/full-model → manual toy surprise → next; finite balanced rounds |
+| pack / pack-it-right / u5packitright | peach packing workshop,12-pocket tray, add/remove controls, registered6-pose closing parcel, stamp/send | native order → edit quantity → explicit check → retry at unchanged total or stamp/close unlock → manual send → retained collection → next |
+
+## Audio / motion
+
+New finite scripts: Eleven/Twelve; There are eleven/twelve mangoes/robots/planes; How many?; Let's count together; Listen and choose; Open the crate; Pack eleven/twelve mangoes. Same cached Belinda reference, original pitch, loudnorm. Reuse licensed finite SFX for latch, tile contact, wood close, confirmation; no random stretched speech. All timings from actual files/pose contact events. Same pose canvas and foot/base anchor for idle/GIF/atlas/final. Crate stays opaque while locked; quantity is not drawn before opening. Reducing motion never bypasses answer/count/packing gates.
+
+## Checkpoints
+
+- [x] Scope, textbook target and recommended-stack acceptance recorded.
+- [x] Three separate backdrops, principal props, UI, number/word assets, motion GIF/atlas, source/prompt/hash catalogue.
+- [x] Finite same-reference Higgs clips with transcript/acoustic word alignment and failure handling.
+- [x] One playable presentation/crate verified at native speed.
+- [x] Pack activity and all three complete progress flows.
+- [x] Native audio, retry/error, cancellation, touch/keyboard, reduced motion and five widths.
+- [ ] Scoped publication and exact public files/native replay.
+
+No child learning efficacy, independent phonetic certification or speech AI performance is inferred from these implementation gates.
+
+
+## Implementation / native review checkpoint
+
+Created three original scene backgrounds, common generated UI/prop sheets, four6-pose motions (crate, closing parcel, reference-preserving robot dance, pulling lever), registered GIF/atlas/idle/final and exact local-font number/word assets.122 hashed files;14 whole Higgs clips generated with the exact approved Belinda reference/original pitch and acoustic word timing,14 raw takes retained. Existing one–ten audio, object words/questions/YesNo, mango and toy pictures are explicitly reused; original art not replaced. SFX are five original seeded procedural recordings; music retains its prior credited source. The stale cached venv launcher referenced removed Python3.11.15; generation instead used the existing cached3.11.16 interpreter with the same installed packages/model/reference, no new provider/download or global environment change.
+
+First native full browser run passed two introductions, real count11, six balanced crate choices with whole models and authored surprises, optional correctly grounded Yes/No, four varied near-target packing rounds, actual check/stamp/close/send and retained collection. Visual review removed robot/plane decoration from the mystery background to avoid extra countable copies, corrected UI sheet crops crossing cell edges, narrowed the counting columns, made the lever an authored GIF, quoted the native canvas font and anchored parcel quantity/stamp to inspected pose coordinates. Singled-out bonus object uses a small arrow ABOVE the picture, with the remaining objects dimmed.
+
+Physics uses native Arcade gravity and per-item collision stops for the introduction. Authored mechanism movements finish on native animationcomplete; watchdogs use the owned Phaser scene clock so throttled rendering cannot trigger a premature wall-clock failure. IAB's initially hidden preview was observed to advance frames too slowly for the old watchdog, without granting progress; complete native clocked browser runs and final public replay remain the release evidence. No timer is used to guess the end of speech. On a completed-round pause, Continue advances to the next round instead of scoring the completed one twice. Short desktop stages adapt to viewport height while preserving large portrait count images and48px controls.
+
+Edges PASS: native failed number audio earns no discovery; actual word-light positions follow measured currentTime; music recovers; interrupted lever cannot earn exposure; real touchscreen crate/parcel interactions; failed surprise word cannot score; pause after a completed round does not duplicate; exact parcel-label anchor; same-page Back to activities destroys the old owner/audio/scene. An initial edge test used full navigation then inspected a newly empty current owner; corrected the test to exercise real SPA Back and inspect the original disposed owner.
+
+Asset audit PASS:122 hashes,3 distinct kits,4 native GIF/atlas motions,14 same-reference whole clips with transcript/acoustic alignment. The glyph assets are actually used by presentation choices. Full source prompts and the pre-edit mystery original are retained. Catalogue has scenes/covers/controls/props/four replayable GIFs and fourteen voices with live word glow.
+
+Publication scope is only this lesson's art/audio/scripts, three new routes/keys, Lesson4 availability and its cache tags. Earlier unrelated Unit4/index bench changes remain outside commits. A fallback consists of reverting these owned integration/runtime changes; existing learned progress and prior artwork/audio are preserved. Independent human voice approval, child outcomes and educational effectiveness remain unmeasured. No AI speech API or scoring was added/changed.
+
+
+Final local gates PASS: two complete introductions, count11, six balanced mystery rounds including two Yes/No bonus checks, four packing rounds, fifteen route/width cases, reduced motion, catalogue14 voices/four GIFs,1366x768 main dock visible, zero page errors/missing files. Separate native mobile390 touch/error/glow/music/owner cleanup checks PASS. Evidence native/result.json, edges/result.json, asset-audit.json and their native screenshots/videos. A later small arrow above the bonus focus disambiguates the singular object question; final exact-public replay validates that final source.

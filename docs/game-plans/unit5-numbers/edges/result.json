@@ -1,0 +1,12 @@
+{
+  "origin": "http://127.0.0.1:8765/",
+  "status": "PASS",
+  "checks": [
+    "native number audio failure earns no discovery; touch retry recovers",
+    "actual currentTime word light matches acoustic timings; background music recovers after voice",
+    "interrupted lever cancels motion/audio and cannot earn an unheard discovery",
+    "real touchscreen crate selection; failed surprise word cannot score; pause after success advances without duplicate scoring",
+    "touch add/remove/check/stamp and actual canvas parcel send; number aligned to authored label anchor"
+  ],
+  "errors": []
+}

@@ -78,8 +78,13 @@
      activity('surprise-windows','u5mmsurprise',{title:'Surprise Windows',coverImage:'assets/unit5/lesson3/surprise/cover.webp',icon:'listening'}),
      activity('mr-mix-up','u5mmmix',{title:'Mr Mix-Up',coverImage:'assets/unit5/lesson3/mix/cover.webp',icon:'matching'}),
      activity('picnic-helpers','u5mmpicnic',{title:'Picnic Helpers',coverImage:'assets/unit5/lesson3/picnic/cover.webp',icon:'play',final:true})
+    ]},
+    4:{title:'Numbers 11–12',background:'assets/unit5/lesson4/present/scene.webp',description:'Meet eleven and twelve. Unlock surprises and pack the right number.',status:'available',cardImage:'assets/unit5/lesson4/present/cover.webp',cardAspect:'2 / 1',selectorLabel:'Numbers',targetLanguage:['11 · eleven','12 · twelve','There are eleven mangoes.','There are twelve mangoes.'],activities:[
+     activity('meet-eleven-twelve','u5numbersmeet',{title:'Meet Eleven & Twelve',coverImage:'assets/unit5/lesson4/present/cover.webp',icon:'flashcards'}),
+     activity('mystery-crates','u5mysterycrates',{title:'Mystery Crates',coverImage:'assets/unit5/lesson4/mystery/cover.webp',icon:'play'}),
+     activity('pack-it-right','u5packitright',{title:'Pack It Right',coverImage:'assets/unit5/lesson4/pack/cover.webp',icon:'play',final:true})
     ]}
-   }).map(l=>l.id<=3?l:{...l,locked:true})}
+   }).map(l=>l.id<=4?l:{...l,locked:true})}
   ],
   // The integrated Ellie lesson has no confirmed textbook lesson assignment.
   migration:[

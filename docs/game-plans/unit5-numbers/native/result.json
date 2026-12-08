@@ -1,0 +1,190 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8765/",
+  "flows": {
+    "present": {
+      "phase": "complete",
+      "target": {
+        "n": 12,
+        "noun": "mango"
+      },
+      "total": 12,
+      "results": [],
+      "seen": [
+        11,
+        12
+      ]
+    },
+    "mystery": {
+      "phase": "complete",
+      "target": {
+        "n": 11,
+        "noun": "mango"
+      },
+      "total": 11,
+      "results": [
+        {
+          "number": 12,
+          "noun": "plane",
+          "assisted": true
+        },
+        {
+          "number": 11,
+          "noun": "robot",
+          "assisted": true
+        },
+        {
+          "number": 12,
+          "noun": "mango",
+          "assisted": false
+        },
+        {
+          "number": 11,
+          "noun": "plane",
+          "assisted": false
+        },
+        {
+          "number": 12,
+          "noun": "robot",
+          "assisted": false
+        },
+        {
+          "number": 11,
+          "noun": "mango",
+          "assisted": false
+        }
+      ],
+      "seen": []
+    },
+    "pack": {
+      "phase": "complete",
+      "target": {
+        "n": 12,
+        "noun": "mango"
+      },
+      "total": 12,
+      "results": [
+        {
+          "number": 12,
+          "noun": "mango",
+          "assisted": true
+        },
+        {
+          "number": 11,
+          "noun": "mango",
+          "assisted": true
+        },
+        {
+          "number": 11,
+          "noun": "mango",
+          "assisted": false
+        },
+        {
+          "number": 12,
+          "noun": "mango",
+          "assisted": false
+        }
+      ],
+      "seen": []
+    }
+  },
+  "widths": [
+    {
+      "width": 320,
+      "route": "meet-eleven-twelve",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 320,
+      "route": "mystery-crates",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 320,
+      "route": "pack-it-right",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "meet-eleven-twelve",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "mystery-crates",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 390,
+      "route": "pack-it-right",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "meet-eleven-twelve",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "mystery-crates",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 768,
+      "route": "pack-it-right",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "meet-eleven-twelve",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "mystery-crates",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1024,
+      "route": "pack-it-right",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "meet-eleven-twelve",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "mystery-crates",
+      "overflow": false,
+      "badTargets": 0
+    },
+    {
+      "width": 1366,
+      "route": "pack-it-right",
+      "overflow": false,
+      "badTargets": 0
+    }
+  ],
+  "checks": [
+    "three complete native flows; real audio ended, quantity, locked/open/close/send gates, original balanced11/12 rounds, wrong retry, bonus truth, retained collection; five widths/reduced motion",
+    "catalogue: three kits, four GIF/atlas motions, all14 finite Higgs clips and previews"
+  ],
+  "shortScreenDockVisible": true,
+  "errors": [],
+  "missing": []
+}

@@ -1,0 +1,422 @@
+{
+  "clips": {
+    "numbers/eleven": {
+      "text": "Eleven.",
+      "src": "assets/unit5/lesson4/audio/numbers/eleven.mp3",
+      "duration": 0.872,
+      "sha256": "00015e7c7c941f8547f4f4ecaba808eda8c21018fe573a5acd1d36f1e2502d9e",
+      "qaTranscript": "11.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Eleven",
+          "start": 0.0,
+          "end": 0.06
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19710
+    },
+    "numbers/twelve": {
+      "text": "Twelve.",
+      "src": "assets/unit5/lesson4/audio/numbers/twelve.mp3",
+      "duration": 0.888,
+      "sha256": "3fdbab8d3f6e5b36f910d9eaee3d0c5e2037a3e4c131cd84786a702690e4c0a1",
+      "qaTranscript": "12",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Twelve",
+          "start": 0.0,
+          "end": 0.18
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19723
+    },
+    "models/eleven-mango": {
+      "text": "There are eleven mangoes.",
+      "src": "assets/unit5/lesson4/audio/models/eleven-mango.mp3",
+      "duration": 2.264,
+      "sha256": "216b8ca68d4ea4a2c83b8094a9331f45a6ca64851448f418f081597417abbe85",
+      "qaTranscript": "There are 11 mangoes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "are",
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "word": "eleven",
+          "start": 0.46,
+          "end": 1.0
+        },
+        {
+          "word": "mangoes",
+          "start": 1.0,
+          "end": 1.98
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19736
+    },
+    "models/eleven-robot": {
+      "text": "There are eleven robots.",
+      "src": "assets/unit5/lesson4/audio/models/eleven-robot.mp3",
+      "duration": 1.94,
+      "sha256": "584fc438ce0ba2431d38c6a5bb168dc4212e8599119c4cd47ee13f2a9267cd4a",
+      "qaTranscript": "There are 11 robots.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "are",
+          "start": 0.18,
+          "end": 0.38
+        },
+        {
+          "word": "eleven",
+          "start": 0.38,
+          "end": 0.62
+        },
+        {
+          "word": "robots",
+          "start": 0.62,
+          "end": 1.04
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19749
+    },
+    "models/eleven-plane": {
+      "text": "There are eleven planes.",
+      "src": "assets/unit5/lesson4/audio/models/eleven-plane.mp3",
+      "duration": 2.039,
+      "sha256": "8c23a23b207ad784fba0bc4fad3836c3db9152f2db86e1fa0c3c97e82a019e43",
+      "qaTranscript": "There are 11 planes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "are",
+          "start": 0.22,
+          "end": 0.44
+        },
+        {
+          "word": "eleven",
+          "start": 0.44,
+          "end": 0.86
+        },
+        {
+          "word": "planes",
+          "start": 0.86,
+          "end": 1.34
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19762
+    },
+    "models/twelve-mango": {
+      "text": "There are twelve mangoes.",
+      "src": "assets/unit5/lesson4/audio/models/twelve-mango.mp3",
+      "duration": 1.907,
+      "sha256": "1ef865930919967d6ab505bbd793edcfd5f8529aa99cbf6cf9c0bac3d1144536",
+      "qaTranscript": "There are 12 mangoes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.14
+        },
+        {
+          "word": "are",
+          "start": 0.14,
+          "end": 0.3
+        },
+        {
+          "word": "twelve",
+          "start": 0.3,
+          "end": 0.54
+        },
+        {
+          "word": "mangoes",
+          "start": 0.54,
+          "end": 1.6
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19775
+    },
+    "models/twelve-robot": {
+      "text": "There are twelve robots.",
+      "src": "assets/unit5/lesson4/audio/models/twelve-robot.mp3",
+      "duration": 2.109,
+      "sha256": "c02558f67adb89acd275529053b380dfcef512cc534e6cdfc397176240187127",
+      "qaTranscript": "There are 12 robots.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.2
+        },
+        {
+          "word": "are",
+          "start": 0.2,
+          "end": 0.4
+        },
+        {
+          "word": "twelve",
+          "start": 0.4,
+          "end": 0.82
+        },
+        {
+          "word": "robots",
+          "start": 0.82,
+          "end": 1.42
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19788
+    },
+    "models/twelve-plane": {
+      "text": "There are twelve planes.",
+      "src": "assets/unit5/lesson4/audio/models/twelve-plane.mp3",
+      "duration": 1.81,
+      "sha256": "420bc4113179bfe76c01c9875bd81ec4688cd6e49d93b891f60ec967aeaf9250",
+      "qaTranscript": "There are 12 planes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "There",
+          "start": 0.0,
+          "end": 0.16
+        },
+        {
+          "word": "are",
+          "start": 0.16,
+          "end": 0.34
+        },
+        {
+          "word": "twelve",
+          "start": 0.34,
+          "end": 0.58
+        },
+        {
+          "word": "planes",
+          "start": 0.66,
+          "end": 1.2
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19801
+    },
+    "cue/count": {
+      "text": "Let's count together.",
+      "src": "assets/unit5/lesson4/audio/cue/count.mp3",
+      "duration": 1.545,
+      "sha256": "c8181148af0db928c2ae4cacfc24255967647e06ffd26dde9b6e686a09aaf335",
+      "qaTranscript": "Let's count together.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Let's",
+          "start": 0.0,
+          "end": 0.36
+        },
+        {
+          "word": "count",
+          "start": 0.36,
+          "end": 0.52
+        },
+        {
+          "word": "together",
+          "start": 0.52,
+          "end": 0.96
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19814
+    },
+    "cue/choose": {
+      "text": "Listen and choose.",
+      "src": "assets/unit5/lesson4/audio/cue/choose.mp3",
+      "duration": 2.054,
+      "sha256": "0b6f7b9165aa9136994651fd294d92d84e0f404236694373fcc4b94bb323e029",
+      "qaTranscript": "Listen and choose.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Listen",
+          "start": 0.0,
+          "end": 0.18
+        },
+        {
+          "word": "and",
+          "start": 0.18,
+          "end": 0.94
+        },
+        {
+          "word": "choose",
+          "start": 0.94,
+          "end": 1.34
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19827
+    },
+    "cue/open": {
+      "text": "Open the crate.",
+      "src": "assets/unit5/lesson4/audio/cue/open.mp3",
+      "duration": 1.261,
+      "sha256": "b93ce42c9d7b65c9f771cb6a305293673d7ec9165cd7cbf8efc44e90854bf7e4",
+      "qaTranscript": "Open the crate.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Open",
+          "start": 0.0,
+          "end": 0.12
+        },
+        {
+          "word": "the",
+          "start": 0.12,
+          "end": 0.48
+        },
+        {
+          "word": "crate",
+          "start": 0.48,
+          "end": 1.12
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19840
+    },
+    "cue/how-many": {
+      "text": "How many?",
+      "src": "assets/unit5/lesson4/audio/cue/how-many.mp3",
+      "duration": 1.012,
+      "sha256": "48f48f78e5b2fcdfc41a52bca609b0c3fd836164ac89cd8d30f3f361cbb9684c",
+      "qaTranscript": "How many? //",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "How",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "many",
+          "start": 0.24,
+          "end": 0.46
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19853
+    },
+    "orders/eleven": {
+      "text": "Pack eleven mangoes.",
+      "src": "assets/unit5/lesson4/audio/orders/eleven.mp3",
+      "duration": 2.48,
+      "sha256": "7b17159430c9d24949fd319e95dd53ce97ca8f0b0dc024351c738acc0111fc15",
+      "qaTranscript": "Pack 11. Mangoes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Pack",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "eleven",
+          "start": 0.22,
+          "end": 0.6
+        },
+        {
+          "word": "mangoes",
+          "start": 0.6,
+          "end": 2.46
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19866
+    },
+    "orders/twelve": {
+      "text": "Pack twelve mangoes.",
+      "src": "assets/unit5/lesson4/audio/orders/twelve.mp3",
+      "duration": 2.419,
+      "sha256": "5af4bb47e509701695057cffa46752a5b745ad521b96487805cda5911d995248",
+      "qaTranscript": "Pack 12. Mangoes.",
+      "transcriptMatch": true,
+      "humanReviewed": false,
+      "words": [
+        {
+          "word": "Pack",
+          "start": 0.0,
+          "end": 0.22
+        },
+        {
+          "word": "twelve",
+          "start": 0.22,
+          "end": 0.66
+        },
+        {
+          "word": "mangoes",
+          "start": 0.66,
+          "end": 2.4
+        }
+      ],
+      "alignmentValid": true,
+      "alignmentMethod": "Whisper acoustic alignment against exact recorded script",
+      "seed": 19980
+    }
+  },
+  "version": "20261208-number-fair1",
+  "engine": "Higgs Audio V3 local cached weights",
+  "voice": "Approved Unit 3 Belinda reference; original pitch, no pitch shift",
+  "referenceSha256": "8a6e483739144be6afa2735c41441d2970588fc089139685547a964c76510d07",
+  "humanReviewed": false,
+  "limits": "Automated transcript and alignment QA only. Listening approval and child outcomes are not measured.",
+  "scope": "Whole finite number/quantity/order recordings; spoken cardinal number and written numeral are distinct teaching representations."
+}
