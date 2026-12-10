@@ -1,31 +1,31 @@
 {
   "status": "PASS",
-  "revision": "130fe8e",
+  "revision": "8c2c1b4",
   "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
   "files": [
     {
       "file": "index.html",
       "match": true,
-      "sha256": "fc11cef7f310ca707eea8d5e027c7811c56363e682a657400d08c6367a762210",
-      "expected": "fc11cef7f310ca707eea8d5e027c7811c56363e682a657400d08c6367a762210"
+      "sha256": "705e35de1f515d2a636f13b42d3459e667f2efb04c2fcda51091c1826b9e6f0a",
+      "expected": "705e35de1f515d2a636f13b42d3459e667f2efb04c2fcda51091c1826b9e6f0a"
     },
     {
       "file": "data/units.js",
       "match": true,
-      "sha256": "08b252c71dae0c7b3fbc9dd6ca6edd023e4905b035878ca2e86a60748bcbc619",
-      "expected": "08b252c71dae0c7b3fbc9dd6ca6edd023e4905b035878ca2e86a60748bcbc619"
+      "sha256": "d40726248409c9f01b60741d8fe870cdc46f27a0883b7152050988d80aec1186",
+      "expected": "d40726248409c9f01b60741d8fe870cdc46f27a0883b7152050988d80aec1186"
     },
     {
       "file": "shared/unit5-letter-play.js",
       "match": true,
-      "sha256": "717ecd29225763493d13d5e850a9e6cdc6db256442ee30cfd617bf6f541ae09b",
-      "expected": "717ecd29225763493d13d5e850a9e6cdc6db256442ee30cfd617bf6f541ae09b"
+      "sha256": "3fb48fbc835a3b832509edca85b5da07f5d4ccc87bfac442f8410fb420e7c7b0",
+      "expected": "3fb48fbc835a3b832509edca85b5da07f5d4ccc87bfac442f8410fb420e7c7b0"
     },
     {
       "file": "shared/unit5-letter-play.css",
       "match": true,
-      "sha256": "907153921e68fcf7b996f108aaa9d2e01d7b4683ede30421a26f06d72e017fad",
-      "expected": "907153921e68fcf7b996f108aaa9d2e01d7b4683ede30421a26f06d72e017fad"
+      "sha256": "5804cafe1c795a75312a51cb652c4fef11a76a75e68bcbca6dabe7804b13cd8a",
+      "expected": "5804cafe1c795a75312a51cb652c4fef11a76a75e68bcbca6dabe7804b13cd8a"
     },
     {
       "file": "shared/vendor/planck/planck.min.js",
@@ -48,8 +48,8 @@
     {
       "file": "assets/unit5/lesson5/CREDITS.md",
       "match": true,
-      "sha256": "2ea6eacc7763a1d903076062d9baf09691ae3623a92a6736ccc3a9faa2b133fa",
-      "expected": "2ea6eacc7763a1d903076062d9baf09691ae3623a92a6736ccc3a9faa2b133fa"
+      "sha256": "04eb54ec2045c626fc7fb027867b729035551c7f7d67c7ffe821d22fcdfd0b05",
+      "expected": "04eb54ec2045c626fc7fb027867b729035551c7f7d67c7ffe821d22fcdfd0b05"
     },
     {
       "file": "assets/unit5/lesson5/audio/clips.js",
@@ -138,8 +138,8 @@
     {
       "file": "assets/unit5/lesson5/catalog.html",
       "match": true,
-      "sha256": "a09ad8b5d8cd5a29546a4e78ebddd8ece05f0b8e1b6e1c67e0da23448d548a74",
-      "expected": "a09ad8b5d8cd5a29546a4e78ebddd8ece05f0b8e1b6e1c67e0da23448d548a74"
+      "sha256": "7b90c2281d1855a2733cc634757fd952ce4980fe1ef75e5a455b0a46109f93a4",
+      "expected": "7b90c2281d1855a2733cc634757fd952ce4980fe1ef75e5a455b0a46109f93a4"
     },
     {
       "file": "assets/unit5/lesson5/letters/n-lower-glow.png",
@@ -192,8 +192,8 @@
     {
       "file": "assets/unit5/lesson5/manifest-assets.json",
       "match": true,
-      "sha256": "4a12c0c358421cee2c785d4463c064adb04b05d814b76a2c9f6c6b8d09f8ecc6",
-      "expected": "4a12c0c358421cee2c785d4463c064adb04b05d814b76a2c9f6c6b8d09f8ecc6"
+      "sha256": "8825297c9f316ba2c7699ed211f40b33c8a79b8780a2450c8a8a18fb788e7050",
+      "expected": "8825297c9f316ba2c7699ed211f40b33c8a79b8780a2450c8a8a18fb788e7050"
     },
     {
       "file": "assets/unit5/lesson5/meet/cover-v2.webp",
@@ -202,10 +202,16 @@
       "expected": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
     },
     {
+      "file": "assets/unit5/lesson5/meet/cover-v3.webp",
+      "match": true,
+      "sha256": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081",
+      "expected": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081"
+    },
+    {
       "file": "assets/unit5/lesson5/meet/cover.webp",
       "match": true,
-      "sha256": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941",
-      "expected": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
+      "sha256": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081",
+      "expected": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081"
     },
     {
       "file": "assets/unit5/lesson5/meet/scene.webp",
@@ -292,10 +298,16 @@
       "expected": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
     },
     {
+      "file": "assets/unit5/lesson5/pinball/cover-v3.webp",
+      "match": true,
+      "sha256": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6",
+      "expected": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6"
+    },
+    {
       "file": "assets/unit5/lesson5/pinball/cover.webp",
       "match": true,
-      "sha256": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497",
-      "expected": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
+      "sha256": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6",
+      "expected": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6"
     },
     {
       "file": "assets/unit5/lesson5/pinball/flipper.webp",
@@ -324,8 +336,8 @@
     {
       "file": "assets/unit5/lesson5/prompts.json",
       "match": true,
-      "sha256": "dd28239a15dc38af485b64cbbe7fae4eea6ebe71b2b7c5b89b15c53b302898e6",
-      "expected": "dd28239a15dc38af485b64cbbe7fae4eea6ebe71b2b7c5b89b15c53b302898e6"
+      "sha256": "b93cf0c961bf7d227bd946f2f23f2b96914eeee6641305f4f198271124e575d9",
+      "expected": "b93cf0c961bf7d227bd946f2f23f2b96914eeee6641305f4f198271124e575d9"
     },
     {
       "file": "assets/unit5/lesson5/sfx/bell.wav",
@@ -370,10 +382,16 @@
       "expected": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
     },
     {
+      "file": "assets/unit5/lesson5/switch/cover-v3.webp",
+      "match": true,
+      "sha256": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb",
+      "expected": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb"
+    },
+    {
       "file": "assets/unit5/lesson5/switch/cover.webp",
       "match": true,
-      "sha256": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785",
-      "expected": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
+      "sha256": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb",
+      "expected": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb"
     },
     {
       "file": "assets/unit5/lesson5/switch/scene.webp",
@@ -416,6 +434,36 @@
       "match": true,
       "sha256": "d29ca699123bf20c04a129257863d8f66c6954e037ff79ad5fe8f399cd4e5883",
       "expected": "d29ca699123bf20c04a129257863d8f66c6954e037ff79ad5fe8f399cd4e5883"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/manifest.json",
+      "match": true,
+      "sha256": "4175e06cacdbaf1a26be67c171bbf1dd142818c3534df1e5745462a96ada9389",
+      "expected": "4175e06cacdbaf1a26be67c171bbf1dd142818c3534df1e5745462a96ada9389"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/neck.webp",
+      "match": true,
+      "sha256": "4977a2e0cd9bb1ed1e876a28028c16baffbceddcf67c80f10b1b621b4c40dc37",
+      "expected": "4977a2e0cd9bb1ed1e876a28028c16baffbceddcf67c80f10b1b621b4c40dc37"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/nose.webp",
+      "match": true,
+      "sha256": "d23f179d14ba059c7ea7a9000ca27feeaac0979b4d4330634ad32370f82eb7d8",
+      "expected": "d23f179d14ba059c7ea7a9000ca27feeaac0979b4d4330634ad32370f82eb7d8"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/octopus.webp",
+      "match": true,
+      "sha256": "b5e25774937e1d975e2b5916397e734b3291917c3753340b425fe796ed068482",
+      "expected": "b5e25774937e1d975e2b5916397e734b3291917c3753340b425fe796ed068482"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/orange.webp",
+      "match": true,
+      "sha256": "4e3304011d5c28460127a7855acb31af23dd0704a6c02fdc941e152f9e575002",
+      "expected": "4e3304011d5c28460127a7855acb31af23dd0704a6c02fdc941e152f9e575002"
     },
     {
       "file": "assets/unit5/lesson5/vocab/neck.webp",
