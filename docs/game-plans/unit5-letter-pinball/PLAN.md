@@ -1,5 +1,5 @@
 # Letter Play Park — Unit5 Lesson5
-Status: core public gameplay PASS at11853c0; cover polish publication pending. Stack approved by user "vay lam di" after Planck.js + Canvas2D proposal.
+Status: published, latest native public gameplay/edge/file checks PASS at130fe8e. Stack approved by user "vay lam di" after Planck.js + Canvas2D proposal.
 ## Curriculum evidence
 Printed42 / PDF43 verified visually in local supplied classbook. SHA2565b378bb56e7f3ff53341627e3fa4e06218ff1b546a0bb0ae18b79723c9e78100. Targets Nn nose/neck; Oo orange/octopus. Book image vocabulary crops, not generated substitutes. Local evidence only; whole PDF will not be published.
 ## Design
@@ -15,7 +15,7 @@ unit5/lesson5: meet-no / u5nomeet; letter-pinball / u5nopinball; letter-switch /
 - [x] Twelve native Higgs/Belinda whole takes; ASR and acoustic word alignment PASS. First-sound practice explicitly uses full nose/orange words; isolated phonemes are not claimed/borrowed.
 - [x] Native browser full pinball route/return and present played; first movement inspected before later polish. Curved rails replaced sharp corners that trapped the first trial ball.
 - [x] Three modes / five widths. Native8round pinball, wrong reverse travel, muted supported play, pointer pull/touch tap/fullscreen, media failure recovery, reduced motion and cleanup PASS. Keyboard uses native labelled buttons; full keyboard-only sequence not yet independently measured.
-- [ ] Public source bytes and actual replay after publish.
+- [x] Latest130fe8e public:73 production files exact; full native replay and edge checks PASS after final listening/immutable-result guards.
 
 ## Implementation observations
 - Planck dynamic ball has collision fixtures, hinged six-spoke spinner and revolute motor/limited flipper. A bounded guide force keeps the chosen channel reliable; launch power changes initial velocity, never answer correctness. Rails use sampled Catmull-Rom curves and continuous offsets. Native metrics recorded nonzero contacts, arrival and actual spinner/flipper rotation.9second stuck-ball recovery is neutral, no award. Wrong selection travels back through the same physical route, then reopens listening.
@@ -36,3 +36,8 @@ Public menu review found the first Meet/Switch thumbnails too empty. Exported2:1
 Listening integrity checkpoint: hide the printed answer during quiz listening (presentation and accepted-answer replay retain native word glow). Hear again after a resolved answer now replays without reopening the launch/choice gate, preventing repeated awards for the same round. This was found in final source review and gets native replay regression before final publication.
 
 Accepted-round integrity: immutable per-round launch/pick guards and resume restore prevent duplicate credit. Native tests now explicitly replay Hear again after a correct round and mute/resume an accepted round; count remains1 and launch stays disabled. Later listening captions show Listen… until the answer is accepted. Native final guards/replay/5width checks PASS; latest public verification pending.
+
+## Final public checkpoint —130fe8e
+GitHub Pages run48454376421 completed success. public/files.json:73 production files byte-match. public/result.json: all8pinball rounds plus reverse wrong route, all8Switch matches/final,4present words, sentence currentTime glow,5viewport widths, reduced motion and SPA cleanup PASS. Hear-again regression keeps the accepted round resolved and its result count unchanged. Later quiz listening hides the printed answer. public/edges.json: touch, pointer pull, fullscreen, accepted-round pause/resume, muted supported play, failed media recovery, native keyboard Enter/Space and catalogue decode PASS. No page errors or missing resources in full gameplay replay.
+The user browser has the latest lesson menu and native asset catalogue open. Complete6pose GIF, images/book crops, generated UI/mechanism sources and all12whole Higgs takes retained. First sounds are modelled in full words nose/orange; no isolated phoneme approval or child-learning efficacy claim. Previous pending statements above describe earlier checkpoints, superseded by this final public check.
+Unrelated Unit4 bench source edits and its two worktree cache tags were preserved unstaged. Old units, existing progress and voice/evaluator providers were not rewritten.

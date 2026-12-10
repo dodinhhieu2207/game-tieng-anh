@@ -38,13 +38,13 @@
   "errors": [],
   "missing": [],
   "physics": {
-    "contacts": 62,
+    "contacts": 61,
     "arrivals": 10,
     "launches": 9,
-    "stepCount": 3408,
+    "stepCount": 3455,
     "lastCancel": "released",
     "wheelAngle": -0.21944258912912953,
     "flipperAngle": -0.4349065850398879
   },
-  "implementationRevision": "11853c0"
+  "implementationRevision": "130fe8e"
 }
