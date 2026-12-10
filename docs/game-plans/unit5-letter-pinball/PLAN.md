@@ -32,3 +32,7 @@ GitHub Pages run48453005113 completed success.70 production files byte-match. Pu
 
 ## Cover polish checkpoint
 Public menu review found the first Meet/Switch thumbnails too empty. Exported2:1 cover-v2.webp with actual letter/book/object assets in each; cache-safe new paths. Runtime code is byte-identical to11853c0 after substituting /cover.webp with /cover-v2.webp; no learning/physics behavior changed in this polish. Latest cover/public asset verification pending.
+
+Listening integrity checkpoint: hide the printed answer during quiz listening (presentation and accepted-answer replay retain native word glow). Hear again after a resolved answer now replays without reopening the launch/choice gate, preventing repeated awards for the same round. This was found in final source review and gets native replay regression before final publication.
+
+Accepted-round integrity: immutable per-round launch/pick guards and resume restore prevent duplicate credit. Native tests now explicitly replay Hear again after a correct round and mute/resume an accepted round; count remains1 and launch stays disabled. Later listening captions show Listen… until the answer is accepted. Native final guards/replay/5width checks PASS; latest public verification pending.

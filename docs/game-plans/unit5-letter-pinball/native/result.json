@@ -4,7 +4,7 @@
   "native": [
     "8 correct native launches, actual Planck collisions/arrival, 1 wrong reverse return without award, later independent hearing, final completion",
     "present names/4 book words; completion only after actual native ended; whole-sentence word glow on actual currentTime",
-    "Switch wrong/right picture choice, no score for wrong or for hearing model",
+    "Switch eight native picture matches and final completion; wrong/heard model never awards",
     "reduced motion uses same selected-answer logic, native simulated arrival with no long motion",
     "SPA leave while voice active disposes audio/world/rAF/listeners"
   ],
@@ -38,12 +38,12 @@
   "errors": [],
   "missing": [],
   "physics": {
-    "contacts": 61,
+    "contacts": 64,
     "arrivals": 10,
     "launches": 9,
-    "stepCount": 3455,
+    "stepCount": 3314,
     "lastCancel": "released",
-    "wheelAngle": -0.33779451602371147,
-    "flipperAngle": -0.4349065850398878
+    "wheelAngle": -0.21944258912912953,
+    "flipperAngle": -0.4349065850398879
   }
 }
