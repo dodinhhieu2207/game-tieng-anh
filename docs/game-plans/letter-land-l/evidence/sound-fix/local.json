@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "letter": "M",
+      "sound": "http://127.0.0.1:8765/assets/letters/m/sound-m-higgs-v2.wav",
+      "nativeEnded": true
+    },
+    {
+      "letter": "O",
+      "sound": "http://127.0.0.1:8765/assets/letters/o/sound-o-higgs-v1.wav",
+      "nativeEnded": true
+    }
+  ]
+}

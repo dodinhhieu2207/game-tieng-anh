@@ -1,0 +1,10 @@
+{
+  "source": "assets/unit5/lesson5/audio/words/octopus.mp3",
+  "sourceSha256": "88659d71e0fc64b154d28793602861f17127242bd927f710ade74d2f2a05e08a",
+  "src": "assets/letters/o/sound-o-higgs-v1.wav",
+  "sha256": "5fe3cc294650c4f28625ac3575c7027ef71b425cabfecf721c16f45ccfaa7e82",
+  "voice": "Existing Unit5 Higgs Belinda whole-word take",
+  "processing": "Single contiguous initial-vowel excerpt 0.044-0.192s, before first low-energy stop closure;3ms/8ms edge fades,50ms lead and180ms tail silence. No looping, time stretching, pitch shift or new speaker.",
+  "kind": "initial vowel exemplar from octopus",
+  "review": "Acoustic speech/closure boundary and native playback checked. Independent human phonetic/accent approval remains unmeasured; ASR not used as certification."
+}

@@ -1,0 +1,9 @@
+{
+  "source": "assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",
+  "sourceSha256": "cfedb5061c73041d30522589f6c92fc20cde0b0ab1394a6ba9f58c7aa68ebcca",
+  "src": "assets/letters/m/sound-m-higgs-v2.wav",
+  "sha256": "13a5b4505447ced6b64741634d29581fa50485f7e6a2bf8d7314c2d7b23df8df",
+  "voice": "Existing same-reference Higgs Belinda nasal take",
+  "processing": "Single sustained nasal portion0.14-0.76s;8ms/12ms fades;50ms lead and150ms tail silence. No looping, stretch, pitch or foreign speaker.",
+  "review": "Original source acoustic low-band nasal review retained. User reported hearing letter name; onset excluded and delayed auto-letter interruption fixed. Native playback is not independent phonetic certification."
+}

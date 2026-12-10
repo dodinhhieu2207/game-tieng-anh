@@ -1458,11 +1458,11 @@ const letterData={
      words:[{word:"key",image:"assets/key-quest/key.png",audio:"assets/key-quest/audio/key.mp3"},{word:"kangaroo",image:"assets/key-quest/kangaroo.png",audio:"assets/key-quest/audio/kangaroo.mp3"}]},
   L:{upper:"L",lower:"l",color:"#2b8a3e",soft:"#dcf5e1",soundSay:"lll",upperImage:"assets/kl-letters/upper-l.png",lowerImage:"assets/kl-letters/lower-l.png",letterAudio:"assets/key-quest/audio/letter-l.mp3",soundAudio:"assets/audio/sound-l.mp3",chantAudio:null,
      words:[{word:"lion",image:"assets/key-quest/lion.png",audio:"assets/key-quest/audio/lion.mp3"},{word:"lollipop",image:"assets/key-quest/lollipop.png",audio:"assets/key-quest/audio/lollipop.mp3"}]},
-  M:{upper:"M",lower:"m",color:"#c2255c",soft:"#ffdfeb",soundSay:"mmm",upperImage:"assets/letters/m/upper-unit5.webp",lowerImage:"assets/letters/m/lower-unit5.webp",letterAudio:"assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",soundAudio:"assets/unit5/lesson3/audio/phonics/m-higgs-v1.mp3",chantAudio:null,
+  M:{upper:"M",lower:"m",color:"#c2255c",soft:"#ffdfeb",soundSay:"",soundLabel:"Sound /m/",upperImage:"assets/letters/m/upper-unit5.webp",lowerImage:"assets/letters/m/lower-unit5.webp",letterAudio:"assets/unit5/lesson3/audio/letter/name-higgs-v2.mp3",soundAudio:"assets/letters/m/sound-m-higgs-v2.wav",chantAudio:null,
      words:[{word:"man",image:"assets/unit5/lesson3/motion/wave/idle.webp",audio:"assets/unit5/lesson3/audio/words/man.mp3"},{word:"mango",image:"assets/unit5/lesson3/props/mango.webp",audio:"assets/unit5/lesson3/audio/words/mango.mp3"}]},
   N:{upper:"N",lower:"n",color:"#1971c2",soft:"#dbeafe",soundSay:"nose",soundLabel:"N in nose",soundInWord:true,upperImage:"assets/unit5/lesson5/letters/n-upper-idle.png",lowerImage:"assets/unit5/lesson5/letters/n-lower-idle.png",letterAudio:"assets/unit5/lesson5/audio/letters/n.mp3",soundAudio:"assets/unit5/lesson5/audio/words/nose.mp3",chantAudio:null,
      words:[{word:"nose",image:"assets/unit5/lesson5/vocab-v2/nose.webp",audio:"assets/unit5/lesson5/audio/words/nose.mp3"},{word:"neck",image:"assets/unit5/lesson5/vocab-v2/neck.webp",audio:"assets/unit5/lesson5/audio/words/neck.mp3"}]},
-  O:{upper:"O",lower:"o",color:"#f08c00",soft:"#fff1cc",soundSay:"orange",soundLabel:"O in orange",soundInWord:true,upperImage:"assets/unit5/lesson5/letters/o-upper-idle.png",lowerImage:"assets/unit5/lesson5/letters/o-lower-idle.png",letterAudio:"assets/unit5/lesson5/audio/letters/o.mp3",soundAudio:"assets/unit5/lesson5/audio/words/orange.mp3",chantAudio:null,
+  O:{upper:"O",lower:"o",color:"#f08c00",soft:"#fff1cc",soundSay:"",soundLabel:"Sound",upperImage:"assets/unit5/lesson5/letters/o-upper-idle.png",lowerImage:"assets/unit5/lesson5/letters/o-lower-idle.png",letterAudio:"assets/unit5/lesson5/audio/letters/o.mp3",soundAudio:"assets/letters/o/sound-o-higgs-v1.wav",chantAudio:null,
      words:[{word:"orange",image:"assets/unit5/lesson5/vocab-v2/orange.webp",audio:"assets/unit5/lesson5/audio/words/orange.mp3"},{word:"octopus",image:"assets/unit5/lesson5/vocab-v2/octopus.webp",audio:"assets/unit5/lesson5/audio/words/octopus.mp3"}]},
   P:{upper:"P",lower:"p",color:"#ae3ec9",soft:"#f6e2fb",soundSay:"puh",letterAudio:"assets/audio/letter-p.mp3",soundAudio:"assets/audio/sound-p.mp3",chantAudio:null,
      words:[{word:"pig",emoji:"🐷",image:"assets/letters/p/pig.png",audio:"assets/audio/pig.mp3"},{word:"pen",emoji:"🖊️",image:"assets/letters/p/pen.png",audio:"assets/audio/pen.mp3"}]},
@@ -1580,7 +1580,10 @@ function renderLetterCards(){
     if(t.dataset.word){const w=findWord(t.dataset.word);if(w)sayLetterThenWord(w,t);}
   };
 }
+let letterDetailVoiceTimer=null;
+function cancelLetterDetailVoice(){clearTimeout(letterDetailVoiceTimer);letterDetailVoiceTimer=null;}
 function openLetterDetail(key){
+  cancelLetterDetailVoice();
   const L=letterData[key];if(!L)return;const box=document.getElementById('abcDetail');if(!box)return;
   document.querySelectorAll('.abc-card').forEach(c=>c.classList.toggle('selected',c.dataset.letter===key));
   box.hidden=false;box.dataset.letter=key;
@@ -1593,6 +1596,7 @@ function openLetterDetail(key){
   </div>`;
   box.onclick=event=>{
     const t=event.target.closest('button');if(!t)return;
+    cancelLetterDetailVoice();
     if('close' in t.dataset){closeLetterDetail();return;}
     if(t.dataset.word){const w=findWord(t.dataset.word);if(w)sayLetterThenWord(w,t);return;}
     const act=t.dataset.act;
@@ -1600,9 +1604,9 @@ function openLetterDetail(key){
     else if(act==='build'){games.letterfly.filter=L.upper;openGame('letterfly');}
   };
   setTimeout(()=>box.scrollIntoView({behavior:'smooth',block:'nearest'}),60);
-  if(els.autoVoice?.checked)setTimeout(()=>{if(box.dataset.letter===key&&!box.hidden)sayLetterSound(L);},400);
+  if(els.autoVoice?.checked)letterDetailVoiceTimer=setTimeout(()=>{letterDetailVoiceTimer=null;if(box.dataset.letter===key&&!box.hidden)sayLetterSound(L);},400);
 }
-function closeLetterDetail(){const box=document.getElementById('abcDetail');if(box){box.hidden=true;box.innerHTML='';}document.querySelectorAll('.abc-card.selected').forEach(c=>c.classList.remove('selected'));letterAudio.stop();}
+function closeLetterDetail(){cancelLetterDetailVoice();const box=document.getElementById('abcDetail');if(box){box.hidden=true;box.innerHTML='';}document.querySelectorAll('.abc-card.selected').forEach(c=>c.classList.remove('selected'));letterAudio.stop();}
 function backToLetters(){setSpace('letters',{scroll:false});showHome();}
 
 /* ---------- BUILD THE WORD ---------- */
