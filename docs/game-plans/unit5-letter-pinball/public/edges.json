@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "origin": "https://dodinhhieu2207.github.io/game-tieng-anh/",
+  "checks": [
+    "390px touch native choose/tap launch/actual arrival",
+    "native fullscreen enter/exit",
+    "real pointer pull launches; mute midflight cancels without awarding",
+    "muted picture-supported play labelled assisted, no invented independent hearing",
+    "native media failure gives neutral retry with no grade; real recovery playback",
+    "native keyboard Enter selects lane, Space launches, actual arrival earns one result",
+    "catalogue all three links, six registered poses, original pieces and book crops decode"
+  ],
+  "implementationRevision": "11853c0"
+}

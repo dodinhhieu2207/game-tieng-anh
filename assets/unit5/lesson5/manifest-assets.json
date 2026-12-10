@@ -162,9 +162,14 @@
       "sha256": "e2083c8ad45ef04fb2579cb96e06bb315cfe40ceaa3316dc4b8646ae887c0980"
     },
     {
+      "file": "assets/unit5/lesson5/meet/cover-v2.webp",
+      "bytes": 65432,
+      "sha256": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
+    },
+    {
       "file": "assets/unit5/lesson5/meet/cover.webp",
-      "bytes": 55332,
-      "sha256": "63f7dc7c350b1a517e5355b8aef5e20f8caae1c686d16c01e75d0f3daecb3030"
+      "bytes": 65432,
+      "sha256": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
     },
     {
       "file": "assets/unit5/lesson5/meet/scene.webp",
@@ -237,9 +242,14 @@
       "sha256": "22c6aa2b5aa5d6554bc52bbd9c6f14446c2336fd08ecdee809b455a6628779ad"
     },
     {
+      "file": "assets/unit5/lesson5/pinball/cover-v2.webp",
+      "bytes": 59044,
+      "sha256": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
+    },
+    {
       "file": "assets/unit5/lesson5/pinball/cover.webp",
-      "bytes": 48698,
-      "sha256": "926f2b953e0749ae72a1b88dbc117c5eccfec1e5c4a6ad97b878702533541605"
+      "bytes": 59044,
+      "sha256": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
     },
     {
       "file": "assets/unit5/lesson5/pinball/flipper.webp",
@@ -302,9 +312,14 @@
       "sha256": "97458fe930de188373cbb75ad67e0923cf657628e1c67718aea9ae18994fb1c4"
     },
     {
+      "file": "assets/unit5/lesson5/switch/cover-v2.webp",
+      "bytes": 85656,
+      "sha256": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
+    },
+    {
       "file": "assets/unit5/lesson5/switch/cover.webp",
-      "bytes": 85636,
-      "sha256": "e7f8dddb643e176ab367b494295cb5e7fa38c9f3379fac567f4ec82dd01985cc"
+      "bytes": 85656,
+      "sha256": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
     },
     {
       "file": "assets/unit5/lesson5/switch/scene.webp",

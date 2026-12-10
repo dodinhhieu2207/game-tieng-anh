@@ -45,11 +45,24 @@ def scenes():
  for name,title in [('meet','Meet Nn & Oo'),('pinball','Letter Pinball'),('switch','Letter Switch')]:
   p=A/name/('board.webp' if name=='pinball' else 'scene.webp')
   if not p.exists():continue
-  im=Image.open(p).convert('RGBA').resize((768,512));d=ImageDraw.Draw(im);f=ImageFont.truetype(str(ROOT/'assets/fonts/Nunito.ttf'),52);box=d.textbbox((0,0),title,font=f);x=(768-(box[2]-box[0]))/2;d.rounded_rectangle((x-20,18,x+box[2]-box[0]+20,99),radius=22,fill='#fff6dc',outline='#f2ba43',width=3);d.text((x,22),title,font=f,fill='#153f60');
-  if name=='pinball':
-   for ch,x in [('N',180),('O',470)]:im.alpha_composite(Image.open(A/'letters'/f'{ch.lower()}-upper-idle.png').resize((100,112)),(x,80))
-   ball=Image.open(A/'pinball/ball.webp');ball.thumbnail((95,95));im.alpha_composite(ball,(580,325))
-  im.convert('RGB').save(A/name/'cover.webp',quality=93)
+  im=Image.open(p).convert('RGBA').resize((768,384))
+  def paste(path,box):
+   pic=Image.open(A/path).convert('RGBA');pic.thumbnail((box[2],box[3]));im.alpha_composite(pic,(box[0]+(box[2]-pic.width)//2,box[1]+(box[3]-pic.height)//2))
+  if name=='meet':
+   for ch,x in [('N',175),('n',270),('O',475),('o',570)]:paste('letters/'+ch.lower()+'-'+('upper' if ch.isupper() else 'lower')+'-idle.png',(x-45,82,90,110))
+   for word,x in [('nose',145),('neck',255),('orange',445),('octopus',555)]:paste('vocab/'+word+'.webp',(x-36,215,100,112))
+  elif name=='pinball':
+   for ch,x in [('N',200),('O',465)]:paste('letters/'+ch.lower()+'-upper-idle.png',(x,85,88,100))
+   paste('pinball/wheel.webp',(450,205,110,110));paste('pinball/plunger.webp',(640,170,55,140));paste('pinball/ball.webp',(590,230,48,48));paste('motion/idle.webp',(55,220,110,132));paste('vocab/orange.webp',(230,225,110,110))
+  else:
+   for word,x in zip(['nose','neck','orange','octopus'],[110,260,410,560]):
+    paste('ui/carriage.webp',(x-8,170,150,160));paste('vocab/'+word+'.webp',(x+23,204,83,72))
+   paste('motion/idle.webp',(12,265,75,95))
+  d=ImageDraw.Draw(im);f=ImageFont.truetype(str(ROOT/'assets/fonts/Nunito.ttf'),43);f.set_variation_by_axes([900]);b=d.textbbox((0,0),title,font=f);tw=b[2]-b[0];x=(768-tw)/2
+  d.rounded_rectangle((x-24,14,x+tw+24,82),radius=23,fill='#fff7dd',outline='#e7ae34',width=3);d.text((x,17),title,font=f,fill='#153f60')
+  im.convert('RGB').save(A/name/'cover-v2.webp',quality=95)
+  im.convert('RGB').save(A/name/'cover.webp',quality=95)
+
 def manifest():
  rows=[]
  for p in sorted(A.rglob('*')):

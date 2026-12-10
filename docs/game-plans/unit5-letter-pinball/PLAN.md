@@ -1,5 +1,5 @@
 # Letter Play Park — Unit5 Lesson5
-Status: implementation and local native verification complete; public checks pending. Stack approved by user "vay lam di" after Planck.js + Canvas2D proposal.
+Status: core public gameplay PASS at11853c0; cover polish publication pending. Stack approved by user "vay lam di" after Planck.js + Canvas2D proposal.
 ## Curriculum evidence
 Printed42 / PDF43 verified visually in local supplied classbook. SHA2565b378bb56e7f3ff53341627e3fa4e06218ff1b546a0bb0ae18b79723c9e78100. Targets Nn nose/neck; Oo orange/octopus. Book image vocabulary crops, not generated substitutes. Local evidence only; whole PDF will not be published.
 ## Design
@@ -26,3 +26,9 @@ unit5/lesson5: meet-no / u5nomeet; letter-pinball / u5nopinball; letter-switch /
 - Native reports: native/result.json and native/edges.json.12audio clips automated transcript/alignment PASS; not independent human phonetic certification or child learning efficacy. Whole source book remains local; no full PDF or full-page crop staged.
 
 Existing-route regression: tests/shared-emotes.cjs PASS after adding the new runtime/routes (Number Match, Unit2 Egg Count, Unit4 textbook Story, shared speech-neutral protocol, five widths and original emote catalogue). No old gameplay source changed.
+
+## Public core verification —11853c0
+GitHub Pages run48453005113 completed success.70 production files byte-match. Public full native gameplay PASS: eight pinball launches plus wrong reverse travel, eight Switch matches/final, all4present words, actual sentence glow,5widths, reduced motion, SPA disposal. Edge PASS: touch tap, pointer pull, fullscreen, mute/assisted resume, actual failed-media recovery, native keyboard Enter/Space, all catalogue image decodes. No new microphone/Cloudflare requests or AI pronunciation claims.
+
+## Cover polish checkpoint
+Public menu review found the first Meet/Switch thumbnails too empty. Exported2:1 cover-v2.webp with actual letter/book/object assets in each; cache-safe new paths. Runtime code is byte-identical to11853c0 after substituting /cover.webp with /cover-v2.webp; no learning/physics behavior changed in this polish. Latest cover/public asset verification pending.
