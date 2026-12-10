@@ -1,0 +1,70 @@
+{
+  "version": "20261210-original-vocab2",
+  "sameCharacter": [
+    "nose",
+    "neck"
+  ],
+  "alpha": true,
+  "registration": {
+    "bodyCrop": [
+      0,
+      40,
+      768,
+      808
+    ],
+    "noseContact": [
+      0.49,
+      0.53
+    ],
+    "neckContact": [
+      0.43,
+      0.72
+    ]
+  },
+  "assets": [
+    {
+      "word": "nose",
+      "src": "assets/unit5/lesson5/vocab-v2/nose.webp",
+      "size": [
+        768,
+        768
+      ],
+      "sha256": "d23f179d14ba059c7ea7a9000ca27feeaac0979b4d4330634ad32370f82eb7d8",
+      "source": "original built-in imagegen",
+      "review": "nose fingertip on nose; neck fingertip below jaw on bare neck; whole fruit; eight connected octopus arms inspected"
+    },
+    {
+      "word": "neck",
+      "src": "assets/unit5/lesson5/vocab-v2/neck.webp",
+      "size": [
+        768,
+        768
+      ],
+      "sha256": "4977a2e0cd9bb1ed1e876a28028c16baffbceddcf67c80f10b1b621b4c40dc37",
+      "source": "original built-in imagegen",
+      "review": "nose fingertip on nose; neck fingertip below jaw on bare neck; whole fruit; eight connected octopus arms inspected"
+    },
+    {
+      "word": "orange",
+      "src": "assets/unit5/lesson5/vocab-v2/orange.webp",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "4e3304011d5c28460127a7855acb31af23dd0704a6c02fdc941e152f9e575002",
+      "source": "original built-in imagegen",
+      "review": "nose fingertip on nose; neck fingertip below jaw on bare neck; whole fruit; eight connected octopus arms inspected"
+    },
+    {
+      "word": "octopus",
+      "src": "assets/unit5/lesson5/vocab-v2/octopus.webp",
+      "size": [
+        1254,
+        1254
+      ],
+      "sha256": "b5e25774937e1d975e2b5916397e734b3291917c3753340b425fe796ed068482",
+      "source": "original built-in imagegen",
+      "review": "nose fingertip on nose; neck fingertip below jaw on bare neck; whole fruit; eight connected octopus arms inspected"
+    }
+  ]
+}

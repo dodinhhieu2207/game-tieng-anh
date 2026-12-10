@@ -50,22 +50,22 @@ def scenes():
    pic=Image.open(A/path).convert('RGBA');pic.thumbnail((box[2],box[3]));im.alpha_composite(pic,(box[0]+(box[2]-pic.width)//2,box[1]+(box[3]-pic.height)//2))
   if name=='meet':
    for ch,x in [('N',175),('n',270),('O',475),('o',570)]:paste('letters/'+ch.lower()+'-'+('upper' if ch.isupper() else 'lower')+'-idle.png',(x-45,82,90,110))
-   for word,x in [('nose',145),('neck',255),('orange',445),('octopus',555)]:paste('vocab/'+word+'.webp',(x-36,215,100,112))
+   for word,x in [('nose',145),('neck',255),('orange',445),('octopus',555)]:paste('vocab-v2/'+word+'.webp',(x-36,215,100,112))
   elif name=='pinball':
    for ch,x in [('N',200),('O',465)]:paste('letters/'+ch.lower()+'-upper-idle.png',(x,85,88,100))
-   paste('pinball/wheel.webp',(450,205,110,110));paste('pinball/plunger.webp',(640,170,55,140));paste('pinball/ball.webp',(590,230,48,48));paste('motion/idle.webp',(55,220,110,132));paste('vocab/orange.webp',(230,225,110,110))
+   paste('pinball/wheel.webp',(450,205,110,110));paste('pinball/plunger.webp',(640,170,55,140));paste('pinball/ball.webp',(590,230,48,48));paste('motion/idle.webp',(55,220,110,132));paste('vocab-v2/orange.webp',(230,225,110,110))
   else:
    for word,x in zip(['nose','neck','orange','octopus'],[110,260,410,560]):
-    paste('ui/carriage.webp',(x-8,170,150,160));paste('vocab/'+word+'.webp',(x+23,204,83,72))
+    paste('ui/carriage.webp',(x-8,170,150,160));paste('vocab-v2/'+word+'.webp',(x+23,204,83,72))
    paste('motion/idle.webp',(12,265,75,95))
   d=ImageDraw.Draw(im);f=ImageFont.truetype(str(ROOT/'assets/fonts/Nunito.ttf'),43);f.set_variation_by_axes([900]);b=d.textbbox((0,0),title,font=f);tw=b[2]-b[0];x=(768-tw)/2
   d.rounded_rectangle((x-24,14,x+tw+24,82),radius=23,fill='#fff7dd',outline='#e7ae34',width=3);d.text((x,17),title,font=f,fill='#153f60')
-  im.convert('RGB').save(A/name/'cover-v2.webp',quality=95)
+  im.convert('RGB').save(A/name/'cover-v3.webp',quality=95)
   im.convert('RGB').save(A/name/'cover.webp',quality=95)
 
 def manifest():
  rows=[]
  for p in sorted(A.rglob('*')):
   if p.is_file() and p.name not in ['manifest-assets.json'] and p.suffix.lower() in ['.png','.webp','.gif','.wav','.mp3']:rows.append({'file':p.relative_to(ROOT).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()})
- (A/'manifest-assets.json').write_text(json.dumps({'source':'Original built-in imagegen toy kit; supplied book vocabulary crops; local Nunito glyphs; original seeded foley','files':rows},indent=2)+'\n',encoding='utf-8')
+ (A/'manifest-assets.json').write_text(json.dumps({'source':'Original built-in imagegen toy and vocabulary kits; local Nunito glyphs; original seeded foley. Legacy book crops retained but unused by current lesson.','files':rows},indent=2)+'\n',encoding='utf-8')
 if __name__=='__main__':parts();glyphs();foley();motion();scenes();manifest();print('Exported parts/glyphs/foley/motion/scenes')

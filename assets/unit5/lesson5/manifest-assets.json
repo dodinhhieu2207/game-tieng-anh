@@ -1,5 +1,5 @@
 {
-  "source": "Original built-in imagegen toy kit; supplied book vocabulary crops; local Nunito glyphs; original seeded foley",
+  "source": "Original built-in imagegen toy and vocabulary kits; local Nunito glyphs; original seeded foley. Legacy book crops retained but unused by current lesson.",
   "files": [
     {
       "file": "assets/unit5/lesson5/audio/cue/play.mp3",
@@ -167,9 +167,14 @@
       "sha256": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
     },
     {
+      "file": "assets/unit5/lesson5/meet/cover-v3.webp",
+      "bytes": 69250,
+      "sha256": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081"
+    },
+    {
       "file": "assets/unit5/lesson5/meet/cover.webp",
-      "bytes": 65432,
-      "sha256": "e31cc6f8f385f1a12147637c79ea456602e7b3b6c5601febc790fc9cdf47d941"
+      "bytes": 69250,
+      "sha256": "14368b56e9dce0fef2ff1de34a28f32967a6576a645427a760dc0e68e825b081"
     },
     {
       "file": "assets/unit5/lesson5/meet/scene.webp",
@@ -247,9 +252,14 @@
       "sha256": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
     },
     {
+      "file": "assets/unit5/lesson5/pinball/cover-v3.webp",
+      "bytes": 59272,
+      "sha256": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6"
+    },
+    {
       "file": "assets/unit5/lesson5/pinball/cover.webp",
-      "bytes": 59044,
-      "sha256": "b4c31a7e185eeb93567366d3341f5342b2da082858a00cd0e31e5c781903a497"
+      "bytes": 59272,
+      "sha256": "86268e0c743836554e23abe71acf78b7d05ace1f9e8d20480649b83de4c887c6"
     },
     {
       "file": "assets/unit5/lesson5/pinball/flipper.webp",
@@ -317,9 +327,14 @@
       "sha256": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
     },
     {
+      "file": "assets/unit5/lesson5/switch/cover-v3.webp",
+      "bytes": 84868,
+      "sha256": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb"
+    },
+    {
       "file": "assets/unit5/lesson5/switch/cover.webp",
-      "bytes": 85656,
-      "sha256": "36bb123f58b2edcb3f0d1ed87298752857159151e91d0bc3cbefecd62d111785"
+      "bytes": 84868,
+      "sha256": "2f765cd3b9be0fb487d6965480abf037d23e2f025275deadc067de4b01cd06eb"
     },
     {
       "file": "assets/unit5/lesson5/switch/scene.webp",
@@ -385,6 +400,41 @@
       "file": "assets/unit5/lesson5/vocab/orange.webp",
       "bytes": 8476,
       "sha256": "1fcd31671eb696582032e8fa686fa483439f559df3f391e65c8d8fb4f2c0d866"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/neck.webp",
+      "bytes": 145720,
+      "sha256": "4977a2e0cd9bb1ed1e876a28028c16baffbceddcf67c80f10b1b621b4c40dc37"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/nose.webp",
+      "bytes": 146926,
+      "sha256": "d23f179d14ba059c7ea7a9000ca27feeaac0979b4d4330634ad32370f82eb7d8"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/octopus.webp",
+      "bytes": 271476,
+      "sha256": "b5e25774937e1d975e2b5916397e734b3291917c3753340b425fe796ed068482"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/orange.webp",
+      "bytes": 169974,
+      "sha256": "4e3304011d5c28460127a7855acb31af23dd0704a6c02fdc941e152f9e575002"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/sources/octopus.png",
+      "bytes": 1354632,
+      "sha256": "7f2f7c3604cb3e62bfa85591d7d0732cfe1f0758a1a8d98679023e781b1dbda9"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/sources/orange.png",
+      "bytes": 1196337,
+      "sha256": "48cc75019eaadf22c5466ced8063769b571a1c196aa2f09648b37455d557301a"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab-v2/sources/people.png",
+      "bytes": 2249355,
+      "sha256": "c47a851bfea0929a86fd94f647e1eb59e36e38ad7a438c98ed0545d5f0e9a6e1"
     }
   ]
 }

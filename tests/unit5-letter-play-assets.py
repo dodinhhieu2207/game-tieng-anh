@@ -22,5 +22,17 @@ for c in audio['clips'].values():
  assert c['transcriptMatch'] and c['alignmentValid']
  assert hashlib.sha256((R/c['src']).read_bytes()).hexdigest()==c['sha256']
  assert all(0<=w['start']<w['end']<=c['duration']+.05 for w in c['words'])
-result={'status':'PASS','assetFiles':len(manifest['files']),'wholeHiggsClips':12,'gifPoses':6,'gifMs':900,'looping':False,'bookWords':['nose','neck','orange','octopus'],'limits':'File/glyph/whole-word transcript and timing QA. Isolated phonemes, human voice approval and learning efficacy are not certified.'}
+original=json.loads((A/'vocab-v2/manifest.json').read_text(encoding='utf-8'))
+assert original['sameCharacter']==['nose','neck']
+for row in original['assets']:
+ p=R/row['src'];assert hashlib.sha256(p.read_bytes()).hexdigest()==row['sha256']
+ assert p.read_bytes()!=(A/'vocab'/p.name).read_bytes()
+ with Image.open(p) as im:
+  assert im.size==tuple(row['size']) and min(im.size)>=768
+  assert im.mode=='RGBA' and im.getchannel('A').getextrema()[0]==0 and im.getchannel('A').getextrema()[1]>=250
+js=(R/'shared/unit5-letter-play.js').read_text(encoding='utf-8')
+assert 'vocab/' not in js and 'vocab-v2/' in js and 'cover-v2.webp' not in js
+catalog=(A/'catalog.html').read_text(encoding='utf-8')
+assert 'vocab/' not in catalog and 'vocab-v2/' in catalog
+result={'status':'PASS','assetFiles':len(manifest['files']),'wholeHiggsClips':12,'gifPoses':6,'gifMs':900,'looping':False,'originalVocabularySprites':4,'curriculumWords':['nose','neck','orange','octopus'],'limits':'File/glyph/whole-word transcript and timing QA. Isolated phonemes, human voice approval and learning efficacy are not certified.'}
 (R/'docs/game-plans/unit5-letter-pinball/asset-audit.json').write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8');print(result)

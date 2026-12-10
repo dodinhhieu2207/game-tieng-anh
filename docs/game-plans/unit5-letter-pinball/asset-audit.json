@@ -1,11 +1,12 @@
 {
   "status": "PASS",
-  "assetFiles": 77,
+  "assetFiles": 87,
   "wholeHiggsClips": 12,
   "gifPoses": 6,
   "gifMs": 900,
   "looping": false,
-  "bookWords": [
+  "originalVocabularySprites": 4,
+  "curriculumWords": [
     "nose",
     "neck",
     "orange",

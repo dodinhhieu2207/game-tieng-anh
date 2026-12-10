@@ -38,12 +38,12 @@
   "errors": [],
   "missing": [],
   "physics": {
-    "contacts": 64,
+    "contacts": 59,
     "arrivals": 10,
     "launches": 9,
-    "stepCount": 3314,
+    "stepCount": 3549,
     "lastCancel": "released",
-    "wheelAngle": -0.21944258912912953,
-    "flipperAngle": -0.4349065850398879
+    "wheelAngle": -0.33779451602371147,
+    "flipperAngle": -0.4349065850398878
   }
 }

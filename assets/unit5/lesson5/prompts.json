@@ -32,6 +32,22 @@
       "target": "ui/sources/sheet.png",
       "sourceGenerated": "exec-cde0b20c-45f4-4ba5-b9f0-b58c32f353e3.png",
       "brief": "Transparent3x2 tactile UI: empty picture carriage, caption plaque, round action disc, speaker button, bell, blank sign. Mint/coral/gold palette, front view, no text/numbers."
+    },
+    {
+      "target": "vocab-v2/sources/people.png",
+      "sourceGenerated": "exec-ae1f2ca0-4051-4921-9af2-63ad4ea1d544.png",
+      "brief": "Original consistent girl in two768x1024 cells, same face/hair/clothes/camera. Left fingertip on nose tip, right fingertip on exposed side of neck below jaw, not chin/chest. Brown pigtails, turquoise round-neck shirt, coral overalls, tactile illustrated2.5D style. Real alpha, no textbook imitation or text."
+    },
+    {
+      "target": "vocab-v2/sources/octopus.png",
+      "sourceGenerated": "exec-4db59b0a-d73e-4406-8a2d-dd45fbf9319a.png",
+      "brief": "Original full turquoise octopus, exactly8 visibly connected countable arms, friendly face, coral suction cups, polished2.5D game style and navy contour. Complete silhouette, real alpha, no water/card/text."
+    },
+    {
+      "target": "vocab-v2/sources/orange.png",
+      "sourceGenerated": "exec-69b7a664-6dea-4f23-9c3b-1302f24e476d.png",
+      "reference": "exec-c2e7dc31-ddd7-460a-830e-ef43bcce46d2.png as edit target, vocab-v2/sources/octopus.png as style reference",
+      "brief": "Redraw the original orange fruit in the octopus illustration style: smooth2.5D cartoon shading, thin navy contour, simplified peel dimples and broad highlights. Keep one whole round orange, short brown stem and2green leaves, no face/limbs. Transparent, no photo look, no text or scene."
     }
   ]
 }
