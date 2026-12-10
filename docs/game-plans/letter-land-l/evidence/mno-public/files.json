@@ -1,0 +1,17 @@
+[
+  {
+    "file": "index.html",
+    "match": true,
+    "sha256": "f8f61e4312ee5c5fff5ab58722e108aa6feebd7e3f572e3be5eb562d94470197"
+  },
+  {
+    "file": "assets/letters/m/upper-unit5.webp",
+    "match": true,
+    "sha256": "22d765e717a2a0ffc8d8eae0674300b33bc26924c8291d49e8b850b07855248c"
+  },
+  {
+    "file": "assets/letters/m/lower-unit5.webp",
+    "match": true,
+    "sha256": "1898c141f24571b9ea6f50777e176b9aa51962453282646dff41341ca7aadef6"
+  }
+]
