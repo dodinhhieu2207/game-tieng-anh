@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "assetFiles": 74,
+  "wholeHiggsClips": 12,
+  "gifPoses": 6,
+  "gifMs": 900,
+  "looping": false,
+  "bookWords": [
+    "nose",
+    "neck",
+    "orange",
+    "octopus"
+  ],
+  "limits": "File/glyph/whole-word transcript and timing QA. Isolated phonemes, human voice approval and learning efficacy are not certified."
+}

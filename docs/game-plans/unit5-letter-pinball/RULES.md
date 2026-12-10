@@ -1,0 +1,4 @@
+# Unit 5 Lesson 5 — Letter Play Park
+User approved2026-12-10: Planck.js + Canvas2D + authored GIF, no PixiJS/Phaser. Build present and a complete playable pinball first; then Letter Switch. Do not ask for a stack again.
+Book verified locally: Family and Friends Starter Class Book second edition, printed page42 / PDF page43. Nn: nose, neck. Oo: orange, octopus. Not net. Preserve original book vocabulary pictures and approved voice reference. No guessed curriculum.
+Every checked result uses shared correct/retry emote. No score on heard model, muted/failed audio or decorative animation. Selection determines correctness, not random physics/launch strength. No time pressure by default. Keep accessible HTML controls, five widths, cancel on leave/hidden/mute, reduced motion, native audio ended. Preserve existing units and progress.

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8765/",
+  "native": [
+    "8 correct native launches, actual Planck collisions/arrival, 1 wrong reverse return without award, later independent hearing, final completion",
+    "present names/4 book words; completion only after actual native ended; whole-sentence word glow on actual currentTime",
+    "Switch wrong/right picture choice, no score for wrong or for hearing model",
+    "reduced motion uses same selected-answer logic, native simulated arrival with no long motion",
+    "SPA leave while voice active disposes audio/world/rAF/listeners"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "overflow": false,
+      "modes": 3
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "modes": 3
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "modes": 3
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "modes": 3
+    },
+    {
+      "width": 1366,
+      "overflow": false,
+      "modes": 3
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "physics": {
+    "contacts": 61,
+    "arrivals": 10,
+    "launches": 9,
+    "stepCount": 3455,
+    "lastCancel": "released",
+    "wheelAngle": -0.33779451602371147,
+    "flipperAngle": -0.4349065850398878
+  }
+}

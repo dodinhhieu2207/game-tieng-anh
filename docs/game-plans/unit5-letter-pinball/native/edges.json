@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "origin": "http://127.0.0.1:8765/",
+  "checks": [
+    "390px touch native choose/tap launch/actual arrival",
+    "native fullscreen enter/exit",
+    "real pointer pull launches; mute midflight cancels without awarding",
+    "muted picture-supported play labelled assisted, no invented independent hearing",
+    "native media failure gives neutral retry with no grade; real recovery playback",
+    "catalogue all three links, six registered poses, original pieces and book crops decode"
+  ]
+}

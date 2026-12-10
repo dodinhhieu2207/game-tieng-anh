@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-10",
+  "tool": "built-in image_gen",
+  "records": [
+    {
+      "target": "pinball/sources/board.png",
+      "sourceGenerated": "exec-e341b726-1f50-41b6-97d9-2f1f7c5b5492.png",
+      "brief": "Original orthographic overhead tactile toy pinball background1536x1024. Ivory empty playfield, coral rim, turquoise fittings, two blank target recesses, empty launcher gutter; no text/ball/character."
+    },
+    {
+      "target": "pinball/sources/parts.png",
+      "sourceGenerated": "exec-ce1d0740-1db1-4053-b649-86fea9d616f3.png",
+      "brief": "Transparent3x2 native512px parts: chrome ball, six-spoke mint wheel, flipper, bell, spring plunger, full ivory/mint/coral robot. Same lighting, separate centered silhouettes."
+    },
+    {
+      "target": "motion/sources/host-sheet.png",
+      "sourceGenerated": "exec-21b07a7d-827b-4535-9f7c-6171e2e3c3cc.png",
+      "reference": "pinball/sources/parts.png",
+      "brief": "Six complete registered poses of the reference robot: idle, hands up, clap contact, hands apart, welcoming tilt, idle.512px cells, common foot baseline460, connected anatomy, transparent."
+    },
+    {
+      "target": "meet/sources/scene.png",
+      "sourceGenerated": "exec-bd145dc3-84f8-42ae-8616-65ed3370848d.png",
+      "brief": "Frontal tactile toy workshop, two large blank mint and blue alcoves, coral wall, wood counter, open central play space. No text/characters."
+    },
+    {
+      "target": "switch/sources/scene.png",
+      "sourceGenerated": "exec-8f84d8c1-1294-4172-8fed-8902e05257f7.png",
+      "brief": "Frontal miniature toy railway station, mint and yellow canopy, blank sign, open space for picture carriages, horizontal rail at70%, clear foreground. No train/text/characters."
+    },
+    {
+      "target": "ui/sources/sheet.png",
+      "sourceGenerated": "exec-cde0b20c-45f4-4ba5-b9f0-b58c32f353e3.png",
+      "brief": "Transparent3x2 tactile UI: empty picture carriage, caption plaque, round action disc, speaker button, bell, blank sign. Mint/coral/gold palette, front view, no text/numbers."
+    }
+  ]
+}

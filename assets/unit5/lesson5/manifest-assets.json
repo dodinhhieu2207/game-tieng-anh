@@ -1,0 +1,375 @@
+{
+  "source": "Original built-in imagegen toy kit; supplied book vocabulary crops; local Nunito glyphs; original seeded foley",
+  "files": [
+    {
+      "file": "assets/unit5/lesson5/audio/cue/play.mp3",
+      "bytes": 45260,
+      "sha256": "608c2e519390a87d79635720c02157b5b47eb380f417e522d6adcc28caa615af"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/cue/switch.mp3",
+      "bytes": 32300,
+      "sha256": "332a0c9cc039f63826bce9abd76e2f9f6b9c275dfef5b81e0c2e3c7484b3e3ca"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/letters/n.mp3",
+      "bytes": 15020,
+      "sha256": "a02bc57448e900f7cb55484acc8901ad6f2c50e6ed09030fb1cd076aa7c8cb38"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/letters/o.mp3",
+      "bytes": 13868,
+      "sha256": "0f9269c9c3c784833538889ee41ff6d455f4b1447da4530a39b3d218656beb29"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/models/neck.mp3",
+      "bytes": 20204,
+      "sha256": "ae951c0d9716a0d2cd2c5e5cf4474d8eb022e619c0ce4649d1f75825796214e4"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/models/nose.mp3",
+      "bytes": 23372,
+      "sha256": "88634cab854fc0c92d0e07bc24fcaf41b5665a208bc02cb2ee12376b8c63dc45"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/models/octopus.mp3",
+      "bytes": 19628,
+      "sha256": "5adbe61b4a0275c56d0b4c641b00b2f303c18189230e2827edb528efb6252312"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/models/orange.mp3",
+      "bytes": 17036,
+      "sha256": "c737dec7eef335e3aaf574b0bea289699b8b3dff9472d321af06c4775379ea94"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/cue-play.wav",
+      "bytes": 178604,
+      "sha256": "ffce8263aa823525698fbcf05f9b1c3a26f973cba594ff039d2a5803653223c3"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/cue-switch.wav",
+      "bytes": 126764,
+      "sha256": "9009e3665d64c8fa6361a7ffefd342509e99bdd976ad7955d1945b033ff26529"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/letters-n.wav",
+      "bytes": 59564,
+      "sha256": "010c98217236233be6aaf9e37ea10b68f541f676732546f2a7e5738f21b42c23"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/letters-o.wav",
+      "bytes": 53804,
+      "sha256": "64ad52dd739788e642394d71007a8d754bf418dd3a290774737d99da490c0a96"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/models-neck.wav",
+      "bytes": 78764,
+      "sha256": "90c9e489ba00588fe56d078a52ce721b9b60b4d4c7b33930de52c74da5b10711"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/models-nose.wav",
+      "bytes": 92204,
+      "sha256": "9ca9d1f625b05867e0c0dcd0811b905b0dbd08a5a3a9aa2f8ab3e0dd0b2b2e49"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/models-octopus.wav",
+      "bytes": 76844,
+      "sha256": "e23e31c58d7b307b00be6dca0a722a61303161369c00ab2db35844db05d903a6"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/models-orange.wav",
+      "bytes": 65324,
+      "sha256": "afdfca616bec35b5ad13f1a86d01ef73499d378c26e86d422e973628a37871c0"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/words-neck.wav",
+      "bytes": 42284,
+      "sha256": "6d6e1369c6700a8a69c12f35cd8ad1a05f0f0dd5909cd8407d84249d688d26d2"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/words-nose.wav",
+      "bytes": 49964,
+      "sha256": "868e7b6e18f93d6b2219ab700bb39073a09339e91605f5bda7cd28d39d81cd4a"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/words-octopus.wav",
+      "bytes": 55724,
+      "sha256": "4bd44a43da44daca4eca3f402305e49142dbbd340622ec94883c2eb24c44196a"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/raw/words-orange.wav",
+      "bytes": 49964,
+      "sha256": "a77a140c6834aa05e15885e14bf632281327e519032a8ff60848c75e0845d2d3"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/words/neck.mp3",
+      "bytes": 10988,
+      "sha256": "9aab75023eb062ddae26a805ed934e6f37b45677e873670ada4a380c14ce72a4"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/words/nose.mp3",
+      "bytes": 13004,
+      "sha256": "3766137e75a6d2e26d104eba637d6ce08422a9a12978ce2aedc45f85e428a433"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/words/octopus.mp3",
+      "bytes": 14444,
+      "sha256": "88659d71e0fc64b154d28793602861f17127242bd927f710ade74d2f2a05e08a"
+    },
+    {
+      "file": "assets/unit5/lesson5/audio/words/orange.mp3",
+      "bytes": 13004,
+      "sha256": "fc9d84dbfb09f2ebfc90a794e33e78a4aed0773b9eb128fb19a1db64454a0e07"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/n-lower-glow.png",
+      "bytes": 26285,
+      "sha256": "cba03724dbfe21c320c32ad6a3c94c503f37b9f2c1f93764e569d7a0491c9f71"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/n-lower-idle.png",
+      "bytes": 6737,
+      "sha256": "0dd1006a8116cd322369c3ebe31abf07c96d4200a74a4aac569168714069edda"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/n-upper-glow.png",
+      "bytes": 35634,
+      "sha256": "0d58d0829e72a7a3338ffb618456752b5f094ba25ba54c2310bcf011fe0a1dc4"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/n-upper-idle.png",
+      "bytes": 8654,
+      "sha256": "526d4b10b3b8a38d81f27ca15f97e94420217102c726415263842d38f0e4ef76"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/o-lower-glow.png",
+      "bytes": 33027,
+      "sha256": "c40f5f3dfcd5742d3bdc16c366ea564406101ea4ebd06f31b5a0cda6137fa8d3"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/o-lower-idle.png",
+      "bytes": 9771,
+      "sha256": "b377f98a04a7472cda3166ac80f0b1542cac89d35fa0dc380e927feb087a7748"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/o-upper-glow.png",
+      "bytes": 46661,
+      "sha256": "8a7c5d869145e769499c1ef968783aed55961bb24ecdc0dd7b3ca6c9c8788319"
+    },
+    {
+      "file": "assets/unit5/lesson5/letters/o-upper-idle.png",
+      "bytes": 13617,
+      "sha256": "e2083c8ad45ef04fb2579cb96e06bb315cfe40ceaa3316dc4b8646ae887c0980"
+    },
+    {
+      "file": "assets/unit5/lesson5/meet/cover.webp",
+      "bytes": 55332,
+      "sha256": "63f7dc7c350b1a517e5355b8aef5e20f8caae1c686d16c01e75d0f3daecb3030"
+    },
+    {
+      "file": "assets/unit5/lesson5/meet/scene.webp",
+      "bytes": 203314,
+      "sha256": "38a04aa050b2ffa91da8311b25d8f6d6487bf147f2002b4a53b2d3e97b8dd823"
+    },
+    {
+      "file": "assets/unit5/lesson5/meet/sources/scene.png",
+      "bytes": 2078800,
+      "sha256": "80e4944e285f3ea19d87de7e2b7fb8fba251b57f6f9cac1a942e0ae728893b48"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-0.png",
+      "bytes": 319984,
+      "sha256": "520189364df2877d924b0d915adb50ff90796ed23c9c5ff48f5907fcae29f5ce"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-1.png",
+      "bytes": 320469,
+      "sha256": "f841c5cacd34179176513392fed499edc7416275cd376525dc6ae5dad9f16467"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-2.png",
+      "bytes": 297690,
+      "sha256": "c228531d241e003414f976cc354d2b63ecabee2cb3f8af7433f0aff047063cef"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-3.png",
+      "bytes": 321017,
+      "sha256": "610db3c6a2182d48a6054bc06c0df0ace157d3f5fe9b590d898b3396b8c35dc0"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-4.png",
+      "bytes": 325343,
+      "sha256": "2ae56b55671c8f0a562b3026fdfda9ed48e66ca16f255fb929ba5840cc361d92"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/frame-5.png",
+      "bytes": 319600,
+      "sha256": "f9a24d3b8732af5f57c2993f80e96344651efb9f2d764d47cb6da7133118b622"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/host.gif",
+      "bytes": 92574,
+      "sha256": "548fa5ba3e9b9f562a3ceaf4ae2793a9e839b791b4a7a44b3b5eac8463ab8219"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/idle.webp",
+      "bytes": 54848,
+      "sha256": "7fb44933fb6ff4086ed21d85739450f4f6d51637302b7c51fa5642cb14070f0f"
+    },
+    {
+      "file": "assets/unit5/lesson5/motion/sources/host-sheet.png",
+      "bytes": 1888656,
+      "sha256": "092fc5080fc350ffd5a52c853c32a3d422f07066a42f8b8d817d3c39cf7cadc0"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/ball.webp",
+      "bytes": 55660,
+      "sha256": "c0d8843e2d0b562ae38b417b684f0244ac6a5e70b6918ca4f0f2564225080fd4"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/bell.webp",
+      "bytes": 53466,
+      "sha256": "d24f28bc85f9f39d089a6f5c6c5030bd1cd7722842c9578f1d704e8d110213f6"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/board.webp",
+      "bytes": 143060,
+      "sha256": "22c6aa2b5aa5d6554bc52bbd9c6f14446c2336fd08ecdee809b455a6628779ad"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/cover.webp",
+      "bytes": 48698,
+      "sha256": "926f2b953e0749ae72a1b88dbc117c5eccfec1e5c4a6ad97b878702533541605"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/flipper.webp",
+      "bytes": 31376,
+      "sha256": "bdb5cfada299c701ddeb407cc2153341a382e2704524244d9c6c4fefcff06f92"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/host.webp",
+      "bytes": 68222,
+      "sha256": "4115d16b39463f1d57b12dc6833714fb8d23a6b8fc21e3d8f527229950a7bbea"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/plunger.webp",
+      "bytes": 41808,
+      "sha256": "f893b09686e349424c1df2bb57b16860ea10d064cf4f7d940362403908b980d9"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/sources/board.png",
+      "bytes": 1961701,
+      "sha256": "6c4affc55094ca2575500f7dcb4f046fb91ea068c3202e3d482d71209ad2e590"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/sources/parts.png",
+      "bytes": 2144357,
+      "sha256": "15160224d17c97f38746d4cb71fbe14f9a049d514e1ebe2d3be1c6f86f8d04e7"
+    },
+    {
+      "file": "assets/unit5/lesson5/pinball/wheel.webp",
+      "bytes": 81106,
+      "sha256": "1770d88affcfba575ee4be9a3dddbd97fcc3211938c97a8d0771b835ba74a85d"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/bell.wav",
+      "bytes": 15404,
+      "sha256": "e0836da7ad35d2e0fa47e49f6262fd81a7e4e0aa7f7078f4e3b7b42f85f7c2c2"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/contact.wav",
+      "bytes": 4364,
+      "sha256": "1df323b5c2eba6725d8d4123eff1befa4594cac424c86ca6d829395a6e39b938"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/launch.wav",
+      "bytes": 8684,
+      "sha256": "08b8a34211cae0a05d297f411c2a1f894fcf34ba07121fbc6d8c957eefcc9b5d"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/pull.wav",
+      "bytes": 8684,
+      "sha256": "50f3611adbaa41b5992f5cf887651981777b16c178a1c9ccd9cc941dc49304d9"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/return.wav",
+      "bytes": 9644,
+      "sha256": "88bfa17052172fd345414d96d97dbc43fb2659eaeaa61034925f78e47758774a"
+    },
+    {
+      "file": "assets/unit5/lesson5/sfx/snap.wav",
+      "bytes": 5804,
+      "sha256": "97458fe930de188373cbb75ad67e0923cf657628e1c67718aea9ae18994fb1c4"
+    },
+    {
+      "file": "assets/unit5/lesson5/switch/cover.webp",
+      "bytes": 85636,
+      "sha256": "e7f8dddb643e176ab367b494295cb5e7fa38c9f3379fac567f4ec82dd01985cc"
+    },
+    {
+      "file": "assets/unit5/lesson5/switch/scene.webp",
+      "bytes": 312828,
+      "sha256": "1fde4d53179ed6cb31815cd3402a0722068851c2da63fc961dceec8c93de6eb3"
+    },
+    {
+      "file": "assets/unit5/lesson5/switch/sources/scene.png",
+      "bytes": 2212732,
+      "sha256": "46544b963dd94c6ad07ce9a0527203aa817effcde32cc14f4b05818072652cd6"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/action.webp",
+      "bytes": 38266,
+      "sha256": "769f45d3f6a8d771848e13b3032a6de6fe67003f6595ffb665bee6d49b8c3ea9"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/audio.webp",
+      "bytes": 25586,
+      "sha256": "4fcfd44d7f1b8e83f03c23f4a83d19d72684a026a8e0aa4036b63c7f0ab3d9a0"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/bell.webp",
+      "bytes": 40462,
+      "sha256": "02267fd892c446bdcb01dadf3c13cbe682917b3cb334fc0a8e8e1d4a3c00671c"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/caption.webp",
+      "bytes": 10038,
+      "sha256": "a035b5f9117f01c8a6ea925e93172f448c7cc56479c7fbf073db2e5cb391ddfb"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/carriage.webp",
+      "bytes": 28804,
+      "sha256": "3139197fd9a0947632f416c71664bfb6f75da4c14d34a5b76b000e3228347c90"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/sign.webp",
+      "bytes": 21898,
+      "sha256": "d29ca699123bf20c04a129257863d8f66c6954e037ff79ad5fe8f399cd4e5883"
+    },
+    {
+      "file": "assets/unit5/lesson5/ui/sources/sheet.png",
+      "bytes": 1772349,
+      "sha256": "397a4892d2d0fe940ee1d8e6f44a1dd02b20c6e47433734493e22a554c59c996"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab/neck.webp",
+      "bytes": 13714,
+      "sha256": "bcfdb59a062fb717e174c5afec1d6a45bad74a3829ea54e242ce0cae2f8cced1"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab/nose.webp",
+      "bytes": 13872,
+      "sha256": "d5aba92b1da36a1376b909e328201d398a4751b55ce9d0c973f175e7fe77ed6d"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab/octopus.webp",
+      "bytes": 15362,
+      "sha256": "df1fb762e4e83dae4d6572f08ae9f63c17745debce25076a2ccadab8de5290db"
+    },
+    {
+      "file": "assets/unit5/lesson5/vocab/orange.webp",
+      "bytes": 8476,
+      "sha256": "1fcd31671eb696582032e8fa686fa483439f559df3f391e65c8d8fb4f2c0d866"
+    }
+  ]
+}

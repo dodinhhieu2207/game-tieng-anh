@@ -1,0 +1,28 @@
+# Letter Play Park — Unit5 Lesson5
+Status: implementation and local native verification complete; public checks pending. Stack approved by user "vay lam di" after Planck.js + Canvas2D proposal.
+## Curriculum evidence
+Printed42 / PDF43 verified visually in local supplied classbook. SHA2565b378bb56e7f3ff53341627e3fa4e06218ff1b546a0bb0ae18b79723c9e78100. Targets Nn nose/neck; Oo orange/octopus. Book image vocabulary crops, not generated substitutes. Local evidence only; whole PDF will not be published.
+## Design
+One large toy mechanism as main surface. Coral#EE6A48, navy#153F60, turquoise#37B9B2, ivory#FFF4D8, golden#FFC34D. Nunito UI, Baloo2 titles; glyph shape distinct from decorative lettering. Calm shell, no stacked admin panels. Learning action inside the scene, progress as a lit collection strip.
+Present: choose letter; hear name and each word; four pictures, native speech glow; no mastery claims. Pinball: hear word -> choose letter lane -> release plunger -> physical route -> actual arrival -> feedback -> manually Next. Wrong route returns ball, no star. Early supported picture cue vs later listening only, uppercase/lowercase variation; curriculum old M optional later. Switch: listen -> picture/letter choices on rail -> tap matching target, no time pressure.
+## Tool roles
+Planck1.5.1 MIT local runtime: true dynamic ball/collision/hinged spinner, route gates. Canvas2D renders raster kit; HTML overlay accessible glyphs/controls, no framework replacement. Built-in imagegen creates actual background and full-pose sheets. Pillow only slices/exports generated sources and supplied book crops, never invents replacement art. Local approved HiggsV3/Belinda generates whole takes and aligned words; phoneme clips require separate review, ASR does not certify IPA. Existing shared emotes/SFX retained. Skills read: frontend-design, interaction-design, imagegen. Rive/PlayCanvas reference research only; not integrated.
+## Planned routes
+unit5/lesson5: meet-no / u5nomeet; letter-pinball / u5nopinball; letter-switch / u5noswitch. No old keys changed.
+## Checkpoints
+- [x] Curriculum visually verified, stack recorded.
+- [x] Three original scenes, mechanical/UI atlases, six native robot poses and900ms GIF, glyph PNGs, book crops, six original foley and playable catalogue.
+- [x] Twelve native Higgs/Belinda whole takes; ASR and acoustic word alignment PASS. First-sound practice explicitly uses full nose/orange words; isolated phonemes are not claimed/borrowed.
+- [x] Native browser full pinball route/return and present played; first movement inspected before later polish. Curved rails replaced sharp corners that trapped the first trial ball.
+- [x] Three modes / five widths. Native8round pinball, wrong reverse travel, muted supported play, pointer pull/touch tap/fullscreen, media failure recovery, reduced motion and cleanup PASS. Keyboard uses native labelled buttons; full keyboard-only sequence not yet independently measured.
+- [ ] Public source bytes and actual replay after publish.
+
+## Implementation observations
+- Planck dynamic ball has collision fixtures, hinged six-spoke spinner and revolute motor/limited flipper. A bounded guide force keeps the chosen channel reliable; launch power changes initial velocity, never answer correctness. Rails use sampled Catmull-Rom curves and continuous offsets. Native metrics recorded nonzero contacts, arrival and actual spinner/flipper rotation.9second stuck-ball recovery is neutral, no award. Wrong selection travels back through the same physical route, then reopens listening.
+- Early4rounds show book picture; later4 default to independent listening and lowercase targets. Show picture or any wrong try marks the result assisted; mute explicitly uses picture support. No timing score, no AI pronunciation grading.
+- Native pull originally triggered browser image dragging; fixed with draggable=false and pointerdown preventDefault. Removed a stale synthetic-click suppression flag that swallowed a later launch after mute. A paused/hidden/left scene cancels voice, physics/rAF, sounds, callbacks and capture.
+- Actual browser review found collection lamps updated only on Next; lamps now update on actual accepted arrival. Bell vibration and paired SFX occur on the result, without duplicate shared emote tone.
+- Layout review removed a sentence/sound-control overlap at320px; present has a dedicated taller mobile composition. Separate generated carriage UI replaces CSS-only picture boxes in Switch.
+- Native reports: native/result.json and native/edges.json.12audio clips automated transcript/alignment PASS; not independent human phonetic certification or child learning efficacy. Whole source book remains local; no full PDF or full-page crop staged.
+
+Existing-route regression: tests/shared-emotes.cjs PASS after adding the new runtime/routes (Number Match, Unit2 Egg Count, Unit4 textbook Story, shared speech-neutral protocol, five widths and original emote catalogue). No old gameplay source changed.

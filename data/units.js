@@ -85,8 +85,13 @@
      activity('pack-it-right','u5packitright',{title:'Pack It Right',coverImage:'assets/unit5/lesson4/pack/cover.webp',icon:'matching'}),
      activity('number-match','u5numbermatch',{title:'Number Match',coverImage:'assets/unit5/lesson4/number-boards/match/cover.webp',icon:'matching'}),
      activity('missing-number','u5numbermissing',{title:'Missing Number',coverImage:'assets/unit5/lesson4/number-boards/missing/cover.webp',icon:'matching',final:true})
+    ]},
+    5:{title:'Nn & Oo Play Park',description:'Meet nose, neck, orange and octopus. Listen, choose a letter and launch the ball.',status:'available',cardImage:'assets/unit5/lesson5/pinball/cover.webp',cardAspect:'2 / 1',selectorLabel:'Sounds and letters',targetLanguage:['N','n','nose','neck','O','o','orange','octopus','This is my nose.','This is my neck.',"It's an orange.","It's an octopus."],activities:[
+     activity('meet-no','u5nomeet',{title:'Meet Nn & Oo',coverImage:'assets/unit5/lesson5/meet/cover.webp',icon:'flashcards'}),
+     activity('letter-pinball','u5nopinball',{title:'Letter Pinball',coverImage:'assets/unit5/lesson5/pinball/cover.webp',icon:'matching'}),
+     activity('letter-switch','u5noswitch',{title:'Letter Switch',coverImage:'assets/unit5/lesson5/switch/cover.webp',icon:'listening',final:true})
     ]}
-   }).map(l=>l.id<=4?l:{...l,locked:true})}
+   }).map(l=>l.id<=5?l:{...l,locked:true})}
   ],
   // The integrated Ellie lesson has no confirmed textbook lesson assignment.
   migration:[
