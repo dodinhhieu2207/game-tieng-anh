@@ -1,0 +1,34 @@
+{
+  "origin": "http://127.0.0.1:8765/",
+  "status": "PASS",
+  "letters": [
+    {
+      "letter": "M",
+      "words": [
+        "man",
+        "mango"
+      ],
+      "images": "decoded",
+      "audio": "native-ended"
+    },
+    {
+      "letter": "N",
+      "words": [
+        "nose",
+        "neck"
+      ],
+      "images": "decoded",
+      "audio": "native-ended"
+    },
+    {
+      "letter": "O",
+      "words": [
+        "orange",
+        "octopus"
+      ],
+      "images": "decoded",
+      "audio": "native-ended"
+    }
+  ],
+  "errors": []
+}
