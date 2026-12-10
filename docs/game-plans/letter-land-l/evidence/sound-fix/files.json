@@ -1,0 +1,14 @@
+[
+  {
+    "file": "index.html",
+    "match": true
+  },
+  {
+    "file": "assets/letters/m/sound-m-higgs-v2.wav",
+    "match": true
+  },
+  {
+    "file": "assets/letters/o/sound-o-higgs-v1.wav",
+    "match": true
+  }
+]
