@@ -91,7 +91,15 @@
      activity('letter-pinball','u5nopinball',{title:'Letter Pinball',coverImage:'assets/unit5/lesson5/pinball/cover-v3.webp',icon:'matching'}),
      activity('letter-switch','u5noswitch',{title:'Letter Switch',coverImage:'assets/unit5/lesson5/switch/cover-v3.webp',icon:'listening',final:true})
     ]}
-   }).map(l=>l.id<=5?l:{...l,locked:true})}
+   }).map(l=>l.id<=5?l:{...l,locked:true})},
+   {id:6,title:"They’re bears!",space:'unit6',selectorBanner:'assets/unit6/lesson2/covers/picture.webp',selectorScene:'assets/unit6/lesson2/02_Zoo_Backgrounds/empty-zoo.webp',navigationCard:'assets/unit6/lesson2/covers/picture.webp',thumbnail:'assets/unit6/lesson2/03_Animal_PNGs/bear.png',lessons:six({
+    2:{title:"They’re bears!",status:'available',description:'Visit the zoo with Tom. Talk about one animal and many animals.',cardImage:'assets/unit6/lesson2/covers/story.webp',cardAspect:'16 / 9',selectorLabel:'Grammar at the zoo',targetLanguage:['bird','bear','hippo','crocodile','tiger',"What’s this?", "It’s a tiger.",'What are they?',"They’re bears."],activities:[
+     activity('picture-talk','u6zoopicture',{title:'Picture Talk',coverImage:'assets/unit6/lesson2/covers/picture.webp',icon:'flashcards'}),
+     activity('toms-zoo-day','u6zoostory',{title:'Tom’s Day at the Zoo',coverImage:'assets/unit6/lesson2/covers/story.webp',icon:'book'}),
+     activity('build-a-zoo','u6zoobuild',{title:'Let’s Build a Zoo',coverImage:'assets/unit6/lesson2/covers/build.webp',icon:'matching'}),
+     activity('one-many-buzz','u6zoobuzz',{title:'Zoo Trail · One, Many & Buzz',coverImage:'assets/unit6/lesson2/covers/zoo-trail.webp',icon:'listening',final:true})
+    ]}
+   }).map(l=>l.id===2?l:{...l,locked:true})}
   ],
   // The integrated Ellie lesson has no confirmed textbook lesson assignment.
   migration:[

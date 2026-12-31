@@ -1,0 +1,17 @@
+{
+  "origin": "Original ImageGen art created for this lesson",
+  "sources": {
+    "map": "exec-d1e49cca-393a-4092-8955-c0309c9948b2.png",
+    "bird": "exec-8a5c1afe-6520-49f8-a1e4-9330a8105dd6.png",
+    "bear": "exec-97a6c202-580c-46a8-a929-2be614d69750.png",
+    "hippo": "exec-2ba284df-0296-4278-9afb-7af067ee7272.png",
+    "crocodile": "exec-4bcc84fe-8c57-428d-8d4f-b3aee3b6b43a.png",
+    "tiger": "exec-5f591bdf-a506-44eb-b186-90c0df820cd4.png",
+    "visitors": "exec-c5003d20-0e78-448d-8858-2c1b6d4fdf37.png",
+    "entry": "exec-13572d17-524b-4b30-9626-813d8a009d39.png",
+    "bee": "exec-7f896d4b-5076-4afb-a748-96169b50d438.png",
+    "journal": "exec-e0882108-1332-45aa-a0bd-79a5ff35ca7f.png",
+    "home": "exec-a2eb9d67-3e2e-4136-b1cb-d892fc14f9a5.png"
+  },
+  "compositions": "Original map and transparent assets are layered to enforce exact counts. Story scenes share the same visitors and use different habitat crops. Home uses a separate walking/waving pose."
+}

@@ -1,0 +1,18 @@
+{
+  "art": "Original ImageGen sprite sheet for Zoo Lesson 2",
+  "source": "bee-flight-sheet.png",
+  "sourceSha256": "59c980ff1baf329c0ecc026971bccb0c40e59c54311f0692c3cfe258ebb43b11",
+  "gif": "bee-flight.gif",
+  "sha256": "b5960b7167fe04159c4e83990a4f27764073457e4da363bc653eba4920b8bd15",
+  "frames": 6,
+  "frameMs": [
+    50,
+    50,
+    50,
+    50,
+    50,
+    50
+  ],
+  "loop": false,
+  "trigger": "Beginning of the /z/ clip"
+}
