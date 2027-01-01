@@ -26,8 +26,12 @@ const route = origin+'index.html?dev=zoo2#/unit/6/lesson/2?mode=practice';
   await page.locator('[data-restore=tiger][data-count="1"]').click();assert.equal(await page.locator('.zoo-missing').count(),0);
   for(let i=0;i<5;i++)await act('next').click();assert.match(await page.locator('.zoo-model').innerText(),/Tom is happy/);
   await open('build-a-zoo');
+  await act('start-mission').click();
   await page.locator('[data-quantity="2"]').click();await page.locator('[data-area=tiger]').click();assert.match(await page.locator('.zoo-status').innerText(),/Count/);
   for (const [animal,n] of [['tiger',1],['bear',2],['bird',3],['hippo',2],['crocodile',2]]) {
+   if (animal==='tiger') await act('ticket').click();
+   assert.equal(await page.locator('dialog[open] .zoo-board-group img').count(),n);
+   await act('start-mission').click();
    await page.locator(`[data-quantity="${n}"]`).click();await page.locator(`[data-area=${animal}]`).click();
    assert(await act('model').isVisible());await act('next').click();
   }

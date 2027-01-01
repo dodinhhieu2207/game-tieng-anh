@@ -119,6 +119,21 @@
       }
       return `<div class="zoo-speech"><div><h3>${question(this.count)}</h3>${this.revealed ? `<p class="zoo-model">${printed}</p>` : '<p>Look, count, and say the whole answer.</p>'}</div><div class="zoo-actions">${action('Hear the question','ask')}${model}</div>${choices}</div>`;
     }
+    mission() {
+      const area = this.index + 1;
+      const group = Array.from({length:this.count},()=>img(`03_Animal_PNGs/${this.item}.png`)).join('');
+      const name = this.count === 1 ? this.item : plural(this.item);
+      return `<button class="zoo-ticket" data-action="ticket" aria-haspopup="dialog">
+        Area ${area} · ${this.count} ${name} <span>View ticket</span></button>
+        <dialog class="zoo-board" aria-labelledby="zoo-mission-title">
+          <div class="zoo-board-inner">
+            <strong>Area ${area}</strong>
+            <div class="zoo-board-group">${group}</div>
+            <h2 id="zoo-mission-title">${this.count} ${this.item}${this.count>1?'<b>s</b>':''}</h2>
+            ${action('Let’s go!','start-mission',true)}
+          </div>
+        </dialog>`;
+    }
     show() {
       let scene = '';
       if (this.mode === 'picture') scene = `<h2>What can you see?</h2>${this.map()}${this.item ? `<div class="zoo-closeup">${card(this.item,this.count)}</div>${this.speech()}` : '<p>Point to an animal area to explore.</p>'}`;
@@ -129,10 +144,15 @@
       if (this.mode === 'build') {
         const completed = this.index === animals.length;
         const options = completed || this.ready ? '' : `<div class="zoo-options">${[1,2,3].map(n => `<button data-quantity="${n}" aria-pressed="${this.quantity === n}">${Array.from({length:n}, () => img(`03_Animal_PNGs/${this.item}.png`)).join('')}<span>${n}</span></button>`).join('')}</div>`;
-        scene = `<h2>${completed?'Your zoo is ready!':'Let’s build a zoo'}</h2>${completed ? '' : `<p class="zoo-instruction">${this.ready?'Tell Tom what you see.':`Look at the ticket. Choose ${this.count===1?'one animal':this.count+' animals'}, then tap its numbered area.`}</p>${this.ready ? '' : `<p class="zoo-ticket">Area ${this.index+1} · ${this.count} ${this.count===1?this.item:plural(this.item)}</p>`}`}${this.map()}${options}${this.speech()}${this.ready && !completed ? action('Next habitat','next',true):''}${completed?action('Back to activities','menu',true):''}`;
+        scene = `<h2>${completed?'Your zoo is ready!':'Let’s build a zoo'}</h2>${completed ? '' : `<p class="zoo-instruction">${this.ready?'Tell Tom what you see.':`Look at the ticket. Choose ${this.count===1?'one animal':this.count+' animals'}, then tap its numbered area.`}</p>${this.ready ? '' : this.mission()}`}${this.map()}${options}${this.speech()}${this.ready && !completed ? action('Next habitat','next',true):''}${completed?action('Back to activities','menu',true):''}`;
       }
       if (this.mode === 'buzz') scene = this.discovery();
       this.body.innerHTML = scene;
+      const board = this.body.querySelector('.zoo-board');
+      if (board) {
+        board.showModal();
+        this.animate(board,[{opacity:0,transform:'scale(.9)'},{opacity:1,transform:'scale(1)'}],260);
+      }
       const next = this.body.querySelector('[data-action=next]');
       if (next && this.coach?.strict) next.disabled = !this.coach.stamps.has(this.index);
     }
@@ -207,6 +227,12 @@
       if (!button) return;
       this.status();
       const {action:act,area,quantity} = button.dataset;
+      if (act === 'ticket') { this.body.querySelector('.zoo-board').showModal(); return; }
+      if (act === 'start-mission') {
+        button.closest('dialog').close();
+        this.body.querySelector('[data-quantity]')?.focus({preventScroll:true});
+        return;
+      }
       if (act === 'record') { this.coach.speak(button); return; }
       if (act === 'switch-coach') {
         this.stop();

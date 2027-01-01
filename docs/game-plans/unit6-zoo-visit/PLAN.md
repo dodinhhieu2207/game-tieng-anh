@@ -44,3 +44,5 @@ The first view uses a full-width discovery gate. Revealing the animals pairs the
 ImageGen original trail-habitats.png (3 by 2 background sheet) and transparent trail-ranger.png in source-art. FFmpeg WebP exports in motion. Order tiger, bear, bird, hippo, crocodile, gate. The two door leaves pivot over the current habitat with Web Animations. Reuse the approved animal cutouts, Higgs models, bee and leaf GIFs. Reduced motion reveals the habitat directly.
 
 Zoo Trail warms the speech worker on activity entry when recording is available and Save-Data is off. Speak requests the mic immediately. Only grading waits for initialization. Leaving the game cancels warm-up. The model is still fetched once per available browser cache.
+
+Build a Zoo opens a centered mission ticket for each area. Original ImageGen mission-board.webp frames the exact count of approved cutouts and highlights the plural s. Let’s go closes the dialog and View ticket reopens it. Tested all five groups, with screenshots of three birds at 1280 and 390 px.
