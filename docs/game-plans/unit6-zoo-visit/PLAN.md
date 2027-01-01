@@ -42,3 +42,5 @@ The first view uses a full-width discovery gate. Revealing the animals pairs the
 
 ### Safari art
 ImageGen original trail-habitats.png (3 by 2 background sheet) and transparent trail-ranger.png in source-art. FFmpeg WebP exports in motion. Order tiger, bear, bird, hippo, crocodile, gate. The two door leaves pivot over the current habitat with Web Animations. Reuse the approved animal cutouts, Higgs models, bee and leaf GIFs. Reduced motion reveals the habitat directly.
+
+Zoo Trail warms the speech worker on activity entry when recording is available and Save-Data is off. Speak requests the mic immediately. Only grading waits for initialization. Leaving the game cancels warm-up. The model is still fetched once per available browser cache.

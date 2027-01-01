@@ -15,6 +15,21 @@
       this.game = game;
       this.strict = true;
       this.stamps = new Set();
+      this.lifetime = new AbortController();
+      if (!navigator.connection?.saveData && navigator.mediaDevices?.getUserMedia && window.MediaRecorder) {
+        this.prepare();
+      }
+    }
+    prepare() {
+      if (!this.loading) {
+        this.loading = this.request({},this.lifetime.signal)
+          .catch(()=>'unavailable')
+          .then(result=>{
+            if (result !== 'ready') this.loading = null;
+            return result;
+          });
+      }
+      return this.loading;
     }
     panel() {
       const {index,item,count} = this.game;
@@ -56,7 +71,11 @@
         button.classList.remove('live');
       }
     }
-    dispose() { this.cancel(); this.worker?.terminate(); }
+    dispose() {
+      this.cancel();
+      this.lifetime.abort();
+      this.worker?.terminate();
+    }
     async request(data,signal) {
       if (!this.worker) this.worker = new Worker('shared/zoo-phones.js?v=1');
       const worker = this.worker;
@@ -64,6 +83,7 @@
         const fail = () => {
           worker.terminate();
           this.worker = null;
+          this.loading = null;
           finish('unavailable');
         };
         const timeout = setTimeout(fail, data.samples ? 30000 : 150000);
@@ -89,11 +109,9 @@
       const status = panel.querySelector('[role=status]');
       const label = button.querySelector('span');
       button.disabled = true;
-      status.textContent = 'Preparing the mic… First download about 116 MB.';
+      status.textContent = 'Allow microphone access to speak.';
+      const ready = this.prepare();
       try {
-        if (await this.request({},signal) !== 'ready') throw Error();
-        if (signal.aborted) return;
-        status.textContent = 'Allow microphone access to speak.';
         const stream = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true}});
         if (signal.aborted) { stream.getTracks().forEach(t=>t.stop()); return; }
         this.stream = stream;
@@ -118,10 +136,13 @@
         button.disabled = true;
         button.classList.remove('live');
         label.textContent = 'Checking';
-        status.textContent = 'Listening for the ending…';
+        status.textContent = 'Checking your voice…';
         const decoder = new OfflineAudioContext(1,1,16000);
         const buffer = await decoder.decodeAudioData(await new Blob(chunks).arrayBuffer());
         if (signal.aborted) return;
+        if (await ready !== 'ready') throw Error('Voice check unavailable');
+        if (signal.aborted) return;
+        status.textContent = 'Listening for the ending…';
         const result = await this.request({samples:buffer.getChannelData(0),animal:game.item,many:game.count>1},signal);
         if (signal.aborted) return;
         status.textContent = labels[result];
